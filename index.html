@@ -50,7 +50,19 @@
 <article class="tile"><h3>Planning &amp; samenwerken</h3><p>Bekijk agenda, mailbox en interne meldingen. Regel toegang met gebruikersrollen.</p></article>
 </div></div></section>
 <section id="koppelingen" class="section white"><div class="wrap split"><h2>Koppelingen voor je bedrijfsvoering</h2><p>In de app vind je instellingen voor onder meer bankkoppelingen, e-mail, kalender, Peppol en WhatsApp Business. Welke koppelingen je kunt gebruiken, hangt af van de inrichting van je account.</p></div></section>
-<section id="overstappen" class="section dark"><div class="wrap split"><div><h2>Neem je boekhouding mee <span class="rico-spark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 2 19.5 12.5 30 16 19.5 19.5 16 30 12.5 19.5 2 16 12.5 12.5Z"/></svg></span></h2><p>Neem je boekhouding mee met een API-koppeling én een XAF-bestand uit je huidige pakket. Samen maken ze het mogelijk om gegevens over te zetten en te controleren of je boekhouding aansluit.</p></div><div id="direct-starten"><h3>Direct starten</h3><p>Zelf een account aanmaken en begeleid overstappen zijn in voorbereiding. Heb je al een account? Open dan de app.</p><a class="button" href="https://app.groeimetrico.nl/">Inloggen in de app</a></div><div class="migration-routes"><article class="tile"><h3>Verbind je huidige pakket</h3><p>Met de API-koppeling haal je de beschikbare gegevens uit je huidige boekhoudpakket op.</p></article><article class="tile"><h3>Controleer de aansluiting met XAF</h3><p>Exporteer een XML Auditfile Financieel (.xaf) uit hetzelfde pakket. Gebruik die auditfile naast de opgehaalde gegevens om te controleren of je boekhouding na de overstap aansluit.</p></article></div></div></section>
+<section id="overstappen" class="section dark"><div class="wrap split"><div><h2>Neem je boekhouding mee <span class="rico-spark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16 2 19.5 12.5 30 16 19.5 19.5 16 30 12.5 19.5 2 16 12.5 12.5Z"/></svg></span></h2><p>Neem je boekhouding mee met een API-koppeling én een XAF-bestand uit je huidige pakket. Samen maken ze het mogelijk om gegevens over te zetten en te controleren of je boekhouding aansluit.</p></div><div id="direct-starten"><h3>Direct starten</h3><p>Zelf een account aanmaken en begeleid overstappen zijn in voorbereiding. Heb je al een account? Open dan de app.</p><a class="button" href="https://app.groeimetrico.nl/">Inloggen in de app</a></div><figure class="migration-flow" aria-labelledby="migration-flow-title">
+  <figcaption id="migration-flow-title">Van je huidige pakket naar je nieuwe boekhouding</figcaption>
+  <div class="migration-node migration-source">Je huidige boekhoudpakket</div>
+  <div class="migration-connector migration-branch" aria-hidden="true"></div>
+  <div class="migration-inputs">
+    <div class="migration-node"><h3>API-koppeling</h3><p>Haalt de beschikbare boekhoudgegevens op.</p></div>
+    <div class="migration-node"><h3>XAF-bestand</h3><p>Levert de auditfile uit dezelfde administratie.</p></div>
+  </div>
+  <div class="migration-connector migration-merge" aria-hidden="true"></div>
+  <div class="migration-node migration-check"><h3>Controle van de aansluiting</h3><p>Vergelijk de opgehaalde gegevens met de auditfile en los eventuele verschillen op.</p></div>
+  <div class="migration-connector" aria-hidden="true"></div>
+  <div class="migration-node migration-result"><span aria-hidden="true">✓</span> Aansluitende boekhouding in groeimetrico.nl</div>
+</figure></div></section>
 </main>
 <footer class="foot"><div class="wrap"><a class="brand" href="./" aria-label="Rico. | groeimetrico.nl, naar home"><img src="rico-logo.svg" width="126" height="45" alt=""></a><p>ERP-software voor groeiende bedrijven</p><a href="https://app.groeimetrico.nl/">Inloggen</a></div></footer>
 <button class="ai-float" type="button" data-open-ai="taken" aria-haspopup="dialog"><span class="signal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 14.5 9.5 21.5 12 14.5 14.5 12 21.5 9.5 14.5 2.5 12 9.5 9.5Z"/></svg></span><span>Slim werken</span></button>
