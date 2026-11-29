@@ -30,3 +30,18 @@ for (const button of demo.querySelectorAll('[data-example]')) {
 }
 
 demo.addEventListener('close', () => opener?.focus());
+
+if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('text-arrived');
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.18 });
+
+  for (const title of document.querySelectorAll('main .section h2')) {
+    observer.observe(title);
+    if (title.nextElementSibling?.matches('p')) observer.observe(title.nextElementSibling);
+  }
+}
