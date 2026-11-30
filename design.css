@@ -485,7 +485,6 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .start-actions { flex-wrap: wrap; margin-top: 10px; }
 @media (max-width: 760px), (max-height: 740px) {
   .home-route > #overstappen, .home-route > #faq, .home-route > #direct-starten { min-block-size: auto; }
-  .start-actions .login { display: inline-flex; }
 }
 
 .mobile-menu-toggle, .nav .mobile-menu-link { display: none; }
