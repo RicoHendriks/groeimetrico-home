@@ -312,3 +312,28 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .slim-examples { display: grid; gap: 10px; list-style: none; margin: 0; padding: 0; }
 .slim-examples .tile { padding: 15px 18px; }
 .slim-examples p { margin-top: 4px; }
+
+.slim-console { min-width: 0; padding: clamp(14px, 3vw, 24px); border: 1px solid var(--control-line); border-radius: 16px; background: #fff; }
+.slim-console header p { font-size: .85rem; }
+.slim-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-block: 14px; }
+.slim-controls button { display: grid; justify-items: center; gap: 4px; padding: 6px 3px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); font: inherit; font-size: .84rem; cursor: pointer; }
+.slim-controls button[aria-pressed=true] { border-color: var(--brand); background: #edf4ff; color: var(--brand); }
+.journey-icon { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; background: #e6effb; color: var(--brand); }
+.journey-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+#koppelingen .journey-icon { display: grid; margin-bottom: 8px; }
+.slim-answer { min-height: 125px; padding: 12px; border-radius: 9px; background: var(--paper); overflow-wrap: anywhere; }
+.slim-answer p { margin-top: 4px; }
+.slim-question { margin-top: 13px; }
+.slim-question label { display: block; margin-bottom: 6px; font-weight: 650; }
+.slim-question > div { display: flex; flex-wrap: wrap; gap: 7px; }
+.slim-question input { flex: 1 1 170px; min-width: 0; border: 1px solid var(--control-line); border-radius: 8px; padding: 8px; font: inherit; }
+.slim-question button { cursor: pointer; }
+@media (prefers-reduced-motion: no-preference) {
+  .icons-arrived .journey-icon svg { animation: journey-icon-arrive .65s ease-out both; }
+  .icons-arrived > :nth-child(2) svg { animation-delay: .08s; }
+  .icons-arrived > :nth-child(3) svg { animation-delay: .16s; }
+  .icons-arrived > :nth-child(n+4) svg { animation-delay: .24s; }
+  .journey-icon { transition: transform .2s ease; }
+  #koppelingen .tile:hover .journey-icon, .slim-controls button:hover .journey-icon, .slim-controls button:focus-visible .journey-icon { transform: translateY(-3px); }
+  @keyframes journey-icon-arrive { 0% { transform: translateY(5px); opacity: .45; } 65% { transform: translateY(-2px); } 100% { transform: none; opacity: 1; } }
+}
