@@ -468,3 +468,25 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 #direct-starten h2 em { color: var(--brand); font-style: normal; }
 .start-offers strong { color: var(--brand); font-size: clamp(1.1rem, 2vw, 1.45rem); }
 .start-note + .start-note { margin-top: 7px; }
+
+.hero-providers { margin-top: 5px; color: var(--body); font-size: .8rem; }
+.cockpit-example { margin: 0 11px 11px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.cockpit-example summary { display: flex; align-items: center; gap: 10px; padding: 9px 12px; cursor: pointer; }
+.cockpit-example summary::after { content: '+'; margin-inline-start: auto; color: var(--brand); font-weight: 750; }
+.cockpit-example[open] summary::after { content: '-'; }
+.cockpit-example summary small, .cockpit-example summary strong { display: block; }
+.example-dot { flex: 0 0 10px; height: 10px; background: var(--lime); border: 1px solid var(--ink); border-radius: 50%; }
+.cockpit-example-body { padding: 0 12px 12px 32px; font-size: .88rem; }
+.cockpit-example-body a { display: inline-block; margin-top: 6px; color: var(--brand); font-weight: 700; }
+#cockpit-voorbeeld, #factuur-opvolgen { scroll-margin-top: 112px; }
+.migration-option > h3 { font-size: 1.35rem; }
+.migration-flow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-block: 14px; }
+.migration-flow div { padding: 10px; border: 1px solid currentColor; border-radius: 8px; }
+.migration-flow div:last-child { grid-column: 1 / -1; }
+.migration-flow strong, .migration-flow span { display: block; }
+.migration-flow span { font-size: .85rem; }
+.start-actions { flex-wrap: wrap; margin-top: 10px; }
+@media (max-width: 760px), (max-height: 740px) {
+  .home-route > #overstappen, .home-route > #faq, .home-route > #direct-starten { min-block-size: auto; }
+  .start-actions .login { display: inline-flex; }
+}
