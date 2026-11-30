@@ -31,43 +31,6 @@ for (const button of demo.querySelectorAll('[data-example]')) {
 
 demo.addEventListener('close', () => opener?.focus());
 
-const sparks = [...document.querySelectorAll('.rico-spark')];
-const pointerMotion = window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
-
-function resetSparks() {
-  for (const spark of sparks) {
-    spark.classList.remove('is-near');
-    for (const property of ['x', 'y', 'turn', 'scale']) spark.style.removeProperty('--spark-' + property);
-  }
-}
-
-let frame = 0;
-window.addEventListener('pointermove', ({ clientX, clientY, pointerType }) => {
-  if (!pointerMotion.matches || pointerType === 'touch') return;
-  cancelAnimationFrame(frame);
-  frame = requestAnimationFrame(() => {
-    for (const spark of sparks) {
-      const box = spark.getBoundingClientRect();
-      const x = clientX - box.left - box.width / 2;
-      const y = clientY - box.top - box.height / 2;
-      const strength = Math.max(0, 1 - Math.hypot(x, y) / 165);
-      spark.classList.toggle('is-near', strength > 0);
-      spark.style.setProperty('--spark-x', (x * strength * .17) + 'px');
-      spark.style.setProperty('--spark-y', (y * strength * .17) + 'px');
-      spark.style.setProperty('--spark-turn', (strength * 28) + 'deg');
-      spark.style.setProperty('--spark-scale', String(1 + strength * .25));
-    }
-  });
-}, { passive: true });
-
-function stopPointerMotion() {
-  cancelAnimationFrame(frame);
-  resetSparks();
-}
-
-document.documentElement.addEventListener('pointerleave', stopPointerMotion);
-pointerMotion.addEventListener('change', stopPointerMotion);
-
 if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {
