@@ -155,3 +155,13 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   }
   .route-dot:hover, .route-dot:focus-visible { --dot-scale: 1.25; }
 }
+
+.brand-art { display: block; width: 111px; height: auto; color: #172641; }
+.brand-wink { opacity: 0; }
+@media (max-width: 390px) { .brand-art { width: 106px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .brand:hover .brand-punctuation, .brand.logo-clicked .brand-punctuation { animation: logo-dot-hop .55s ease both; }
+  .brand:hover .brand-wink, .brand.logo-clicked .brand-wink { animation: logo-wink .55s ease both; }
+  @keyframes logo-dot-hop { 0%, 100% { transform: none; } 45% { transform: translateY(-8px); } }
+  @keyframes logo-wink { 0%, 12%, 78%, 100% { opacity: 0; } 28%, 65% { opacity: 1; } }
+}
