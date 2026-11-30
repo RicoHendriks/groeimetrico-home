@@ -216,3 +216,16 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .migration-icon { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 7px; background: #e6effb; }
 .migration-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
 .hero-migration:hover .migration-icon { background: #dbe8fc; }
+
+.site-header .actions { gap: clamp(9px, 1.5vw, 20px); }
+.site-header .login { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 6px; border-radius: 6px; white-space: nowrap; }
+.site-header .login svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; }
+.site-header .login:hover { color: var(--brand); text-decoration: none; background: #edf3fc; }
+.site-header .actions .button { min-height: 42px; padding: 8px 14px; font-size: .91rem; letter-spacing: -.01em; font-weight: 670; border-radius: 7px; }
+.site-header .actions .button:hover { text-decoration: none; }
+@media (max-width: 440px) {
+  .site-header .actions { gap: 4px; }
+  .site-header .login { padding-inline: 5px; font-size: .81rem; }
+  .site-header .login svg { display: none; }
+  .site-header .actions .button { padding-inline: 8px; font-size: .81rem; }
+}
