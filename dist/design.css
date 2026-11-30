@@ -354,3 +354,21 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .slim-overdue caption { text-align: start; color: var(--body); }
 .slim-overdue th, .slim-overdue td { padding: 4px 3px; border-bottom: 1px solid var(--line); text-align: start; }
 .slim-overdue td:last-child, .slim-overdue thead th:last-child { text-align: end; }
+
+.finance-preview { margin: 24px 0 0; }
+.finance-preview figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px; margin-bottom: 10px; }
+.finance-preview figcaption span, .finance-card p { font-size: .88rem; color: var(--body); }
+.finance-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.finance-card { min-width: 0; padding: clamp(13px, 2vw, 22px); }
+.finance-card dl { margin: 8px 0 0; }
+.finance-card dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.finance-card dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.finance-card .finance-total { font-weight: 750; color: var(--brand); }
+.finance-value { display: block; font-size: 1.55rem; line-height: 1.2; }
+.finance-revenue { display: grid; grid-template-columns: 5fr 3fr 2fr; gap: 3px; height: 16px; margin: 14px 0 8px; overflow: hidden; border-radius: 5px; }
+.finance-revenue span, .finance-key { background: var(--brand); }
+.finance-revenue span:nth-child(2), .finance-key.medium { background: #8aaada; }
+.finance-revenue span:nth-child(3), .finance-key.gold { background: #b98c30; }
+.finance-key { display: inline-block; width: 8px; height: 8px; margin-inline-end: 6px; border-radius: 2px; }
+.finance-insight { margin-top: 8px; }
+@media (max-width: 720px) { .finance-grid { grid-template-columns: 1fr; } }
