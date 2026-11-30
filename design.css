@@ -397,3 +397,20 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .safe-card:nth-child(2) .journey-icon { background: #fff0c8; color: #694b0b; }
 @media (max-width: 720px) { .safe-demo { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: no-preference) { .safe-card summary:hover .journey-icon, .safe-card summary:focus-visible .journey-icon { transform: translateY(-3px); } }
+
+.safe-workspace { max-width: 880px; margin-top: 24px; overflow: hidden; border: 1px solid var(--control-line); border-radius: 16px; background: #fff; }
+.safe-workspace-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; padding: 14px 18px; background: #f7f9fc; border-bottom: 1px solid var(--line); }
+.safe-workspace-header span { font-size: .82rem; color: var(--body); }
+.safe-workspace .safe-demo { display: block; }
+.safe-workspace .safe-card { border: 0; border-radius: 0; }
+.safe-workspace .safe-card + .safe-card { border-top: 1px solid var(--line); }
+.safe-workspace .safe-card summary { padding: 13px 18px; }
+.safe-workspace .safe-card[open] summary { background: #f1f6fd; }
+.safe-workspace .safe-demo-content { padding: 11px 18px 15px; }
+.safe-workspace .safe-demo-list div { padding: 7px 0; align-items: baseline; }
+.safe-state { display: inline-block; padding: 2px 8px; border-radius: 6px; background: #edf3fc; color: #244879; font-size: .77rem; font-weight: 650; }
+.safe-state.allowed { background: #e7f3eb; color: #22553c; }
+.safe-state.review { background: #fff0c8; color: #694b0b; }
+.safe-workspace .safe-events { list-style: none; padding: 0; }
+.safe-workspace .safe-events li { padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; }
+.safe-workspace .safe-events strong { display: block; margin-top: 4px; }
