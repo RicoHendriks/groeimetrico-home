@@ -27,8 +27,8 @@ const pages = {
     ],
     [
       ['Dienstverlening', 'Rico is uitsluitend bedoeld voor bedrijven uit Nederland. De klant beheert zijn werkruimte, benoemt bevoegde gebruikers en controleert financiële voorstellen.'],
-      ['Proefperiode en abonnement', 'De proefperiode duurt 30 dagen. Het beoogde basistarief begint bij € 19,95 per maand en omvat de eigenaar. Voor iedere extra gebruiker is het beoogde tarief € 5 per maand. De voorlopige bedragen zijn exclusief btw. De overgang naar betaald wordt vóór de commerciële start vastgesteld.'],
-      ['Opzeggen', 'Het abonnement is maandelijks opzegbaar en loopt na opzegging tot het einde van die kalendermaand. Bij vrijwillig eerder stoppen binnen die maand volgt geen restitutie of evenredige verrekening. Dit laat wettelijke rechten onverlet. Vanaf het einde van het abonnement heb je 30 dagen om in te loggen en je administratie te exporteren. Na die termijn kun je daarvoor niet meer inloggen en kan het account worden opgeheven.'],
+      ['Proefperiode en abonnement', 'De proefperiode duurt 30 dagen. Je kiest zelf of je daarna een betaald abonnement afsluit. Rico Basis kost € 24,95 per maand en omvat de eigenaar en toegang voor één externe accountant met accountantrechten. Sluit je binnen zes maanden na lancering een betaald Rico Basis-abonnement af, dan betaal je het eerste abonnementsjaar € 19,95 per maand. Daarna geldt € 24,95 per maand. Een extra gebruiker kost € 5 per maand. Alle prijzen zijn exclusief btw.'],
+      ['Opzeggen', 'Het abonnement is maandelijks opzegbaar en loopt na opzegging tot de eerstvolgende verlengdatum. Op die datum stopt ook de automatische verlenging. Bij vrijwillig eerder stoppen binnen de betaalde periode volgt geen restitutie of evenredige verrekening. Dit laat wettelijke rechten onverlet. Vanaf het einde van het abonnement heb je 30 dagen om in te loggen en je administratie te exporteren. Na die termijn kun je daarvoor niet meer inloggen en kan het account worden opgeheven.'],
       ['Ondersteuning', 'Ondersteuning loopt via support@groeimetrico.nl en WhatsApp. Rico reageert doorgaans binnen twee werkdagen.'],
     ],
     [
@@ -43,7 +43,7 @@ const pages = {
     ],
     [
       ['Gegevens meenemen', 'Rico heeft exportfuncties voor onder meer boekhoudgegevens en bestanden. De beschikbare formaten hangen af van de module. Controleer na downloaden welke gegevens en originele bijlagen zijn opgenomen en bewaar een controleerbare kopie voor je administratie.'],
-      ['Opzeggen of een account opheffen', 'Het abonnement loopt tot het einde van de maand waarin je opzegt. Vanaf het einde van het abonnement kun je nog 30 dagen inloggen om je administratie te exporteren. Na die termijn vervalt je toegang en kan het account worden opgeheven. De definitieve bewaartermijnen voor gegevens en back-upkopieën worden afzonderlijk vastgelegd.'],
+      ['Opzeggen of een account opheffen', 'Het abonnement loopt tot de eerstvolgende verlengdatum na opzegging. Vanaf het einde van het abonnement kun je nog 30 dagen inloggen om je administratie te exporteren. Na die termijn vervalt je toegang en kan het account worden opgeheven. De definitieve bewaartermijnen voor gegevens en back-upkopieën worden afzonderlijk vastgelegd.'],
       ['Hulp bij overstappen', 'Neem voor vragen over overdracht of beperkingen van exportformaten contact op via info@groeimetrico.nl.'],
     ],
   ],
@@ -64,8 +64,8 @@ const pages = {
     ],
     [
       ['The service', 'Rico is exclusively for businesses based in the Netherlands. The customer manages workspace access, appoints authorised users and reviews financial suggestions.'],
-      ['Trial and subscription', 'The trial lasts 30 days. The planned monthly price starts at €19.95 and includes the owner. The planned price per additional user is €5 per month. These provisional prices exclude VAT. The transition to paid service will be decided before commercial launch.'],
-      ['Cancellation', 'You can cancel monthly. The subscription runs until the end of the calendar month in which you cancel. If you choose to stop using Rico earlier that month, there is no refund or pro rata adjustment. This does not affect statutory rights. You have 30 days from the end of the subscription to sign in and export your bookkeeping records. After that period, sign-in for export is unavailable and the account can be closed.'],
+      ['Trial and subscription', 'The trial lasts 30 days. You choose whether to start a paid subscription afterwards. Rico Basis costs €24.95 per month and includes the owner and access for one external accountant with accountant permissions. Start a paid Rico Basis subscription within six months of launch to pay €19.95 per month for your first subscription year. The monthly price then becomes €24.95. Each additional user costs €5 per month. All prices exclude VAT.'],
+      ['Cancellation', 'You can cancel monthly. The subscription runs until the next renewal date. Automatic renewal stops on that date. If you choose to stop using Rico earlier in the paid period, there is no refund or pro rata adjustment. This does not affect statutory rights. You have 30 days from the end of the subscription to sign in and export your bookkeeping records. After that period, sign-in for export is unavailable and the account can be closed.'],
       ['Support', 'Support is available at support@groeimetrico.nl and via WhatsApp. Rico normally responds within two business days.'],
     ],
     [
@@ -80,7 +80,7 @@ const pages = {
     ],
     [
       ['Taking your data with you', 'Rico provides exports for accounting data and files. Available formats vary by module. Verify which records and original attachments an export contains and retain a readable copy for your business records.'],
-      ['Cancellation and account closure', 'The subscription runs until the end of the month in which you cancel. From the end of the subscription you can sign in for 30 days to export your bookkeeping records. After that period, access ends and the account can be closed. Retention periods for records and backup copies are documented separately.'],
+      ['Cancellation and account closure', 'The subscription runs until the next renewal date after cancellation. From the end of the subscription you can sign in for 30 days to export your bookkeeping records. After that period, access ends and the account can be closed. Retention periods for records and backup copies are documented separately.'],
       ['Switching assistance', 'Email info@groeimetrico.nl for help with data transfer or export-format limitations.'],
     ],
   ],
