@@ -31,6 +31,36 @@ for (const button of demo.querySelectorAll('[data-example]')) {
 
 demo.addEventListener('close', () => opener?.focus());
 
+const routeDots = [...document.querySelectorAll('.route-dot')];
+const followPointer = window.matchMedia('(any-hover: hover) and (prefers-reduced-motion: no-preference)');
+let pointerFrame;
+
+function resetRouteDots() {
+  cancelAnimationFrame(pointerFrame);
+  for (const dot of routeDots) {
+    dot.style.removeProperty('--dot-x');
+    dot.style.removeProperty('--dot-y');
+  }
+}
+
+window.addEventListener('pointermove', ({ clientX, clientY, pointerType }) => {
+  if (!followPointer.matches || pointerType !== 'mouse') return;
+  cancelAnimationFrame(pointerFrame);
+  pointerFrame = requestAnimationFrame(() => {
+    for (const dot of routeDots) {
+      const { left, top, width, height } = dot.getBoundingClientRect();
+      const x = clientX - left - width / 2;
+      const y = clientY - top - height / 2;
+      const proximity = Math.max(0, 1 - Math.hypot(x, y) / 110);
+      dot.style.setProperty('--dot-x', `${x * proximity * .16}px`);
+      dot.style.setProperty('--dot-y', `${y * proximity * .16}px`);
+    }
+  });
+}, { passive: true });
+document.documentElement.addEventListener('pointerleave', resetRouteDots);
+window.addEventListener('blur', resetRouteDots);
+followPointer.addEventListener('change', resetRouteDots);
+
 if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {

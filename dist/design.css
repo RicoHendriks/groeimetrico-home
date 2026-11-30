@@ -148,6 +148,9 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   background: #ffdd85;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .route-dot::before { transition: transform .18s ease, box-shadow .18s ease; }
-  .route-dot:hover::before, .route-dot:focus-visible::before { transform: scale(1.25); }
+  .route-dot::before {
+    transform: translate(var(--dot-x, 0px), var(--dot-y, 0px)) scale(var(--dot-scale, 1));
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .route-dot:hover, .route-dot:focus-visible { --dot-scale: 1.25; }
 }
