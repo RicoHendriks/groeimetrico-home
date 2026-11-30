@@ -174,3 +174,9 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .dot-route > section > .route-dot::before { box-shadow: 0 0 0 4px var(--section-surface); }
 .dot-route > section > .route-dot:hover::before,
 .dot-route > section > .route-dot:focus-visible::before { box-shadow: 0 0 0 5px #ffd46666; }
+
+.communication-note { margin-top: 14px; }
+.communication-example { margin-top: clamp(24px, 5vw, 54px); padding: clamp(16px, 3vw, 30px); background: var(--paper); border: 1px solid var(--line); border-radius: 16px; }
+.communication-example header p { margin-top: 4px; font-size: .9rem; }
+.communication-example .steps { margin: 16px 0 0; }
+.communication-example .agenda-example { margin-top: 12px; padding: 8px 10px; background: #e6effb; color: var(--ink); border-radius: 9px; }
