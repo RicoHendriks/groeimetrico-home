@@ -70,3 +70,4 @@
 .ai-workflow li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 10px; align-items: start; }
 .ai-workflow li p { font-size: .92rem; line-height: 1.45; }
 .ai-workflow li:not(:last-child) .signal { background: #e9f1fc; color: #2156ac; }
+.ai-exceptions { margin-top: 16px; }
