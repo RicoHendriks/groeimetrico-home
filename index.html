@@ -65,7 +65,14 @@ header small{color:#d9e7fa}button{font:inherit;min-height:36px;border:1px solid 
 &lt;/style&gt;&lt;style&gt;
 .slim-composer{margin-top:7px;background:#f5f8fc;border:1px solid #cbd9ed;border-radius:12px;padding:7px 8px}
 .slim-composer:focus-within{border-color:#7d9eca}.slim-composer textarea{display:block;width:100%;resize:vertical;min-height:44px;background:transparent;border:0;padding:4px;color:#172641;font:inherit}.slim-composer textarea:focus{outline:none}.composer-actions{display:flex;align-items:center;gap:8px}.attach-button,.send-button{position:relative;display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;padding:0;border-radius:50%;cursor:pointer}.attach-button{color:#2156ac}.attach-button:focus-within{outline:2px solid #2156ac;outline-offset:2px}.attach-button input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.attach-button svg,.send-button svg{width:18px;height:18px}.send-button{margin-left:auto}#slim-attachment{min-width:0;overflow-wrap:anywhere;font-size:.82rem;color:#40516c}#answer:not(:empty){margin-top:8px}
-&lt;/style&gt;&lt;style&gt;.slim-thread:not([hidden]){display:grid;gap:7px;margin:9px 0}.slim-message{background:#edf4ff;border:1px solid #cbd9ed;border-radius:10px;padding:8px 10px}.slim-user{justify-self:end;background:#f4f6fa}.slim-message strong{font-size:.84rem;color:#2156ac}.slim-message p{margin-top:3px}#slim-thread #answer{margin-top:3px}&lt;/style&gt;&lt;style&gt;html,body{overflow:hidden}main{width:100%;margin:0;border:0;border-radius:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;
+&lt;/style&gt;&lt;style&gt;.slim-thread:not([hidden]){display:grid;gap:7px;margin:9px 0}.slim-message{background:#edf4ff;border:1px solid #cbd9ed;border-radius:10px;padding:8px 10px}.slim-user{justify-self:end;background:#f4f6fa}.slim-message strong{font-size:.84rem;color:#2156ac}.slim-message p{margin-top:3px}#slim-thread #answer{margin-top:3px}&lt;/style&gt;&lt;style&gt;html,body{overflow:hidden}main{width:100%;margin:0;border:0;border-radius:0}&lt;/style&gt;&lt;style&gt;
+.slim-composer{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;grid-template-areas:'attach prompt send' '. file .';align-items:center;column-gap:5px;padding:4px 6px}
+.slim-composer textarea{grid-area:prompt;min-height:44px;resize:none;line-height:1.35}
+.slim-composer .attach-button{grid-area:attach}
+.slim-composer .send-button{grid-area:send}
+#slim-attachment{grid-area:file}
+.slim-thread .slim-message{padding:6px 9px}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;
 &lt;header&gt;&lt;div&gt;&lt;h1&gt;Rico · Cockpit&lt;/h1&gt;&lt;small&gt;Fictieve gegevens&lt;/small&gt;&lt;/div&gt;&lt;button id=&quot;play&quot; type=&quot;button&quot;&gt;Speel Cockpit-demo af&lt;/button&gt;&lt;/header&gt;
 &lt;div class=&quot;content&quot;&gt;
 &lt;div class=&quot;channels&quot; aria-label=&quot;Communicatie&quot;&gt;&lt;button data-feed=&quot;0&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;feed&quot;&gt;Meldingen &lt;strong&gt;0&lt;/strong&gt;&lt;/button&gt;&lt;button data-feed=&quot;1&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;feed&quot;&gt;Mailbox &lt;strong&gt;0&lt;/strong&gt;&lt;/button&gt;&lt;button data-feed=&quot;2&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;feed&quot;&gt;Teamtaken &lt;strong&gt;0&lt;/strong&gt;&lt;/button&gt;&lt;/div&gt;
@@ -89,13 +96,12 @@ header small{color:#d9e7fa}button{font:inherit;min-height:36px;border:1px solid 
 &lt;h2&gt;Slim werken&lt;/h2&gt;
 &lt;div id=&quot;slim-thread&quot; class=&quot;slim-thread&quot; hidden&gt;&lt;div class=&quot;slim-message slim-user&quot;&gt;&lt;strong&gt;Jij&lt;/strong&gt;&lt;p id=&quot;slim-sent&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;slim-message&quot;&gt;&lt;strong&gt;Rico · Slim werken&lt;/strong&gt;&lt;p id=&quot;answer&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;form id=&quot;slim-form&quot; class=&quot;slim-composer&quot;&gt;
 &lt;textarea id=&quot;slim-prompt&quot; aria-label=&quot;Vraag voor Slim werken&quot; placeholder=&quot;Waarmee kan ik je helpen?&quot; rows=&quot;2&quot; maxlength=&quot;400&quot;&gt;Welke openstaande facturen zijn over tijd, en welke moet ik als eerste opvolgen?&lt;/textarea&gt;
-&lt;div class=&quot;composer-actions&quot;&gt;
-&lt;label class=&quot;attach-button&quot; title=&quot;Voeg een bijlage toe&quot;&gt;
+ &lt;label class=&quot;attach-button&quot; title=&quot;Voeg een bijlage toe&quot;&gt;
 &lt;input id=&quot;slim-file&quot; type=&quot;file&quot; aria-label=&quot;Voeg een bijlage toe&quot;&gt;
 &lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;m21 11.5-8.5 8.5a5 5 0 0 1-7.1-7.1l9.1-9.1a3.3 3.3 0 0 1 4.7 4.7l-9.1 9.1a1.6 1.6 0 0 1-2.3-2.3l8.4-8.4&quot;/&gt;&lt;/svg&gt;&lt;/label&gt;
 &lt;span id=&quot;slim-attachment&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
 &lt;button class=&quot;primary send-button&quot; type=&quot;submit&quot; aria-label=&quot;Verstuur vraag&quot; title=&quot;Verstuur vraag&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 19V5m-6 6 6-6 6 6&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
-&lt;/div&gt;&lt;/form&gt;&lt;/section&gt;
+&lt;/form&gt;&lt;/section&gt;
 &lt;/div&gt;&lt;/main&gt;&lt;script&gt;const metricButtons = [...document.querySelectorAll('[data-metric]')];
 const period = document.querySelector('#finance-period');
 const plot = document.querySelector('#finance-plot');
@@ -249,7 +255,7 @@ play.addEventListener('click',() =&gt; {
 });
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></div></section>
 <style>
-.hero .cockpit-hero-grid{width:min(1660px,calc(100% - clamp(32px,5vw,96px)));display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);align-items:center;gap:clamp(18px,3vw,48px)}
+.hero .cockpit-hero-grid{width:min(1320px,calc(100% - clamp(32px,5vw,96px)));display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);align-items:center;gap:clamp(18px,3vw,48px)}
 .cockpit-hero-intro h1{font-size:clamp(2.2rem,4.2vw,4.55rem)}
 .hero .cockpit-trial{background:#ffd466;border-color:#ffd466;color:#172641}
 .hero .cockpit-trial:hover{background:#ffc343;border-color:#ffc343;color:#172641}
