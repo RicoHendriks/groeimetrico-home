@@ -52,6 +52,7 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .team-icon { background: #edf2fa; color: var(--brand); }
 .section h2 { letter-spacing: -.045em; }
 .ai-section, .dark { background: var(--paper); color: var(--ink); border-top: 1px solid var(--line); }
+.hero + .ai-section { border-top: 0; }
 .ai-section p, .dark p { color: var(--body); }
 .ai-preview { background: #fff; border-color: var(--line); border-radius: 14px; }
 .people { border-radius: 14px; }

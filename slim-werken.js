@@ -65,7 +65,7 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
-      entry.target.classList.add('text-arrived');
+      entry.target.classList.add(entry.target.matches('.people') ? 'image-arrived' : 'text-arrived');
       observer.unobserve(entry.target);
     }
   }, { threshold: 0.18 });
@@ -73,5 +73,8 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
   for (const title of document.querySelectorAll('main .section h2')) {
     observer.observe(title);
     if (title.nextElementSibling?.matches('p')) observer.observe(title.nextElementSibling);
+  }
+  for (const image of document.querySelectorAll('main figure.people')) {
+    observer.observe(image);
   }
 }
