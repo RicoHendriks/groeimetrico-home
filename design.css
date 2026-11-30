@@ -107,12 +107,9 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   z-index: 1;
   pointer-events: none;
 }
-.dot-route > section::before {
+.dot-route > section > .route-dot::before {
   content: "";
-  position: absolute;
-  inset-inline-start: var(--route-x);
-  inset-block-start: calc(clamp(55px, 8vw, 105px) + 14px);
-  transform: translateX(-50%);
+  display: block;
   width: 13px;
   height: 13px;
   border: 2px solid #172641;
@@ -122,14 +119,35 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   z-index: 2;
   pointer-events: none;
 }
-.dot-route > .hero::before { inset-block-start: calc(clamp(30px, 6vh, 62px) + 10px); }
+.dot-route > .hero > .route-dot { inset-block-start: calc(clamp(30px, 6vh, 62px) + 10px); }
 .hero .eyebrow::before { display: none; }
 .brand-dot { display: block; width: 12px; height: 12px; border: 2px solid #172641; background: #ffd466; border-radius: 50%; }
 .signal:has(.brand-dot) { background: #edf2fa; }
 @media (min-width: 900px) and (max-height: 900px) {
-  .dot-route > .hero::before { inset-block-start: calc(clamp(18px, 3.8vh, 34px) + 10px); }
+  .dot-route > .hero > .route-dot { inset-block-start: calc(clamp(18px, 3.8vh, 34px) + 10px); }
 }
 @media (max-width: 899px) {
   .dot-route { --route-width: calc(100% - 32px); }
-  .dot-route > section::before { width: 11px; height: 11px; box-shadow: 0 0 0 3px var(--paper); }
+  .dot-route > section > .route-dot::before { width: 11px; height: 11px; box-shadow: 0 0 0 3px var(--paper); }
+}
+
+.dot-route > section > .route-dot {
+  position: absolute;
+  inset-inline-start: var(--route-x);
+  inset-block-start: calc(clamp(55px, 8vw, 105px) + 14px);
+  transform: translate(-50%, -25%);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  z-index: 2;
+}
+.route-dot:hover::before, .route-dot:focus-visible::before {
+  box-shadow: 0 0 0 5px #ffd46666;
+  background: #ffdd85;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .route-dot::before { transition: transform .18s ease, box-shadow .18s ease; }
+  .route-dot:hover::before, .route-dot:focus-visible::before { transform: scale(1.25); }
 }
