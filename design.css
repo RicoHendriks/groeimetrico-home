@@ -180,3 +180,19 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .communication-example header p { margin-top: 4px; font-size: .9rem; }
 .communication-example .steps { margin: 16px 0 0; }
 .communication-example .agenda-example { margin-top: 12px; padding: 8px 10px; background: #e6effb; color: var(--ink); border-radius: 9px; }
+
+.communication-example { margin-inline: 0; }
+.communication-example figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-bottom: 14px; }
+.communication-example figcaption span { color: var(--body); font-size: .86rem; }
+.example-countdown { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 12px; padding: 10px 13px; margin-bottom: 14px; background: #e6effb; border-radius: 9px; }
+.example-countdown strong, .example-mention { color: var(--brand); }
+.invoice-workspace { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 14px; }
+.invoice-workspace .tile { padding: clamp(14px, 3vw, 23px); }
+.invoice-preview dl { margin: 12px 0; }
+.invoice-preview dl div { display: flex; justify-content: space-between; gap: 8px; padding-block: 6px; border-bottom: 1px solid var(--line); }
+.invoice-preview dd { margin: 0; text-align: end; font-weight: 650; }
+.example-task, .invoice-thread li { background: var(--paper); border-radius: 9px; padding: 9px 12px; }
+.invoice-thread ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.invoice-thread .internal-note { background: #e6effb; }
+.example-mention { font-weight: 750; }
+@media (max-width: 720px) { .invoice-workspace { grid-template-columns: 1fr; } }
