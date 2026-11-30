@@ -274,16 +274,28 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 }
 .rail-active .reading-rail::before { background: #5278ad; }
 .dot-route .route-dot.rail-highlight::before { box-shadow: 0 0 0 5px #ffd46666; }
+.rail-window {
+  position: sticky;
+  top: 0;
+  height: min(100svh, 100%);
+  overflow: hidden;
+  pointer-events: none;
+}
+.rail-cue { display: none; }
 @media (prefers-reduced-motion: no-preference) {
-  .reading-rail::before {
-    mask-image: linear-gradient(to bottom, #000 calc(50% - 19px), transparent calc(50% - 10px), transparent calc(50% + 10px), #000 calc(50% + 19px));
-    mask-size: 100% 200%;
-    mask-repeat: no-repeat;
+  .rail-cue {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: calc(50% - 1.5px);
+    width: 3px;
+    height: 32px;
+    background: linear-gradient(transparent, #fff 35% 65%, transparent);
     animation: reading-rail-gap 5s linear infinite;
   }
   .route-dot.rail-highlight { --dot-scale: 1.2; }
   @keyframes reading-rail-gap {
-    0% { mask-position: 50% 100%; }
-    62%, 100% { mask-position: 50% 0%; }
+    0% { transform: translateY(-32px); }
+    76%, 100% { transform: translateY(100svh); }
   }
 }
