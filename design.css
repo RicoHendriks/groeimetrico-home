@@ -446,3 +446,16 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 @media (max-width: 760px) {
   html:has(.dot-route) { --site-header-height: 105px; }
 }
+
+.migration-page .lead { max-width: 63ch; }
+.migration-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }
+.migration-option { padding: clamp(16px, 3vw, 28px); }
+.migration-option h2, .migration-start h2 { margin: 10px 0; font-size: clamp(1.45rem, 3vw, 2rem); letter-spacing: -.035em; }
+.migration-option ol { margin-block: 14px; padding-inline-start: 22px; color: var(--body); }
+.migration-option ol li + li { margin-top: 6px; }
+.migration-option h3 { font-size: .96rem; }
+.migration-providers { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 8px 0 0; padding: 0; }
+.migration-providers li { background: #e6effb; color: #244879; border-radius: 7px; padding: 4px 9px; font-size: .86rem; font-weight: 650; }
+.migration-start { margin-top: 26px; }
+.migration-start .button { margin-top: 10px; }
+@media (max-width: 720px) { .migration-options { grid-template-columns: 1fr; } }
