@@ -165,3 +165,12 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   @keyframes logo-dot-hop { 0%, 100% { transform: none; } 45% { transform: translateY(-8px); } }
   @keyframes logo-wink { 0%, 12%, 78%, 100% { opacity: 0; } 28%, 65% { opacity: 1; } }
 }
+
+/* Section surfaces distinguish each step without interrupting the reading line. */
+.dot-route > section { --section-surface: var(--paper); background: var(--section-surface); }
+.dot-route > .white { --section-surface: #fff; }
+.dot-route > .ai-section { --section-surface: #e6effb; }
+.dot-route > .dark { --section-surface: #eaf2fc; border-top: 0; }
+.dot-route > section > .route-dot::before { box-shadow: 0 0 0 4px var(--section-surface); }
+.dot-route > section > .route-dot:hover::before,
+.dot-route > section > .route-dot:focus-visible::before { box-shadow: 0 0 0 5px #ffd46666; }
