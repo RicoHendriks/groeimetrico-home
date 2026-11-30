@@ -1,0 +1,4 @@
+Rico Sandbox data processing agreement
+Version sandbox-1
+
+This version only tests acceptance of a separate document version. Use fictional data. Before processing real customer bookkeeping records, the parties must enter into the applicable final data processing agreement.
