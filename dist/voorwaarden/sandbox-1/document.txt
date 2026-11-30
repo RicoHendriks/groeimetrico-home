@@ -1,0 +1,4 @@
+Rico Sandbox-voorwaarden
+Versie sandbox-1
+
+Deze versie is uitsluitend bedoeld voor de test van het akkoordscherm. Het proefabonnement gebruikt fictieve gegevens, heeft geen prijs of betaalverplichting en vormt geen commercieel abonnement. Het akkoord wordt opgeslagen in de testomgeving.

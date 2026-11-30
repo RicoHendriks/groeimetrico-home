@@ -1,0 +1,4 @@
+Rico Sandbox terms
+Version sandbox-1
+
+This version is for testing the acceptance screen. The test subscription uses fictional data, creates no payment obligation and does not start a commercial subscription. Acceptance is recorded in the test environment.

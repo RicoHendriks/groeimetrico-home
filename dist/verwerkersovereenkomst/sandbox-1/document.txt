@@ -1,0 +1,4 @@
+Rico Sandbox-verwerkersovereenkomst
+Versie sandbox-1
+
+Deze versie test uitsluitend het vastleggen van het akkoord op een afzonderlijke documentversie. Gebruik fictieve gegevens. Voor verwerking van een echte klantadministratie sluiten partijen de toepasselijke definitieve verwerkersovereenkomst af.
