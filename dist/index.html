@@ -91,7 +91,6 @@ header small{color:#d9e7fa}button{font:inherit;min-height:36px;border:1px solid 
 &lt;/section&gt;&lt;div class=&quot;stack&quot;&gt;
 &lt;section class=&quot;panel&quot;&gt;&lt;h2&gt;Te doen&lt;/h2&gt;&lt;p class=&quot;muted&quot; id=&quot;empty-tasks&quot;&gt;Geen open taken.&lt;/p&gt;&lt;ul id=&quot;tasks&quot; class=&quot;lists&quot;&gt;&lt;/ul&gt;&lt;/section&gt;
 &lt;section class=&quot;panel&quot;&gt;&lt;div class=&quot;heading-actions&quot;&gt;&lt;h2&gt;Inzichten&lt;/h2&gt;&lt;button class=&quot;primary&quot; id=&quot;generate&quot; type=&quot;button&quot;&gt;Genereer inzichten&lt;/button&gt;&lt;button id=&quot;remove&quot; type=&quot;button&quot; disabled&gt;Wis&lt;/button&gt;&lt;/div&gt;&lt;div id=&quot;insights&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;&lt;/section&gt;
-&lt;/div&gt;&lt;/div&gt;
 &lt;section class=&quot;panel slim-panel&quot;&gt;
 &lt;h2&gt;Slim werken&lt;/h2&gt;
 &lt;div id=&quot;slim-thread&quot; class=&quot;slim-thread&quot; hidden&gt;&lt;div class=&quot;slim-message slim-user&quot;&gt;&lt;strong&gt;Jij&lt;/strong&gt;&lt;p id=&quot;slim-sent&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;slim-message&quot;&gt;&lt;strong&gt;Rico · Slim werken&lt;/strong&gt;&lt;p id=&quot;answer&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;form id=&quot;slim-form&quot; class=&quot;slim-composer&quot;&gt;
@@ -102,6 +101,7 @@ header small{color:#d9e7fa}button{font:inherit;min-height:36px;border:1px solid 
 &lt;span id=&quot;slim-attachment&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
 &lt;button class=&quot;primary send-button&quot; type=&quot;submit&quot; aria-label=&quot;Verstuur vraag&quot; title=&quot;Verstuur vraag&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 19V5m-6 6 6-6 6 6&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
 &lt;/form&gt;&lt;/section&gt;
+&lt;/div&gt;&lt;/div&gt;
 &lt;/div&gt;&lt;/main&gt;&lt;script&gt;const metricButtons = [...document.querySelectorAll('[data-metric]')];
 const period = document.querySelector('#finance-period');
 const plot = document.querySelector('#finance-plot');
@@ -221,7 +221,7 @@ form.addEventListener('submit', event =&gt; {
   answer.textContent = 'Ik bekijk je openstaande facturen…';
   replyTimer = setTimeout(() =&gt; {
     answer.textContent = /factur|verlopen|betal/i.test(question)
-    ? 'Van de € 78.400 die nog openstaat, is € 9.600 verdeeld over drie verlopen facturen. Ik zou beginnen met Studio Noordlicht (€ 4.200, 21 dagen te laat). Controleer eerst of de betaling intussen is binnengekomen. Staat de factuur nog open? Stuur dan een korte herinnering met het factuurnummer en de vervaldatum.'
+    ? 'Drie facturen zijn over tijd, samen € 9.600. Volg Studio Noordlicht als eerste op (€ 4.200, 21 dagen te laat).'
     : 'Dit is een demo. Vraag bijvoorbeeld welke openstaande facturen je als eerste moet opvolgen.';
   }, 1000);
   prompt.value = '';
