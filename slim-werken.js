@@ -156,3 +156,34 @@ if (cockpitExample) {
   }
   if (window.location.hash === '#cockpit-voorbeeld') openCockpitExample();
 }
+
+const menuToggle = document.querySelector('.mobile-menu-toggle');
+if (menuToggle) {
+  const menu = document.getElementById(menuToggle.getAttribute('aria-controls'));
+  const mobileMenu = window.matchMedia('(max-width: 980px)');
+  function setMenu(open) {
+    menuToggle.setAttribute('aria-expanded', String(open));
+  }
+
+  menuToggle.closest('.site-header').classList.add('has-mobile-menu');
+  menuToggle.addEventListener('click', () => setMenu(menuToggle.getAttribute('aria-expanded') === 'false'));
+  menu.addEventListener('click', (event) => {
+    if (!mobileMenu.matches || !event.target.closest('a')) return;
+    setMenu(false);
+    const link = event.target.closest('a[href^="#"]');
+    const target = link && document.getElementById(link.hash.slice(1));
+    if (target) {
+      target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+    }
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || menuToggle.getAttribute('aria-expanded') !== 'true') return;
+    setMenu(false);
+    menuToggle.focus();
+  });
+  document.addEventListener('pointerdown', (event) => {
+    if (!menuToggle.contains(event.target) && !menu.contains(event.target)) setMenu(false);
+  });
+  mobileMenu.addEventListener('change', () => setMenu(false));
+}

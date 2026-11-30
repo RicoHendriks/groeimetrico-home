@@ -490,3 +490,53 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
   .home-route > #overstappen, .home-route > #faq, .home-route > #direct-starten { min-block-size: auto; }
   .start-actions .login { display: inline-flex; }
 }
+
+.mobile-menu-toggle, .nav .mobile-menu-link { display: none; }
+@media (max-width: 980px) {
+  html:has(.has-mobile-menu) { --site-header-height: 65px; }
+  .has-mobile-menu .nav { min-height: 64px; flex-wrap: nowrap; gap: 8px; }
+  .has-mobile-menu .nav > .actions { margin-inline-start: auto; order: 0; gap: 8px; }
+  .has-mobile-menu .nav > .actions > .login { display: none; }
+  .has-mobile-menu .nav > .actions > .button { min-height: 44px; padding-inline: 10px; font-size: .82rem; }
+  .has-mobile-menu .mobile-menu-toggle {
+    order: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 44px;
+    padding: 6px 9px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .mobile-menu-toggle svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+  .has-mobile-menu .nav > nav {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    width: auto;
+    max-block-size: calc(100dvh - var(--site-header-height));
+    overflow-y: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    padding: 10px max(16px, 4vw);
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 12px 26px #17264124;
+  }
+  .mobile-menu-toggle[aria-expanded="true"] + nav { display: grid; }
+  .has-mobile-menu .nav > nav a { display: flex; align-items: center; min-height: 44px; padding: 6px 9px; border-radius: 6px; font-size: .9rem; }
+  .has-mobile-menu .nav > nav a:hover, .has-mobile-menu .nav > nav a:focus-visible { background: #edf3fc; }
+  #cockpit-voorbeeld, #factuur-opvolgen { scroll-margin-top: 12px; }
+}
+@media (max-width: 420px) {
+  .has-mobile-menu .brand-art { width: 94px; height: auto; }
+  .home-route > section { min-block-size: auto; }
+  .hero-grid > *, .migration-option { min-width: 0; }
+}
