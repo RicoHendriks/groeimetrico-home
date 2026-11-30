@@ -232,3 +232,16 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 
 #platform .communication-example { margin-block: 0; }
 .communication-scope { margin-top: 12px; font-size: .92rem; }
+
+.invoice-actions { display: flex; flex-wrap: wrap; gap: 9px 20px; margin-bottom: 10px; }
+.invoice-actions > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.invoice-actions button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 7px 10px; color: var(--brand); background: #fff; border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: .88rem; font-weight: 650; cursor: pointer; }
+.invoice-actions button:hover { background: #e6effb; }
+.invoice-actions svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.invoice-status:not(:empty) { margin-block: 0 10px; color: var(--brand); font-size: .9rem; }
+.invoice-action-dialog p { margin-top: 6px; }
+.invoice-action-dialog label:not([hidden]) { display: grid; gap: 6px; margin-top: 14px; }
+.invoice-action-dialog textarea { width: 100%; padding: 8px; border: 1px solid var(--control-line); border-radius: 8px; font: inherit; }
+.invoice-action-dialog .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.invoice-action-dialog button { cursor: pointer; }
+.workspace-content > p + p { margin-top: 7px; }
