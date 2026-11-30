@@ -196,3 +196,19 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .invoice-thread .internal-note { background: #e6effb; }
 .example-mention { font-weight: 750; }
 @media (max-width: 720px) { .invoice-workspace { grid-template-columns: 1fr; } }
+
+.example-countdown small, .workspace-detail small { display: block; color: var(--body); line-height: 1.25; }
+.example-clock { margin-inline-start: auto; color: var(--brand); font-weight: 750; font-variant-numeric: tabular-nums; }
+.workspace-icon { display: inline-grid; place-items: center; width: 34px; height: 34px; flex: none; background: #e6effb; color: var(--brand); border-radius: 9px; }
+.workspace-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.workspace-detail { margin-top: 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); }
+.workspace-detail summary { display: flex; align-items: center; gap: 9px; padding: 9px; cursor: pointer; list-style: none; }
+.workspace-detail summary::-webkit-details-marker { display: none; }
+.workspace-detail summary::after { content: "+"; margin-inline-start: auto; color: var(--brand); font-weight: 750; }
+.workspace-detail[open] summary::after { content: "−"; }
+.workspace-detail summary:hover { background: #ecf3fd; }
+.workspace-detail .workspace-content { padding: 0 9px 9px; }
+.internal-detail .workspace-icon { background: #fff0c8; color: #694b0b; }
+.example-person { display: flex; align-items: center; gap: 7px; margin-top: 7px; }
+.example-person .workspace-icon { width: 26px; height: 26px; }
+.example-person svg { width: 16px; height: 16px; }
