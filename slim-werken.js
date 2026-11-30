@@ -32,8 +32,41 @@ for (const button of demo.querySelectorAll('[data-example]')) {
 demo.addEventListener('close', () => opener?.focus());
 
 const routeDots = [...document.querySelectorAll('.route-dot')];
+const readingRoute = document.querySelector('.dot-route');
+const readingRail = readingRoute?.querySelector('.reading-rail');
 const followPointer = window.matchMedia('(any-hover: hover) and (prefers-reduced-motion: no-preference)');
 let pointerFrame;
+
+function nextRouteDot(y) {
+  return routeDots.find(dot => dot.closest('section').getBoundingClientRect().bottom > y);
+}
+
+if (readingRail) {
+  let highlightedDot;
+  function highlightDot(dot) {
+    if (dot === highlightedDot) return;
+    highlightedDot?.classList.remove('rail-highlight');
+    highlightedDot = dot;
+    highlightedDot?.classList.add('rail-highlight');
+    readingRoute.classList.toggle('rail-active', Boolean(dot));
+  }
+
+  readingRoute.addEventListener('pointermove', ({ clientX, clientY, pointerType }) => {
+    if (pointerType !== 'mouse') return;
+    const rail = readingRail.getBoundingClientRect();
+    const distance = Math.abs(clientX - (rail.left + rail.width / 2));
+    highlightDot(distance <= 26 ? nextRouteDot(clientY) : undefined);
+  }, { passive: true });
+  readingRoute.addEventListener('pointerleave', () => highlightDot(undefined));
+  window.addEventListener('scroll', () => highlightDot(undefined), { passive: true });
+  readingRail.addEventListener('click', (event) => {
+    const dot = nextRouteDot(event.clientY);
+    if (dot) {
+      dot.focus({ preventScroll: true });
+      dot.click();
+    }
+  });
+}
 
 function resetRouteDots() {
   cancelAnimationFrame(pointerFrame);
