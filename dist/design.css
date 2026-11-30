@@ -305,3 +305,10 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .faq-list summary { padding: 13px 16px; cursor: pointer; font-weight: 680; }
 .faq-list details > p { margin: 0; padding: 0 16px 15px; }
 .faq-list a { color: var(--brand); }
+
+.dot-route > .slim-section { --section-surface: #e6effb; }
+.slim-section .split { align-items: start; }
+.slim-section .ai-inline { margin-top: 18px; }
+.slim-examples { display: grid; gap: 10px; list-style: none; margin: 0; padding: 0; }
+.slim-examples .tile { padding: 15px 18px; }
+.slim-examples p { margin-top: 4px; }
