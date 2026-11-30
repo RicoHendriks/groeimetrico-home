@@ -245,3 +245,10 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .invoice-action-dialog .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .invoice-action-dialog button { cursor: pointer; }
 .workspace-content > p + p { margin-top: 7px; }
+
+.journey-label { color: var(--brand); font-weight: 750; margin-bottom: 8px; }
+.journey-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; list-style: none; padding: 0; margin: 24px 0 0; }
+.journey-cards .tile { padding: 17px; }
+.journey-cards .tile p { margin-top: 4px; }
+.dot-route > .figures-section { --section-surface: #f3f7fc; }
+.dot-route > #direct-starten .button { margin-top: 16px; }
