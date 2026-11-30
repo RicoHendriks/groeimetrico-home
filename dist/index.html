@@ -65,7 +65,7 @@ header small{color:#d9e7fa}button{font:inherit;min-height:36px;border:1px solid 
 &lt;/style&gt;&lt;style&gt;
 .slim-composer{margin-top:7px;background:#f5f8fc;border:1px solid #cbd9ed;border-radius:12px;padding:7px 8px}
 .slim-composer:focus-within{border-color:#7d9eca}.slim-composer textarea{display:block;width:100%;resize:vertical;min-height:44px;background:transparent;border:0;padding:4px;color:#172641;font:inherit}.slim-composer textarea:focus{outline:none}.composer-actions{display:flex;align-items:center;gap:8px}.attach-button,.send-button{position:relative;display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;padding:0;border-radius:50%;cursor:pointer}.attach-button{color:#2156ac}.attach-button:focus-within{outline:2px solid #2156ac;outline-offset:2px}.attach-button input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.attach-button svg,.send-button svg{width:18px;height:18px}.send-button{margin-left:auto}#slim-attachment{min-width:0;overflow-wrap:anywhere;font-size:.82rem;color:#40516c}#answer:not(:empty){margin-top:8px}
-&lt;/style&gt;&lt;style&gt;.slim-thread:not([hidden]){display:grid;gap:7px;margin:9px 0}.slim-message{background:#edf4ff;border:1px solid #cbd9ed;border-radius:10px;padding:8px 10px}.slim-user{justify-self:end;background:#f4f6fa}.slim-message strong{font-size:.84rem;color:#2156ac}.slim-message p{margin-top:3px}#slim-thread #answer{margin-top:3px}&lt;/style&gt;&lt;style&gt;main{width:100%;margin:0;border:0;border-radius:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;
+&lt;/style&gt;&lt;style&gt;.slim-thread:not([hidden]){display:grid;gap:7px;margin:9px 0}.slim-message{background:#edf4ff;border:1px solid #cbd9ed;border-radius:10px;padding:8px 10px}.slim-user{justify-self:end;background:#f4f6fa}.slim-message strong{font-size:.84rem;color:#2156ac}.slim-message p{margin-top:3px}#slim-thread #answer{margin-top:3px}&lt;/style&gt;&lt;style&gt;html,body{overflow:hidden}main{width:100%;margin:0;border:0;border-radius:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;
 &lt;header&gt;&lt;div&gt;&lt;h1&gt;Rico · Cockpit&lt;/h1&gt;&lt;small&gt;Fictieve gegevens&lt;/small&gt;&lt;/div&gt;&lt;button id=&quot;play&quot; type=&quot;button&quot;&gt;Speel Cockpit-demo af&lt;/button&gt;&lt;/header&gt;
 &lt;div class=&quot;content&quot;&gt;
 &lt;div class=&quot;channels&quot; aria-label=&quot;Communicatie&quot;&gt;&lt;button data-feed=&quot;0&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;feed&quot;&gt;Meldingen &lt;strong&gt;0&lt;/strong&gt;&lt;/button&gt;&lt;button data-feed=&quot;1&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;feed&quot;&gt;Mailbox &lt;strong&gt;0&lt;/strong&gt;&lt;/button&gt;&lt;button data-feed=&quot;2&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;feed&quot;&gt;Teamtaken &lt;strong&gt;0&lt;/strong&gt;&lt;/button&gt;&lt;/div&gt;
@@ -217,7 +217,7 @@ form.addEventListener('submit', event =&gt; {
     answer.textContent = /factur|verlopen|betal/i.test(question)
     ? 'Van de € 78.400 die nog openstaat, is € 9.600 verdeeld over drie verlopen facturen. Ik zou beginnen met Studio Noordlicht (€ 4.200, 21 dagen te laat). Controleer eerst of de betaling intussen is binnengekomen. Staat de factuur nog open? Stuur dan een korte herinnering met het factuurnummer en de vervaldatum.'
     : 'Dit is een demo. Vraag bijvoorbeeld welke openstaande facturen je als eerste moet opvolgen.';
-  }, 1250);
+  }, 1000);
   prompt.value = '';
   fileInput.value = '';
   attachment.textContent = '';
@@ -240,12 +240,12 @@ play.addEventListener('click',() =&gt; {
   metricButtons[0].click();
   paint();
   play.textContent = 'Stop demo';
-  timers = [0,2,1,2,0,1,2,0,2].map((i,n) =&gt; setTimeout(() =&gt; { zero[i]++; paint(); }, (n+1)*400));
-  timers.push(setTimeout(() =&gt; metricButtons[1].click(),4300));
-  timers.push(setTimeout(() =&gt; {period.value='month'; renderFinance();},5600));
-  timers.push(setTimeout(() =&gt; {period.value='ytd'; metricButtons[0].click(); generate.classList.add('demo-click');},6900));
-  timers.push(setTimeout(() =&gt; { generate.click(); generate.classList.remove('demo-click'); }, 8000));
-  timers.push(setTimeout(() =&gt; { form.requestSubmit(); stop(); play.textContent = 'Speel opnieuw af'; }, 11200));
+  timers = [0,2,1,2,0,1,2,0,2].map((i,n) =&gt; setTimeout(() =&gt; { zero[i]++; paint(); }, (n+1)*320));
+  timers.push(setTimeout(() =&gt; metricButtons[1].click(),3400));
+  timers.push(setTimeout(() =&gt; {period.value='month'; renderFinance();},4500));
+  timers.push(setTimeout(() =&gt; {period.value='ytd'; metricButtons[0].click(); generate.classList.add('demo-click');},5600));
+  timers.push(setTimeout(() =&gt; { generate.click(); generate.classList.remove('demo-click'); }, 6500));
+  timers.push(setTimeout(() =&gt; { form.requestSubmit(); stop(); play.textContent = 'Speel opnieuw af'; }, 9000));
 });
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></div></section>
 <style>
@@ -253,7 +253,9 @@ play.addEventListener('click',() =&gt; {
 .cockpit-hero-intro h1{font-size:clamp(2.2rem,4.2vw,4.55rem)}
 .hero .cockpit-trial{background:#ffd466;border-color:#ffd466;color:#172641}
 .hero .cockpit-trial:hover{background:#ffc343;border-color:#ffc343;color:#172641}
-.cockpit-embed{display:block;width:100%;height:780px;border:1px solid #c1d1e9;border-radius:16px;background:#f1f5fb}
+.home-route.dot-route{--route-x:clamp(10px,1vw,18px)}
+@media(min-width:981px){.home-route > .hero{box-sizing:border-box;padding-block:clamp(16px,3vh,32px);min-block-size:calc(100svh - var(--site-header-height,79px));align-content:center}}
+.cockpit-embed{display:block;width:100%;height:680px;border:1px solid #c1d1e9;border-radius:16px;background:#f1f5fb}
 @media(max-width:980px){.hero .cockpit-hero-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>
@@ -262,7 +264,7 @@ play.addEventListener('click',() =&gt; {
   const fitFrame = () => {
     const content = iframe.contentDocument?.querySelector('main');
     if (!content) return;
-    const fit = () => { iframe.style.height = (Math.ceil(content.getBoundingClientRect().height) + 2) + 'px'; };
+    const fit = () => { iframe.style.height = (Math.ceil(Math.max(content.scrollHeight, content.getBoundingClientRect().height)) + 2) + 'px'; };
     new ResizeObserver(fit).observe(content);
     fit();
 
