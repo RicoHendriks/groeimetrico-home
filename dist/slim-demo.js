@@ -46,7 +46,7 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
       observer.unobserve(entry.target);
     }
   }, { threshold: .15 });
-  for (const group of document.querySelectorAll('#koppelingen .journey-cards, .slim-controls')) {
+  for (const group of document.querySelectorAll('#koppelingen .journey-cards, .slim-controls, .safe-demo')) {
     observer.observe(group);
   }
 }
