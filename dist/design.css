@@ -68,8 +68,6 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   .hero-grid { grid-template-columns: 1fr; }
   .wrap { width: calc(100% - 32px); }
 }
-.hero-migration { margin-top: 9px; font-size: .9rem; }
-.hero-migration a { color: var(--brand); text-underline-offset: 3px; }
 
 .migration-flow { grid-column: 1 / -1; margin: 0; padding: clamp(14px, 4vw, 34px); background: #fff; border: 1px solid var(--line); border-radius: 16px; text-align: center; }
 .migration-flow figcaption { font-size: 1.15rem; font-weight: 750; margin-bottom: 18px; }
@@ -212,3 +210,9 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
 .example-person { display: flex; align-items: center; gap: 7px; margin-top: 7px; }
 .example-person .workspace-icon { width: 26px; height: 26px; }
 .example-person svg { width: 16px; height: 16px; }
+
+.hero-migration { display: flex; width: fit-content; max-width: 100%; align-items: center; gap: 9px; margin-top: 12px; color: var(--brand); font-size: .92rem; font-weight: 650; text-decoration: none; border-radius: 8px; }
+.hero-migration:hover { color: #194788; text-decoration: underline; text-underline-offset: 4px; }
+.migration-icon { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 7px; background: #e6effb; }
+.migration-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.hero-migration:hover .migration-icon { background: #dbe8fc; }
