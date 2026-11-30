@@ -1,36 +1,3 @@
-const demo = document.querySelector('#ai-demo');
-const question = demo.querySelector('[data-question]');
-const answer = demo.querySelector('[data-answer]');
-const examples = {
-  facturen: ['Welke facturen vragen aandacht?', 'Er staat € 78.400 open. Daarvan is € 9.600 over tijd, verdeeld over drie facturen. Begin met de oudste en controleer of er sinds het laatste overzicht een betaling is binnengekomen.'],
-  resultaat: ['Hoe ontwikkelt mijn resultaat zich?', 'De cumulatieve winst staat in november op € 131.000, tegenover € 114.000 eind oktober. Dat is een toename van € 17.000 in november. De netto kasstroom staat op € 103.000.'],
-  taken: ['Wat kan mijn team vandaag oppakken?', 'Volg de drie verlopen verkoopfacturen op, controleer de inkoopfacturen voor de betaalronde en loop de urenregistratie van november na.']
-};
-
-function showExample(key) {
-  const [prompt, response] = examples[key];
-  question.textContent = prompt;
-  answer.textContent = response;
-  for (const button of demo.querySelectorAll('[data-example]')) {
-    button.setAttribute('aria-pressed', String(button.dataset.example === key));
-  }
-}
-
-let opener;
-for (const button of document.querySelectorAll('[data-open-ai]')) {
-  button.addEventListener('click', () => {
-    opener = button;
-    showExample(button.dataset.openAi);
-    demo.showModal();
-  });
-}
-
-for (const button of demo.querySelectorAll('[data-example]')) {
-  button.addEventListener('click', () => showExample(button.dataset.example));
-}
-
-demo.addEventListener('close', () => opener?.focus());
-
 const routeDots = [...document.querySelectorAll('.route-dot')];
 const readingRoute = document.querySelector('.dot-route');
 const readingRail = readingRoute?.querySelector('.reading-rail');
