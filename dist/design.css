@@ -461,9 +461,6 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 @media (max-width: 720px) { .migration-options { grid-template-columns: 1fr; } }
 
 .start-offers { margin-block: 18px 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
-.hero-trial { margin-top: 10px; font-size: .92rem; font-weight: 700; }
-.hero-trial a { color: var(--brand); text-underline-offset: .2em; }
-.hero-trial a:hover { text-decoration-thickness: 2px; }
 .start-kicker { margin-bottom: 8px; color: var(--brand); font-weight: 750; }
 #direct-starten h2 em { color: var(--brand); font-style: normal; }
 .start-offers strong { color: var(--brand); font-size: clamp(1.1rem, 2vw, 1.45rem); }
@@ -494,7 +491,7 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .mobile-menu-toggle, .nav .mobile-menu-link { display: none; }
 @media (max-width: 980px) {
   html:has(.has-mobile-menu) { --site-header-height: 65px; }
-  .has-mobile-menu .nav { min-height: 64px; flex-wrap: nowrap; gap: 8px; }
+  .has-mobile-menu .nav { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; min-height: 64px; gap: 8px; }
   .has-mobile-menu .nav > .actions { margin-inline-start: auto; order: 0; gap: 8px; }
   .has-mobile-menu .nav > .actions > .login { display: none; }
   .has-mobile-menu .nav > .actions > .button { min-height: 44px; padding-inline: 10px; font-size: .82rem; }
@@ -523,7 +520,7 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
     width: auto;
     max-block-size: calc(100dvh - var(--site-header-height));
     overflow-y: auto;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 4px;
     padding: 10px max(16px, 4vw);
     border-bottom: 1px solid var(--line);
