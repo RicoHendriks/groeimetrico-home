@@ -132,3 +132,14 @@ for (const brand of document.querySelectorAll('a.brand:has(.brand-art)')) {
     }, 360);
   });
 }
+
+const siteHeader = document.querySelector('.site-header');
+if (siteHeader) {
+  const syncHeaderHeight = () => {
+    const height = siteHeader.getBoundingClientRect().height;
+    document.documentElement.style.setProperty('--site-header-height', `${height}px`);
+  };
+  syncHeaderHeight();
+  if ('ResizeObserver' in window) new ResizeObserver(syncHeaderHeight).observe(siteHeader);
+  else window.addEventListener('resize', syncHeaderHeight);
+}
