@@ -160,7 +160,7 @@ if (cockpitExample) {
 const menuToggle = document.querySelector('.mobile-menu-toggle');
 if (menuToggle) {
   const menu = document.getElementById(menuToggle.getAttribute('aria-controls'));
-  const mobileMenu = window.matchMedia('(max-width: 980px)');
+  const mobileMenu = window.matchMedia('(max-width: 1100px)');
   function setMenu(open) {
     menuToggle.setAttribute('aria-expanded', String(open));
   }
