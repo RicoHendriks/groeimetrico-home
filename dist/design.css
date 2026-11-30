@@ -229,3 +229,6 @@ body { font-family: "Segoe UI", system-ui, sans-serif; }
   .site-header .login svg { display: none; }
   .site-header .actions .button { padding-inline: 8px; font-size: .81rem; }
 }
+
+#platform .communication-example { margin-block: 0; }
+.communication-scope { margin-top: 12px; font-size: .92rem; }
