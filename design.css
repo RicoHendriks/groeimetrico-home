@@ -461,5 +461,10 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 @media (max-width: 720px) { .migration-options { grid-template-columns: 1fr; } }
 
 .start-offers { margin-block: 18px 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
-.start-offers strong { color: var(--brand); }
+.hero-trial { margin-top: 10px; font-size: .92rem; font-weight: 700; }
+.hero-trial a { color: var(--brand); text-underline-offset: .2em; }
+.hero-trial a:hover { text-decoration-thickness: 2px; }
+.start-kicker { margin-bottom: 8px; color: var(--brand); font-weight: 750; }
+#direct-starten h2 em { color: var(--brand); font-style: normal; }
+.start-offers strong { color: var(--brand); font-size: clamp(1.1rem, 2vw, 1.45rem); }
 .start-note + .start-note { margin-top: 7px; }
