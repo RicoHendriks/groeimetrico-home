@@ -459,3 +459,7 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .migration-start { margin-top: 26px; }
 .migration-start .button { margin-top: 10px; }
 @media (max-width: 720px) { .migration-options { grid-template-columns: 1fr; } }
+
+.start-offers { margin-block: 18px 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
+.start-offers strong { color: var(--brand); }
+.start-note + .start-note { margin-top: 7px; }
