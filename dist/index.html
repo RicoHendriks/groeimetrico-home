@@ -453,24 +453,39 @@ play.addEventListener('click',() =&gt; {
 <details><summary>Kan ik een klant mailen of een collega taggen vanuit een factuur?</summary><p>Ja. Vanuit dezelfde factuur kun je de klant mailen of bellen, een collega intern berichten of taggen en een activiteit plannen. Het gesprek en de opvolging blijven bij de factuur. <a href="#platform">Bekijk het factuurvoorbeeld</a>.</p></details>
 <details><summary>Hoe neem ik mijn bestaande boekhouding mee?</summary><p>Laat AI een Excel-importbestand voorbereiden op basis van je digitale facturen en bonnen. Laad het gecontroleerde bestand samen met de documenten in Rico. in. Je kunt ook een API-koppeling combineren met een XAF-bestand uit hetzelfde pakket om de aansluiting te controleren. Slim overstappen is beschikbaar voor Moneybird, e-Boekhouden.nl en SnelStart. <a href="#overstappen">Bekijk de overstaproutes</a>.</p></details>
 <details><summary>Wat gebeurt er na de proefperiode?</summary><p>Na 30 dagen kies je zelf of je doorgaat met een betaald abonnement.</p></details>
-<details><summary>Hoe kan ik beginnen met Rico.?</summary><p>Heb je al een account, dan kun je <a href="https://app.groeimetrico.nl/">inloggen in de app</a>. Zelf een account aanmaken is in voorbereiding. Bij <a href="#direct-starten">Direct starten</a> vind je de gratis proefperiode en tarieven.</p></details>
+<details><summary>Hoe kan ik beginnen met Rico.?</summary><p>Heb je al een account, dan kun je <a href="https://app.groeimetrico.nl/">inloggen in de app</a>. Bij <a href="#direct-starten">Direct starten</a> vind je de proefperiode en abonnementen.</p></details>
 </div>
 </div>
 </section>
 <section id="direct-starten" class="section white"><div class="wrap">
 <p class="start-kicker">Direct starten</p>
 <h2>30 dagen <em>gratis uitproberen</em></h2>
-<p>Verken tijdens de proefperiode de Cockpit, je administratie en de workflows in Rico. Na 30 dagen kies je zelf of je betaald verdergaat.</p>
+<p>Ontdek hoe Rico je helpt met boekhouden, factureren en samenwerken. Na de proefperiode kies je zelf of je met een betaald abonnement verdergaat.</p>
 <ul class="journey-cards start-offers" aria-label="Abonnementen">
-<li class="tile"><h3>Rico Basis</h3><strong>&euro; 24,95 per maand</strong><p>1 werkplek voor de eigenaar en 5 GB documentopslag. Toegang voor &eacute;&eacute;n externe accountant is inbegrepen.</p></li>
-<li class="tile"><h3>Rico Team</h3><strong>&euro; 39,95 per maand</strong><p>3 gebruikers inclusief eigenaar, met 15 GB gedeelde documentopslag. Beschikbaar zodra de teamautomatisering klaar is.</p></li>
+<li class="tile"><h3>Rico Basis</h3><p class="rico-price"><strong>€ 19,95</strong> per maand</p><p class="rico-term">Voor de eerste 6 betaalde maanden</p><p>Voor ondernemers die hun administratie zelf regelen. Inclusief 1 werkplek, 5 GB documentopslag en toegang voor 1 externe accountant.</p></li>
+<li class="tile"><h3>Rico Team</h3><p class="rico-price"><strong>€ 29,95</strong> per maand</p><p class="rico-term">Voor de eerste 6 betaalde maanden</p><p>Voor bedrijven die samen aan hun administratie werken. Inclusief 3 gebruikers, waaronder de eigenaar, en 15 GB gedeelde documentopslag.</p><p class="start-note">Beschikbaar zodra de teamautomatisering gereed is.</p></li>
 </ul>
-<div class="start-intro"><strong>Introductieaanbod voor Rico Basis</strong><p><strong>De eerste 6 maanden &euro; 19,95 per maand.</strong> Daarna &euro; 24,95 per maand.</p></div>
-<p class="start-note">Maandelijks opzegbaar per volgende verlengdatum. De verlengdatum volgt je startdag.</p>
-<p class="start-note">Een extra gebruiker kost &euro; 5 per maand en voegt 5 GB toe aan de gedeelde opslag. Extra opslag kost &euro; 5 per 25 GB per maand. Alle prijzen zijn exclusief btw.</p>
-<p class="start-note">Zelf een proefaccount aanmaken is in voorbereiding.</p>
+<details class="rico-renewal"><summary>Tarieven na de introductieperiode</summary><p>Vanaf de zevende betaalde maand kost Rico Basis € 24,95 per maand en Rico Team € 39,95 per maand.</p></details>
+<h3 class="rico-extra-title">Breid je abonnement uit</h3>
+<ul class="journey-cards rico-extras" aria-label="Uitbreidingen">
+<li class="tile"><h4>Extra gebruiker</h4><p><strong>€ 5 per maand</strong> per extra gebruiker</p><p>Inclusief 5 GB extra gedeelde documentopslag.</p></li>
+<li class="tile"><h4>Extra documentopslag</h4><p><strong>€ 5 per maand</strong> per extra bundel</p><p>25 GB extra documentopslag per bundel.</p></li>
+</ul>
+<p class="start-note">Alle prijzen zijn exclusief btw. Je kunt maandelijks opzeggen tegen de volgende verlengdatum. Die volgt de startdatum van je abonnement.</p>
 <div class="actions start-actions"><a class="button" href="https://app.groeimetrico.nl/">Probeer gratis uit</a></div>
 </div></section>
+<style>
+#direct-starten .rico-price{margin:.5rem 0 0;color:var(--ink)}
+#direct-starten .rico-price strong{font-size:clamp(2rem,4vw,2.85rem);line-height:1.15;letter-spacing:-.05em}
+#direct-starten .rico-term{margin:.3rem 0 .9rem;font-weight:700;color:#2156ac}
+#direct-starten .rico-renewal{margin:1rem 0 1.6rem}
+#direct-starten .rico-renewal summary{cursor:pointer;color:#2156ac;font-weight:650}
+#direct-starten .rico-renewal p{margin-top:.4rem}
+#direct-starten .rico-extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:.65rem 0 1rem}
+#direct-starten .rico-extras h4{margin:0 0 .4rem;font-size:1rem}
+#direct-starten .rico-extras p+p{margin-top:.3rem}
+@media(max-width:600px){#direct-starten .rico-extras{grid-template-columns:1fr}}
+</style>
 </main>
 <footer class="foot"><div class="wrap"><a class="brand" href="./" aria-label="Rico. | groeimetrico.nl, naar home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 64" class="brand-art" width="126" height="45" aria-hidden="true" focusable="false"><path fill="#2156AC" d="M14 4h36a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10H14A10 10 0 0 1 4 50V14A10 10 0 0 1 14 4Z"/>
 <path fill="#FFD466" d="M11 26h13a15 15 0 1 1-3 13l-10-4Z"/>
