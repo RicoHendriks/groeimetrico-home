@@ -44,6 +44,7 @@ workspace.querySelector('.invoice-actions').addEventListener('click', (event) =>
 });
 
 actionForm.addEventListener('submit', (event) => {
+  if (event.submitter?.hasAttribute('data-cancel-action')) return;
   event.preventDefault();
   const entry = actionInput.value.trim();
   if (!entry) {
