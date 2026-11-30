@@ -143,3 +143,16 @@ if (siteHeader) {
   if ('ResizeObserver' in window) new ResizeObserver(syncHeaderHeight).observe(siteHeader);
   else window.addEventListener('resize', syncHeaderHeight);
 }
+
+const cockpitExample = document.querySelector('#cockpit-voorbeeld');
+if (cockpitExample) {
+  function openCockpitExample() {
+    cockpitExample.open = true;
+    cockpitExample.querySelector('summary').focus({ preventScroll: true });
+  }
+
+  for (const link of document.querySelectorAll('a[href="#cockpit-voorbeeld"]')) {
+    link.addEventListener('click', openCockpitExample);
+  }
+  if (window.location.hash === '#cockpit-voorbeeld') openCockpitExample();
+}
