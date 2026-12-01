@@ -487,17 +487,17 @@ play.addEventListener('click',() =&gt; {
 <p class="start-kicker">Direct starten</p>
 <h2>30 dagen <em>gratis uitproberen</em></h2>
 <p>Ontdek hoe Rico je helpt met boekhouden, factureren en samenwerken. Na de proefperiode kies je zelf of je met een betaald abonnement verdergaat.</p>
-<ul class="journey-cards start-offers" aria-label="Abonnementen">
+<div class="rico-price-layout"><div><ul class="journey-cards start-offers" aria-label="Abonnementen">
 <li class="tile"><h3>Rico Basis</h3><p class="rico-price"><strong>€ 19,95</strong> per maand</p><p class="rico-term">Voor de eerste 6 betaalde maanden</p><p>Voor ondernemers die hun administratie zelf regelen. Inclusief 1 werkplek, 5 GB documentopslag en toegang voor 1 externe accountant.</p></li>
 <li class="tile"><h3>Rico Team</h3><p class="rico-price"><strong>€ 29,95</strong> per maand</p><p class="rico-term">Voor de eerste 6 betaalde maanden</p><p>Voor bedrijven die samen aan hun administratie werken. Inclusief 3 gebruikers, waaronder de eigenaar, en 15 GB gedeelde documentopslag.</p><p class="start-note">Beschikbaar zodra de teamautomatisering gereed is.</p></li>
 </ul>
 <details class="rico-renewal"><summary>Tarieven na de introductieperiode</summary><p>Vanaf de zevende betaalde maand kost Rico Basis € 24,95 per maand en Rico Team € 39,95 per maand.</p></details>
-<h3 class="rico-extra-title">Breid je abonnement uit</h3>
+</div><div class="rico-price-addons"><h3 class="rico-extra-title">Breid je abonnement uit</h3>
 <ul class="journey-cards rico-extras" aria-label="Uitbreidingen">
 <li class="tile"><h4>Extra gebruiker</h4><p><strong>€ 5 per maand</strong> per extra gebruiker</p><p>Inclusief 5 GB extra gedeelde documentopslag.</p></li>
 <li class="tile"><h4>Extra documentopslag</h4><p><strong>€ 5 per maand</strong> per extra bundel</p><p>25 GB extra documentopslag per bundel.</p></li>
 </ul>
-<p class="start-note">Alle prijzen zijn exclusief btw. Je kunt maandelijks opzeggen tegen de volgende verlengdatum. Die volgt de startdatum van je abonnement.</p>
+</div></div><p class="start-note">Alle prijzen zijn exclusief btw. Je kunt maandelijks opzeggen tegen de volgende verlengdatum. Die volgt de startdatum van je abonnement.</p>
 <div class="actions start-actions"><a class="button" href="https://app.groeimetrico.nl/">Probeer gratis uit</a></div>
 </div></section>
 <style>
@@ -510,6 +510,15 @@ play.addEventListener('click',() =&gt; {
 #direct-starten .rico-extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:.65rem 0 1rem}
 #direct-starten .rico-extras h4{margin:0 0 .4rem;font-size:1rem}
 #direct-starten .rico-extras p+p{margin-top:.3rem}
+@media(min-width:1200px){
+  #direct-starten{padding-block:clamp(24px,4vh,44px)}
+  #direct-starten .rico-price-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;gap:clamp(18px,2.4vw,36px);margin-top:20px}
+  #direct-starten .start-offers{margin-top:0}
+  #direct-starten .rico-extras{grid-template-columns:minmax(0,1fr);gap:8px;margin:.45rem 0 0}
+  #direct-starten .rico-extras .tile{padding:12px 16px}
+  #direct-starten .rico-renewal{margin:.65rem 0}
+  #direct-starten .start-actions{margin-top:8px}
+}
 @media(max-width:600px){#direct-starten .rico-extras{grid-template-columns:1fr}}
 </style>
 <section id="koppelingen" class="section white"><a class="route-dot" href="#veilig" aria-label="Volgend punt: Veilig" title="Veilig"></a><div class="wrap"><p class="journey-label">Verbind</p><h2>Breng je werktools samen in Rico.</h2><p>Koppel de tools die je team dagelijks gebruikt. Zo komen betalingen, berichten, afspraken en informatie samen op één plek. Welke koppelingen beschikbaar zijn, hangt af van je accountinrichting.</p>
