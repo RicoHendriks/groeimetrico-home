@@ -348,7 +348,7 @@ play.addEventListener('click',() =&gt; {
 </section>
 </div>
 </section>
-<section id="functies" class="section figures-section"><a class="route-dot" href="#belastingen" aria-label="Volgend punt: Belastingen" title="Belastingen"></a><div class="wrap"><p class="journey-label">Cijfers</p><h2>Stel je eigen financieel overzicht samen</h2><p>Kies wat je in de Cockpit wilt volgen. Je rapportages komen uit dezelfde boekhouding, zodat je resultaat, cashflow en omzetverdeling direct in Rico. kunt analyseren zonder losse Excel- of Power BI-rapportages.</p><figure class="finance-preview" aria-labelledby="finance-caption">
+<section id="functies" class="section figures-section"><a class="route-dot" href="#belastingen" aria-label="Volgend punt: Belastingen" title="Belastingen"></a><div class="wrap"><p class="journey-label">Cijfers</p><h2>Stel je eigen financieel overzicht samen</h2><p>Volg je resultaat, balans, kasstroom en omzetverdeling vanuit dezelfde boekhouding. Kies zelf wat je in de Cockpit wilt zien.</p><figure class="finance-preview" aria-labelledby="finance-caption">
 <figcaption id="finance-caption"><strong>Financieel overzicht</strong><span>Fictieve cijfers · januari t/m november 2026</span></figcaption>
 <div class="finance-grid">
   <section class="tile finance-card"><h3>Winst &amp; verlies</h3><dl>
@@ -357,6 +357,14 @@ play.addEventListener('click',() =&gt; {
     <div><dt>Overige kosten</dt><dd>− € 451.000</dd></div>
     <div class="finance-total"><dt>Winst</dt><dd>€ 131.000</dd></div>
   </dl></section>
+<style>
+@media(min-width:1440px){
+  #functies{padding-block:clamp(24px,4vh,44px)}
+  #functies .finance-preview{margin-top:20px}
+  #functies .finance-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+  #functies .finance-card{padding:16px}
+}
+</style>
   <section class="tile finance-card"><h3>Balans</h3><p>Stand per 30 november 2026</p><dl>
     <div><dt>Vaste activa</dt><dd>€ 171.100</dd></div>
     <div><dt>Vlottende activa</dt><dd>€ 284.900</dd></div>
