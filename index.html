@@ -463,7 +463,99 @@ play.addEventListener('click',() =&gt; {
 #direct-starten .rico-extras p+p{margin-top:.3rem}
 @media(max-width:600px){#direct-starten .rico-extras{grid-template-columns:1fr}}
 </style>
-<section id="koppelingen" class="section white"><a class="route-dot" href="#veilig" aria-label="Volgend punt: Veilig" title="Veilig"></a><div class="wrap"><p class="journey-label">Verbind</p><h2>Breng je werktools samen in Rico.</h2><p>Koppel de tools die je team dagelijks gebruikt. Zo komen betalingen, berichten, afspraken en informatie samen op één plek. Welke koppelingen beschikbaar zijn, hangt af van je accountinrichting.</p><ul class="journey-cards"><li class="tile"><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 9 12 4l9 5M4 20h16M6 10v7m6-7v7m6-7v7"/></svg></span><strong>Bank</strong><p>Bekijk banktransacties bij je boekhouding. Betaal en storneer direct vanuit Rico.</p></li><li class="tile"><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5h18v12H9l-6 4zM3 5l9 7 9-7"/></svg></span><strong>E-mail en WhatsApp</strong><p>Mail facturen en aanmaningen automatisch. Houd interne en externe communicatie bij de juiste klant, factuur of het juiste dossier.</p></li><li class="tile"><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg></span><strong>ChatGPT</strong><p>AI via OpenAI in Slim werken.</p></li><li class="tile"><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5h18v14H3zM3 10h18M6 15h4"/></svg></span><strong>Adyen en Mollie</strong><p>Laat klanten via iDEAL betalen met een QR-code en stel automatische incasso in.</p></li><li class="tile"><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4m-9 5h6m-6 4h6"/></svg></span><strong>Peppol</strong><p>Elektronische facturatie.</p></li><li class="tile"><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h16v14H4zM4 10h16M8 3v5m8-5v5"/></svg></span><strong>Kalender</strong><p>Koppel agenda’s zoals Google Agenda en beheer je afspraken vanuit Rico.</p></li></ul></div></section>
+<section id="koppelingen" class="section white"><a class="route-dot" href="#veilig" aria-label="Volgend punt: Veilig" title="Veilig"></a><div class="wrap"><p class="journey-label">Verbind</p><h2>Breng je werktools samen in Rico.</h2><p>Koppel de tools die je team dagelijks gebruikt. Zo komen betalingen, berichten, afspraken en informatie samen op één plek. Welke koppelingen beschikbaar zijn, hangt af van je accountinrichting.</p>
+<div id="rico-verbind-preview">
+  <style>
+    #rico-verbind-preview{--ink:#172641;--blue:#2156ac;--yellow:#ffd466;--line:#cbd9ed;color:var(--ink);background:transparent;padding:0;font:1rem/1.5 system-ui,sans-serif}
+    #rico-verbind-preview *{box-sizing:border-box}
+    #rico-verbind-preview h2,#rico-verbind-preview p{margin:0}
+    #rico-verbind-preview h2{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.13;letter-spacing:-.04em;margin-bottom:.5rem}
+    #rico-verbind-preview .rv-map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);align-items:center;margin:1.5rem 0 1rem}
+    #rico-verbind-preview .rv-column{display:grid;gap:.55rem}
+    #rico-verbind-preview button{font:inherit;min-height:44px;background:white;border:1px solid var(--line);border-radius:8px;color:var(--ink);cursor:pointer}
+    #rico-verbind-preview button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+    #rico-verbind-preview .rv-provider{position:relative;width:calc(100% - 24px);text-align:left;padding:.45rem .65rem;font-weight:650;overflow-wrap:anywhere}
+    #rico-verbind-preview .rv-right .rv-provider{margin-left:24px}
+    #rico-verbind-preview .rv-provider::after{content:'';position:absolute;top:50%;left:100%;width:25px;height:2px;background:var(--line)}
+    #rico-verbind-preview .rv-right .rv-provider::after{left:auto;right:100%}
+    #rico-verbind-preview .rv-provider[aria-pressed=true]{border-color:#a87000;background:#fff3ce}
+    #rico-verbind-preview .rv-provider[aria-pressed=true]::after{background:#a87000;animation:rv-connect .55s both;transform-origin:left}
+    #rico-verbind-preview .rv-right .rv-provider[aria-pressed=true]::after{transform-origin:right}
+    @keyframes rv-connect{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    #rico-verbind-preview .rv-hub{min-width:0;background:#172641;color:white;border-radius:16px;padding:1rem;overflow-wrap:anywhere}
+    #rico-verbind-preview .rv-brand{font-size:1.6rem;letter-spacing:-.055em;font-weight:800}
+    #rico-verbind-preview .rv-brand span{color:var(--yellow)}
+    #rico-verbind-preview .rv-result{margin-top:.65rem;min-height:7em;color:#e3edff}
+    #rico-verbind-preview .rv-result strong{display:block;color:white;margin-bottom:.25rem}
+    #rico-verbind-preview .rv-play{padding:.45rem .85rem;background:var(--yellow);border-color:#a87000;font-weight:700}
+    @media(max-width:570px){#rico-verbind-preview .rv-map{grid-template-columns:1fr 1fr;gap:.55rem}#rico-verbind-preview .rv-hub{grid-column:1/-1;grid-row:2}#rico-verbind-preview .rv-provider{width:100%}#rico-verbind-preview .rv-right .rv-provider{margin:0}#rico-verbind-preview .rv-provider::after{display:none}#rico-verbind-preview .rv-result{min-height:0}}
+    @media(prefers-reduced-motion:reduce){#rico-verbind-preview .rv-provider[aria-pressed=true]::after{animation:none}}
+  </style>
+  <div class="rv-map">
+    <div class="rv-column">
+      <button class="rv-provider" type="button" aria-pressed="true">Bank</button>
+      <button class="rv-provider" type="button" aria-pressed="false">E-mail</button>
+      <button class="rv-provider" type="button" aria-pressed="false">WhatsApp Business</button>
+      <button class="rv-provider" type="button" aria-pressed="false">ChatGPT via OpenAI</button>
+    </div>
+    <div class="rv-hub">
+      <div class="rv-brand">Rico<span>.</span></div>
+      <div class="rv-result" aria-live="polite">
+        <strong data-rv-title>Banktransacties bij je boekhouding</strong>
+        <p data-rv-copy>Je ziet welke betalingen zijn binnengekomen en kunt ze koppelen aan openstaande facturen.</p>
+      </div>
+    </div>
+    <div class="rv-column rv-right">
+      <button class="rv-provider" type="button" aria-pressed="false">Adyen</button>
+      <button class="rv-provider" type="button" aria-pressed="false">Mollie</button>
+      <button class="rv-provider" type="button" aria-pressed="false">Peppol</button>
+      <button class="rv-provider" type="button" aria-pressed="false">Kalender</button>
+    </div>
+  </div>
+  <button class="rv-play" type="button">Speel animatie af</button>
+  <script>
+    (() => {
+      const root = document.getElementById('rico-verbind-preview');
+      const providers = [...root.querySelectorAll('.rv-provider')];
+      const play = root.querySelector('.rv-play');
+      const title = root.querySelector('[data-rv-title]');
+      const copy = root.querySelector('[data-rv-copy]');
+      const examples = [
+        ['Banktransacties bij je boekhouding','Je ziet welke betalingen zijn binnengekomen en kunt ze koppelen aan openstaande facturen.'],
+        ['Facturen en herinneringen per e-mail','Verstuur je facturen en volg openstaande betalingen op vanuit je administratie.'],
+        ['Klantcontact via WhatsApp Business','Breng WhatsApp-berichten samen met je andere klantcommunicatie.'],
+        ['Een antwoord over je cijfers','Vraag in Slim werken welke facturen over tijd zijn en welke je als eerste kunt opvolgen.'],
+        ['Een betaling via Adyen','Laat klanten via iDEAL betalen met een QR-code op de factuur.'],
+        ['Een betaling via Mollie','Maak betalen eenvoudiger met iDEAL en stel automatische incasso in wanneer je die gebruikt.'],
+        ['Een e-factuur via Peppol','Wissel e-facturen uit via Peppol en verwerk ze in je administratie.'],
+        ['Afspraken in je agenda','Koppel bijvoorbeeld Google Agenda om afspraken in Rico te zien en te beheren.']
+      ];
+      let step = 0;
+      let interval;
+      function show(index) {
+        step = index;
+        providers.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+        [title.textContent, copy.textContent] = examples[index];
+      }
+      function stop() {
+        clearInterval(interval);
+        interval = undefined;
+        play.textContent = step === examples.length - 1 ? 'Speel opnieuw af' : 'Speel animatie af';
+      }
+      providers.forEach((button, index) => button.addEventListener('click', () => { show(index); stop(); }));
+      play.addEventListener('click', () => {
+        if (interval !== undefined) { stop(); return; }
+        show(0);
+        play.textContent = 'Stop animatie';
+        interval = setInterval(() => {
+          show(step + 1);
+          if (step === examples.length - 1) stop();
+        }, 1900);
+      });
+    })();
+  </script>
+</div>
+</div></section>
 <section id="veilig" class="section">
 <a class="route-dot" href="#faq" aria-label="Volgend punt: Veelgestelde vragen" title="Veelgestelde vragen"></a>
 <div class="wrap safe-layout">
