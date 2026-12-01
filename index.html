@@ -34,7 +34,7 @@
 <circle class="brand-punctuation" cx="169" cy="43.5" r="4.5" fill="#FFD466" stroke="currentColor" stroke-width="1.3"/><path class="brand-wink" d="M30 30q3-3 6 0" fill="none" stroke="#172641" stroke-width="2.4" stroke-linecap="round"/></svg>
 </a>
 <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
-<nav id="site-menu" aria-label="Hoofdnavigatie"><a href="#ai">Processen</a><a href="#slim">Slim</a><a href="#functies">Cijfers</a><a href="#platform">Team</a><a href="#overstappen">Overstappen</a><a href="#direct-starten">Prijzen</a><a href="#koppelingen">Verbind</a><a href="#veilig">Veilig</a><a class="mobile-menu-link" href="#faq">Veelgestelde vragen</a><a class="mobile-menu-link" href="https://app.groeimetrico.nl/">Inloggen</a></nav>
+<nav id="site-menu" aria-label="Hoofdnavigatie"><a href="#ai">Processen</a><a href="#slim">Slim</a><a href="#functies">Cijfers</a><a href="#belastingen">Belastingen</a><a href="#platform">Team</a><a href="#overstappen">Overstappen</a><a href="#direct-starten">Prijzen</a><a href="#koppelingen">Verbind</a><a href="#veilig">Veilig</a><a class="mobile-menu-link" href="#faq">Veelgestelde vragen</a><a class="mobile-menu-link" href="https://app.groeimetrico.nl/">Inloggen</a></nav>
 <div class="actions"><a class="login" href="https://app.groeimetrico.nl/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></svg><span>Inloggen</span></a><a class="button" href="#direct-starten">Registreren</a></div>
 </div></header>
 <main id="inhoud" class="dot-route home-route"><div class="reading-rail" aria-hidden="true"><div class="rail-window"><span class="rail-cue"></span></div></div>
@@ -348,7 +348,7 @@ play.addEventListener('click',() =&gt; {
 </section>
 </div>
 </section>
-<section id="functies" class="section figures-section"><a class="route-dot" href="#platform" aria-label="Volgend punt: Team" title="Team"></a><div class="wrap"><p class="journey-label">Cijfers</p><h2>Stel je eigen financieel overzicht samen</h2><p>Kies wat je in de Cockpit wilt volgen. Je rapportages komen uit dezelfde boekhouding, zodat je resultaat, cashflow en omzetverdeling direct in Rico. kunt analyseren zonder losse Excel- of Power BI-rapportages.</p><figure class="finance-preview" aria-labelledby="finance-caption">
+<section id="functies" class="section figures-section"><a class="route-dot" href="#belastingen" aria-label="Volgend punt: Belastingen" title="Belastingen"></a><div class="wrap"><p class="journey-label">Cijfers</p><h2>Stel je eigen financieel overzicht samen</h2><p>Kies wat je in de Cockpit wilt volgen. Je rapportages komen uit dezelfde boekhouding, zodat je resultaat, cashflow en omzetverdeling direct in Rico. kunt analyseren zonder losse Excel- of Power BI-rapportages.</p><figure class="finance-preview" aria-labelledby="finance-caption">
 <figcaption id="finance-caption"><strong>Financieel overzicht</strong><span>Fictieve cijfers · januari t/m november 2026</span></figcaption>
 <div class="finance-grid">
   <section class="tile finance-card"><h3>Winst &amp; verlies</h3><dl>
@@ -378,6 +378,43 @@ play.addEventListener('click',() =&gt; {
     <p class="finance-insight">Na een terugval in april stijgt de cumulatieve kasstroom naar € 103.000 in november.</p>
   </section>
 </div></figure></div></section>
+<section id="belastingen" class="section" aria-labelledby="tax-heading">
+<a class="route-dot" href="#platform" aria-label="Volgend punt: Team" title="Team"></a>
+<div class="wrap tax-layout">
+<div><p class="journey-label">Belastingen</p>
+<h2 id="tax-heading">Je aangifte begint bij je boekhouding.</h2>
+<p>Zie wat klaarstaat, wat je nog moet controleren en welke cijfers je nodig hebt.</p>
+<ul class="tax-types">
+<li class="tile"><strong>Btw</strong><p>Bekijk de btw over je omzet en je voorbelasting per aangiftetijdvak.</p></li>
+<li class="tile"><strong>ICP</strong><p>Bekijk de gegevens voor je opgaaf van leveringen en diensten binnen de EU.</p></li>
+<li class="tile"><strong>Inkomstenbelasting</strong><p>Verzamel de cijfers uit je administratie voor de voorbereiding van je aangifte.</p></li>
+<li class="tile"><strong>Vennootschapsbelasting</strong><p>Houd zicht op je resultaat en wat je opzijzet voor winstbelasting.</p></li>
+</ul></div>
+<div class="tile tax-example">
+<div class="tax-example-head"><h3>Btw-aangifte</h3><span>Voorbeeldgegevens</span></div>
+<p class="tax-period">4e kwartaal</p>
+<ol class="tax-steps"><li>Cijfers ophalen</li><li>Controleren</li><li>Overzicht</li></ol>
+<details class="tax-check"><summary>1 boeking vraagt controle</summary><p>Controleer het btw-tarief op de voorbeeldfactuur voordat je het overzicht gebruikt.</p></details>
+<dl><div><dt>Btw over omzet</dt><dd>€ 4.200</dd></div><div><dt>Voorbelasting</dt><dd>− € 1.500</dd></div><div><dt>Te betalen</dt><dd>€ 2.700</dd></div></dl>
+<details class="tax-overview"><summary>Bekijk aangifteoverzicht</summary><p>In dit voorbeeld trek je € 1.500 voorbelasting af van € 4.200 btw over omzet. Het voorlopige bedrag voor dit kwartaal is € 2.700.</p></details>
+</div></div></section>
+<style>
+#belastingen .tax-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px)}
+#belastingen .tax-types{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#belastingen .tax-types .tile{padding:14px;overflow-wrap:anywhere}
+#belastingen .tax-types p{margin-top:5px}
+#belastingen .tax-example-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+#belastingen .tax-example-head span,#belastingen .tax-check{background:#fff1c9;border-radius:8px;padding:6px 10px}
+#belastingen .tax-period{margin-top:6px}
+#belastingen .tax-steps{display:flex;flex-wrap:wrap;gap:5px 25px;padding-left:22px;margin:12px 0}
+#belastingen .tax-check summary,#belastingen .tax-overview summary{cursor:pointer;font-weight:700}
+#belastingen .tax-check p,#belastingen .tax-overview p{margin-top:7px}
+#belastingen .tax-example dl div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #d6e0ef}
+#belastingen .tax-example dl div:last-child{font-weight:750}
+#belastingen dd{margin:0;white-space:nowrap}
+#belastingen .tax-overview summary{color:#2156ac}
+@media(max-width:850px){#belastingen .tax-layout{grid-template-columns:minmax(0,1fr)}}
+</style>
 <section id="platform" class="section white">
 <a class="route-dot" href="#overstappen" aria-label="Volgend punt: Overstappen" title="Overstappen"></a>
 <div class="wrap">
