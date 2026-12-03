@@ -74,6 +74,23 @@ html,body{overflow:hidden}main{width:100%;margin:0;border:0;border-radius:0}&lt;
 .slim-composer .send-button{grid-area:send}
 #slim-attachment{grid-area:file}
 .slim-thread .slim-message{padding:6px 9px}
+.mobile-cockpit main{transform-origin:top center}
+.mobile-cockpit body{font-size:14px;line-height:1.3}
+.mobile-cockpit header{padding:7px 9px}
+.mobile-cockpit .content{padding:6px;gap:5px}
+.mobile-cockpit .cards{grid-template-columns:minmax(0,1fr);gap:5px}
+.mobile-cockpit .demo-finance{grid-column:auto}
+.mobile-cockpit .stack{gap:5px}
+.mobile-cockpit .panel,.mobile-cockpit .card{padding:6px 8px}
+.mobile-cockpit .channels{gap:4px}
+.mobile-cockpit .channels button{justify-content:center;min-height:36px}
+.mobile-cockpit .finance-controls{margin:4px 0}
+.mobile-cockpit .demo-finance .amount{margin-top:3px}
+.mobile-cockpit #finance-plot{height:94px;margin-top:1px}
+.mobile-cockpit .slim-thread:not([hidden]){gap:4px;margin:4px 0}
+.mobile-cockpit .slim-thread .slim-message{padding:4px 6px}
+.mobile-cockpit .slim-composer{margin-top:4px}
+.mobile-cockpit .lists{margin-top:3px}
 &lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;
 &lt;header&gt;&lt;div&gt;&lt;h1&gt;Rico · Cockpit&lt;/h1&gt;&lt;small&gt;Fictieve gegevens&lt;/small&gt;&lt;/div&gt;&lt;button id=&quot;play&quot; type=&quot;button&quot;&gt;Speel Cockpit-demo af&lt;/button&gt;&lt;/header&gt;
 &lt;div class=&quot;content&quot;&gt;
@@ -274,7 +291,28 @@ play.addEventListener('click',() =&gt; {
   const fitFrame = () => {
     const content = iframe.contentDocument?.querySelector('main');
     if (!content) return;
-    const fit = () => { iframe.style.height = (Math.ceil(Math.max(content.scrollHeight, content.getBoundingClientRect().height)) + 2) + 'px'; };
+    const mobile = window.matchMedia('(max-width: 600px)');
+    const root = iframe.contentDocument.documentElement;
+    const target = iframe.parentElement;
+    const fit = () => {
+      root.classList.toggle('mobile-cockpit', mobile.matches);
+      if (!mobile.matches) {
+        content.style.transform = '';
+        iframe.style.height = (Math.ceil(Math.max(content.scrollHeight, content.getBoundingClientRect().height)) + 2) + 'px';
+        return;
+      }
+
+      const naturalHeight = Math.max(content.scrollHeight, content.offsetHeight);
+      const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      const scrollMargin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+      const viewportHeight = window.visualViewport?.height ?? window.innerHeight;
+      const availableHeight = Math.max(1, viewportHeight - scrollPadding - scrollMargin - 10);
+      const scale = Math.min(1, availableHeight / naturalHeight);
+      content.style.transform = scale < 1 ? 'scale(' + scale + ')' : '';
+      iframe.style.height = (Math.ceil(naturalHeight * scale) + 2) + 'px';
+    };
+    window.addEventListener('resize', fit);
+    window.visualViewport?.addEventListener('resize', fit);
     new ResizeObserver(fit).observe(content);
     fit();
 
