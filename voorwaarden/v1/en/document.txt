@@ -1,0 +1,35 @@
+Groei met Rico SaaS Terms
+
+Version 1
+
+1. Parties and scope
+
+Rico Hendriks, Den Hof 4, 5825 KZ Overloon, Dutch Chamber of Commerce number 68731787, trading as Groei met Rico (Rico), provides online bookkeeping software to businesses. The customer is the business or organisation that subscribes. Anyone ordering on its behalf must be authorised to do so. The order, these terms and the data processing agreement form the agreement. The data processing agreement prevails for personal data processed on the customer’s instructions.
+
+2. Service, workspace and access
+
+Rico provides access to the chosen plan for the subscription period. The order specifies included features and usage limits. The owner manages the workspace, individual accounts and permissions. One external accountant can have an account with accountant permissions within the starting price. The owner can revoke access. The customer keeps sign-in details confidential, sets appropriate permissions and reports suspected misuse to support@groeimetrico.nl.
+
+Rico supports the customer’s bookkeeping. The customer remains responsible for submitted data, reviewing entries, exports and automation or AI-generated suggestions, and complying with statutory filing and retention obligations. Integrations are subject to the relevant provider’s capabilities and the customer’s authorisation.
+
+3. Plans, prices and usage
+
+Before acceptance, checkout displays the plan, prices in euros excluding and including VAT, selected users and storage bundles, the initial payment and the price after any introductory period. Each additional user costs €5 per month. Each additional 25 GB document storage bundle costs €5 per month. These amounts exclude VAT. The owner sees the updated total before confirming an increase. Rico may refuse new uploads when the storage limit is reached. The owner confirms any paid storage bundle.
+
+Customers who start Rico Team within six months of launch pay an introductory €29.95 per month for their first six paid months. From month seven, the price displayed at purchase applies, subject to a subsequent price change announced under section 6. Checkout displays the Rico Basis and standard Rico Team prices.
+
+4. Payment, renewal and invoices
+
+The paid period starts after the first successful iDEAL payment through Mollie. The customer gives separate consent for recurring monthly SEPA Direct Debit. Renewal and collection follow the monthly renewal date. If a month has no corresponding calendar day, its last day applies. Checkout shows the first renewal date. If payment fails or is reversed, Rico informs the customer and provides an opportunity to resolve it. A further attempt uses the amount and period specified in the notice. Invoices are sent to the billing email and provided to the owner as PDFs in the portal.
+
+5. Cancellation, termination and export
+
+The owner can cancel on the subscription page using Cancel subscription. Rico shows the end date before confirmation and confirms cancellation electronically. Paid access runs until the next renewal date. Rico starts no further collections from that date. A collection already initiated is handled separately. During the subscription, the customer may use the available export features. At cancellation, Rico explains the applicable access to exports and invoices and the deletion timetable. The data processing agreement governs return and deletion of workspace data.
+
+6. Maintenance, changes and suspension
+
+Rico maintains the service and handles incident reports through support. Where possible, Rico announces planned maintenance and material changes in advance. If a price or terms change adversely, Rico informs the customer before it takes effect and allows cancellation before that date. Rico may restrict access immediately in response to a security incident, legal obligation or serious misuse. When payment is overdue, Rico provides a warning and time to remedy where possible before restricting access.
+
+7. Confidentiality, rights and liability
+
+The parties keep each other’s confidential information confidential. The customer retains rights to submitted data. Rico retains rights to the software and documentation. A party that identifies a breach reports it promptly and allows a reasonable remedy period where remediation is possible. Applicable statutory rules govern liability. Dutch law applies.
