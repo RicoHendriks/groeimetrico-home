@@ -57,27 +57,64 @@
       <button type="button" aria-pressed="false" data-topic="2">Planning</button>
       <button type="button" aria-pressed="false" data-topic="3">Inzichten</button>
     </div>
-    <div class="rico-window">
+    <section id="rico-workflow-film" aria-label="Rico Workflow-demonstratie">
+    <header class="rw-top"><strong>Rico<span>.</span></strong><span>Workflow</span><button type="button" data-play>Speel animatie</button></header>
+    <ol class="rw-timeline" aria-label="Workflowstappen">
+      <li><button type="button" aria-current="step">Voorraad</button></li>
+      <li><button type="button">Inkooporder</button></li>
+      <li><button type="button">Ontvangst</button></li>
+      <li><button type="button">Controle</button></li>
+      <li><button type="button">Betaling</button></li>
+    </ol>
+    <div class="rw-stage">
+      <section data-scene>
+        <div class="rw-heading"><h2>Voorraad onder de norm</h2><span class="rw-alert">Lage voorraad</span></div>
+        <table class="rw-stock"><thead><tr><th scope="col">Product</th><th scope="col">Voorraad</th><th scope="col">Norm</th><th scope="col">Bestellen</th></tr></thead><tbody><tr><th scope="row">Berkenplaat</th><td class="rw-low">8</td><td>30</td><td><strong>+22</strong></td></tr>
+<tr><th scope="row">Scharnieren</th><td class="rw-low">4</td><td>20</td><td><strong>+16</strong></td></tr>
+<tr><th scope="row">Montagelijm</th><td class="rw-low">12</td><td>24</td><td><strong>+12</strong></td></tr></tbody></table>
+        <div class="rw-actions"><button type="button" data-action>Bestel alle 3</button><span class="rw-pointer" aria-hidden="true"></span></div>
+      </section>
+      <section data-scene hidden>
+        <div class="rw-heading"><h2>Inkooporder aangemaakt</h2><span class="rw-ok">✓ Bevestigd</span></div>
+        <dl class="rw-record"><div class="rw-field"><dt>Inkooporder</dt><dd>IO-1048</dd></div><div class="rw-field"><dt>Leverancier</dt><dd>Hout &amp; Co</dd></div><div class="rw-field"><dt>Besteld bij één leverancier</dt><dd>3 producten · 50 stuks</dd></div></dl>
+      </section>
+      <section data-scene hidden>
+        <div class="rw-heading"><h2>Levering is binnen</h2><span class="rw-blue">IO-1048</span></div>
+        <dl class="rw-record"><div class="rw-field"><dt>Geleverd</dt><dd>3 producten · 50 stuks</dd></div><div class="rw-field"><dt>Voorraad na ontvangst</dt><dd>Alle 3 op norm</dd></div></dl>
+        <div class="rw-actions"><button type="button" data-action>Ontvangen</button><span class="rw-pointer" aria-hidden="true"></span></div>
+      </section>
+      <section data-scene hidden>
+        <div class="rw-heading"><h2>Factuur komt overeen</h2><span class="rw-ok">✓ Gecontroleerd</span></div>
+        <div class="rw-match"><div><span>Inkooporder IO-1048</span><strong>3 artikelen · € 1.210</strong></div><span class="rw-match-check" aria-label="Komt overeen">✓</span><div><span>Inkoopfactuur HF-2308</span><strong>3 artikelen · € 1.210</strong></div></div>
+      </section>
+      <section data-scene hidden>
+        <div class="rw-heading"><h2>Tijdig betaald en afgeletterd</h2><span class="rw-ok">✓ Afgeletterd</span></div>
+        <dl class="rw-record"><div class="rw-field"><dt>Automatische betaling</dt><dd>€ 1.210 · 18 dec</dd></div><div class="rw-field"><dt>Vervaldatum</dt><dd>20 dec</dd></div><div class="rw-field"><dt>Banktransactie gekoppeld</dt><dd>✓ HF-2308</dd></div></dl>
+      </section>
+    </div>
+    <p class="rw-caption">Gesimuleerde workflow · automatische betaling volgens ingestelde betaalregels</p>
+    <span class="rw-sr" role="status" data-status></span>
+  </section>
+    <div class="rico-window" hidden>
       <header class="rico-window-head">
         <button type="button" data-replay aria-label="Speel animatie opnieuw af">↻</button>
       </header>
       <div class="rico-scene">
-        <h2 data-title>Van lage voorraad naar afgeletterde betaling</h2>
+        <h2 data-title></h2>
         <div class="rico-graphic" aria-hidden="true">
-          <div class="rico-art"><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M54 56H306"/><g class="rico-mark"><rect x="28" y="30" width="54" height="52" rx="8"/><path d="M29 45h52m-31-15v15m-9 24h9m8-13v16m-7-8h14"/></g><g class="rico-mark"><rect x="110" y="24" width="49" height="64" rx="8"/><path d="M121 42h27m-27 12h27m-27 12h17"/></g><g class="rico-mark"><rect x="190" y="36" width="60" height="40" rx="8"/><path d="M191 49h58m-49 14h16"/></g><g class="rico-mark"><circle cx="305" cy="56" r="23"/><path d="m295 56 7 7 13-14"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M188 55H260V38M188 56H231V80H285M144 56H86"/><g class="rico-mark"><rect x="135" y="22" width="62" height="67" rx="9"/><path d="M149 41h33m-33 11h33m-33 11h22"/></g><g class="rico-mark"><rect x="28" y="36" width="62" height="39" rx="9"/><path d="m33 43 26 17 26-17"/></g><g class="rico-mark"><path d="M248 14h69a7 7 0 0 1 7 7v18a7 7 0 0 1-7 7h-44l-13 9v-9h-12a7 7 0 0 1-7-7V21a7 7 0 0 1 7-7z"/><path d="M255 27h53m-53 8h33"/></g><g class="rico-mark"><circle cx="291" cy="80" r="16"/><path d="M291 73v14m-7-7h14"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M87 64c28 0 27-27 59-27s44 32 69 32h92"/><g class="rico-mark"><rect x="30" y="24" width="61" height="65" rx="9"/><path d="M31 44h59M45 17v16m29-16v16m-27 32 9 8 18-19"/></g><g class="rico-mark"><circle cx="145" cy="36" r="13"/><path d="M145 29v8l5 3"/></g><g class="rico-mark"><rect x="196" y="46" width="48" height="46" rx="8"/><path d="M207 58h25m-25 10h25m-25 10h15"/></g><g class="rico-mark"><circle cx="301" cy="69" r="21"/><path d="m291 69 6 6 13-13"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><g class="rico-mark"><path d="M34 22v66h189"/><path class="rico-bars" d="M59 83V68m38 15V57m38 26V61m38 22V42m38 41V29"/></g><path class="rico-trace" pathLength="1" d="m57 59 40-15 38 6 39-21 38-15"/><g class="rico-mark"><path d="M255 31h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-38l-15 11V75h-5a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8z"/><path d="M264 46h39m-39 13h26"/></g></svg></div>
         </div>
         <ol class="rico-steps">
-          <li><span class="rico-icon" aria-hidden="true">↓</span><div><strong>Voorraad onder de norm</strong><small>8 stuks op voorraad · aanvullen tot 30 stuks</small></div></li>
-          <li><span class="rico-icon" aria-hidden="true">+</span><div><strong>Inkooporder automatisch aangemaakt</strong><small>Rico bestelt 22 stuks bij Hout &amp; Co</small></div></li>
-          <li><span class="rico-icon" aria-hidden="true">⇄</span><div><strong>Inkoopfactuur gecontroleerd</strong><small>Rico vergelijkt de factuur met de inkooporder</small></div></li>
-          <li><span class="rico-icon" aria-hidden="true">€</span><div><strong>Betaalbestand staat klaar</strong><small>Jij bevestigt de betaling bij je bank</small></div></li>
-          <li><span class="rico-icon" aria-hidden="true">✓</span><div><strong>Betaling afgeletterd</strong><small>Rico koppelt de banktransactie aan de factuur</small></div></li>
+          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
+          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
+          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
+          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
+          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
         </ol>
         <div class="rico-progress" aria-hidden="true"><span></span></div>
-        <p class="rico-note" data-note>Rico bestelt bij tot de ingestelde voorraadnorm.</p>
+        <p class="rico-note" data-note></p>
         <span class="rico-sr" role="status" data-announcement></span>
       </div>
     </div>
@@ -156,6 +193,84 @@
   @media(max-width:860px){#rico-hero-voorstel .rico-hero-grid {grid-template-columns:1fr}#rico-hero-voorstel h2{min-block-size:0}}
   @media(max-width:400px){#rico-hero-voorstel .rico-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style>
+  #rico-workflow-film{--navy:light-dark(#142440,#edf4ff);--sub:light-dark(#475c77,#b8cce8);--panel:light-dark(#fff,#18243a);--soft:light-dark(#f0f5fd,#213451);--border:light-dark(#d5e0f0,#415576);--ok:light-dark(#166449,#9deacb);--bad:light-dark(#a32338,#ffb4be);--danger:light-dark(#fff0f2,#542332);--green:light-dark(#e3f6ec,#214638);--yellow:#ffd466;box-sizing:border-box;max-width:680px;margin:auto;background:var(--panel);color:var(--navy);border:1px solid var(--border);border-radius:16px;overflow:hidden;font:15px/1.45 system-ui,sans-serif}
+  #rico-workflow-film *{box-sizing:border-box}
+  #rico-workflow-film [hidden]{display:none}
+  #rico-workflow-film button{font:inherit;color:inherit}
+  #rico-workflow-film .rw-top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border)}
+  #rico-workflow-film .rw-top strong{font-size:23px}
+  #rico-workflow-film .rw-top strong span{color:#d39a10}
+  #rico-workflow-film .rw-top button{margin-left:auto;background:var(--soft);border:1px solid var(--border);border-radius:8px;padding:5px 9px;min-height:44px}
+  #rico-workflow-film .rw-timeline{display:flex;flex-wrap:wrap;gap:4px;padding:9px 14px 0;margin:0;list-style:none}
+  #rico-workflow-film .rw-timeline button{min-height:44px;padding:4px 7px;border:0;border-bottom:2px solid transparent;background:none;font-size:13px}
+  #rico-workflow-film .rw-timeline [aria-current]{border-bottom-color:#cf960c;font-weight:700}
+  #rico-workflow-film .rw-stage{padding:16px;min-height:254px}
+  #rico-workflow-film .rw-heading,#rico-workflow-film .rw-field{display:flex;justify-content:space-between;align-items:center;gap:5px 12px;flex-wrap:wrap}
+  #rico-workflow-film h2{color:inherit;font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif;margin:0}
+  #rico-workflow-film :is(.rw-alert,.rw-ok,.rw-blue){border-radius:20px;padding:4px 9px;font-size:12px;font-weight:700}
+  #rico-workflow-film .rw-alert{color:var(--bad);background:var(--danger)}
+  #rico-workflow-film .rw-ok{color:var(--ok);background:var(--green)}
+  #rico-workflow-film .rw-blue{background:var(--soft)}
+  #rico-workflow-film :is(.rw-record,.rw-match){padding:12px;margin:12px 0;background:var(--soft);border:1px solid var(--border);border-radius:10px;display:grid;gap:9px}
+  #rico-workflow-film .rw-field + .rw-field{border-top:1px solid var(--border);padding-top:8px}
+  #rico-workflow-film dd{margin:0;font-weight:700}
+  #rico-workflow-film .rw-meter{height:6px;border-radius:9px;background:var(--border);overflow:hidden}
+  #rico-workflow-film .rw-meter span{display:block;width:26.67%;height:100%;background:var(--bad)}
+  #rico-workflow-film .rw-actions{display:flex;position:relative;justify-content:flex-end}
+  #rico-workflow-film [data-action]{min-height:44px;background:var(--yellow);color:#142440;border:0;border-radius:8px;padding:6px 15px;font-weight:750}
+  #rico-workflow-film .rw-pointer{display:none;pointer-events:none;position:absolute;right:9px;bottom:2px;width:18px;height:23px;background:#142440;filter:drop-shadow(0 1px 2px #fff);clip-path:polygon(0 0,100% 58%,55% 60%,76% 92%,57% 100%,36% 67%,0 89%)}
+  #rico-workflow-film .rw-animate .rw-pointer{display:block;animation:rw-point 1.8s both}
+  #rico-workflow-film .rw-animate [data-action]{animation:rw-press 1.8s both}
+  #rico-workflow-film .rw-match{grid-template-columns:1fr auto 1fr;align-items:center}
+  #rico-workflow-film .rw-match strong{display:block}
+  #rico-workflow-film .rw-match-check{font-size:24px;color:var(--ok)}
+  #rico-workflow-film .rw-caption{margin:0;padding:0 16px 13px;color:var(--sub);font-size:12px}
+  #rico-workflow-film .rw-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+  @keyframes rw-point{0%,30%{opacity:0;transform:translate(-85px,-40px)} 65%,82%{opacity:1;transform:translate(0,0)} 88%{opacity:1;transform:scale(.84)} 100%{opacity:1;transform:scale(1)}}
+  @keyframes rw-press{0%,82%,100%{transform:none}88%{transform:scale(.96)}}
+  @media(max-width:390px){#rico-workflow-film .rw-match{grid-template-columns:1fr}#rico-workflow-film .rw-match-check{font-size:18px}}
+  @media(prefers-reduced-motion:reduce){#rico-workflow-film .rw-animate .rw-pointer{display:none}#rico-workflow-film .rw-animate [data-action]{animation:none}}
+
+  #rico-workflow-film{max-width:none;width:100%}
+  #rico-workflow-film .rw-stock{width:100%;margin:12px 0;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+  #rico-workflow-film .rw-stock :is(th,td){padding:7px 3px;text-align:right;border-bottom:1px solid var(--border)}
+  #rico-workflow-film .rw-stock :first-child{text-align:left}
+  #rico-workflow-film .rw-stock thead th{font-size:11px;color:var(--sub)}
+  #rico-workflow-film .rw-low{color:var(--bad);font-weight:750}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('rico-workflow-film');
+  const scenes = [...root.querySelectorAll('[data-scene]')];
+  const tabs = [...root.querySelectorAll('.rw-timeline button')];
+  const play = root.querySelector('[data-play]');
+  const delays = [2100, 1700, 2100, 2300];
+  let timer;
+  function show(index, playing = false) {
+    clearTimeout(timer);
+    scenes.forEach((scene, i) => {
+      scene.hidden = i !== index;
+      scene.classList.remove('rw-animate');
+      if (i === index) tabs[i].setAttribute('aria-current', 'step');
+      else tabs[i].removeAttribute('aria-current');
+    });
+    const scene = scenes[index];
+    root.querySelector('[data-status]').textContent = scene.querySelector('h2').textContent;
+    play.textContent = 'Speel opnieuw af';
+    if (playing && index < delays.length) {
+      void scene.offsetWidth;
+      scene.classList.add('rw-animate');
+      timer = setTimeout(() => show(index + 1, true), delays[index]);
+    }
+  }
+  root.addEventListener('rico-workflow-stop', () => clearTimeout(timer));
+  play.addEventListener('click', () => show(0, true));
+  tabs.forEach((button, index) => button.addEventListener('click', () => show(index)));
+  scenes[0].querySelector('[data-action]').addEventListener('click', () => show(1));
+  scenes[2].querySelector('[data-action]').addEventListener('click', () => show(3));
+})();
+</script>
 <script>
 (() => {
   const root = document.getElementById('rico-hero-voorstel');
@@ -175,13 +290,6 @@
     });
   }
   const topics = [
-    {title:'Van lage voorraad naar afgeletterde betaling',note:'Rico bestelt bij tot de ingestelde voorraadnorm.',steps:[
-      ['↓','Voorraad onder de norm','8 stuks op voorraad · aanvullen tot 30 stuks'],
-      ['+','Inkooporder automatisch aangemaakt','Rico bestelt 22 stuks bij Hout & Co'],
-      ['⇄','Inkoopfactuur gecontroleerd','Rico vergelijkt de factuur met de inkooporder'],
-      ['€','Betaalbestand staat klaar','Jij bevestigt de betaling bij je bank'],
-      ['✓','Betaling afgeletterd','Rico koppelt de banktransactie aan de factuur']
-    ]},
     {title:'Alle communicatie bij de factuur',note:'De leverancier, je collega en het klantbericht bij hetzelfde dossier.',steps:[
       ['≠','Rico signaleert € 60 verschil','De inkoopfactuur wijkt af van de order'],
       ['↗','Leverancier krijgt bericht','Automatische melding volgens je ingestelde regels'],
@@ -204,6 +312,8 @@
     ]}
   ];
   const controls = [...root.querySelectorAll('[data-topic]')];
+  const workflow = root.querySelector('#rico-workflow-film');
+  const otherTopics = root.querySelector('.rico-window');
   const rows = [...root.querySelectorAll('.rico-steps li')];
   const bar = root.querySelector('.rico-progress span');
   const illustrations = [...root.querySelectorAll('.rico-art')];
@@ -214,17 +324,25 @@
     selected = index;
     for (const animation of animations) animation.cancel();
     animations = [];
-    const topic = topics[index];
+    controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+    workflow.hidden = index !== 0;
+    otherTopics.hidden = index === 0;
+    if (index === 0) {
+      workflow.querySelector('[data-play]').click();
+      return;
+    }
+    workflow.dispatchEvent(new Event('rico-workflow-stop'));
+    const topicIndex = index - 1;
+    const topic = topics[topicIndex];
     illustrations.forEach((illustration, i) => {
-      illustration.hidden = i !== index;
+      illustration.hidden = i !== topicIndex;
       illustration.classList.remove('is-playing');
     });
-    const illustration = illustrations[index];
+    const illustration = illustrations[topicIndex];
     void illustration.offsetWidth;
     illustration.classList.add('is-playing');
     root.querySelector('[data-title]').textContent = topic.title;
     root.querySelector('[data-note]').textContent = topic.note;
-    controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     rows.forEach((row, i) => {
       const step = topic.steps[i];
       row.hidden = !step;
