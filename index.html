@@ -85,6 +85,23 @@
 <style>
   #rico-hero-voorstel {--ink:light-dark(#142440,#f1f5ff);--sub:light-dark(#455674,#b8c6df);--paper:light-dark(#fff,#18243a);--bg:light-dark(#f3f7fd,#10192b);--stroke:light-dark(#d5dfef,#374969);--brand:light-dark(#2156ac,#a2c6ff);--active:light-dark(#e9f1ff,#263d61);--yellow:#ffd466;box-sizing:border-box;color:var(--ink)}
     #rico-hero-voorstel .rico-hero-grid {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);align-items:center;gap:clamp(24px,4vw,52px)}
+  #rico-hero-voorstel::before {
+    content:"";
+    position:absolute;
+    inset:-16px;
+    pointer-events:none;
+    background:
+      url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22780%22%20viewBox%3D%220%200%201600%20780%22%20fill%3D%22none%22%3E%3Cg%20stroke%3D%22%235379af%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M-50%20638C238%20722%20364%20312%20598%20382s347%20332%20647%20137%20278-325%20420-335%22%20opacity%3D%22.32%22%2F%3E%3Cpath%20d%3D%22M-38%20669C250%20753%20376%20343%20610%20413s347%20332%20647%20137%20278-325%20420-335%22%20opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M-22%20701C266%20785%20392%20375%20626%20445s347%20332%20647%20137%20278-325%20420-335%22%20opacity%3D%22.14%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23e1ae31%22%20opacity%3D%22.65%22%3E%3Ccircle%20cx%3D%22248%22%20cy%3D%22573%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22598%22%20cy%3D%22382%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%221245%22%20cy%3D%22519%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center / cover no-repeat,
+      radial-gradient(ellipse at 86% 22%, #dce8f9, transparent 56%),
+      linear-gradient(125deg,#f9fbfe,#edf3fa);
+  }
+  #rico-hero-voorstel .rico-hero-grid {position:relative}
+  @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+    #rico-hero-voorstel::before {
+      transform:translate(var(--rico-bg-x,0px),var(--rico-bg-y,0px));
+      transition:transform .65s ease-out;
+    }
+  }
   .home-route.dot-route {--route-x:calc((100% - var(--route-width)) / 2 + var(--route-gutter) - 16px)}
   @media(min-width:981px){#rico-hero-voorstel {padding-block:clamp(16px,3vh,32px);align-content:center}}
   #rico-hero-voorstel h1,#rico-hero-voorstel h2,#rico-hero-voorstel p {margin:0;color:inherit}
@@ -141,6 +158,21 @@
 <script>
 (() => {
   const root = document.getElementById('rico-hero-voorstel');
+  const pointerMotion = window.matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+  if (pointerMotion.matches) {
+    root.addEventListener('pointermove', (event) => {
+      if (!pointerMotion.matches || event.pointerType !== 'mouse') return;
+      const bounds = root.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - .5;
+      const y = (event.clientY - bounds.top) / bounds.height - .5;
+      root.style.setProperty('--rico-bg-x', (x * 16).toFixed(2) + 'px');
+      root.style.setProperty('--rico-bg-y', (y * 12).toFixed(2) + 'px');
+    });
+    root.addEventListener('pointerleave', () => {
+      root.style.removeProperty('--rico-bg-x');
+      root.style.removeProperty('--rico-bg-y');
+    });
+  }
   const topics = [
     {title:'Van factuur naar betaling',note:'Ook verkoopfacturen passen in deze workflow.',steps:[
       ['↓','Inkoopfactuur ontvangen','Factuur van Hout & Co · € 1.240'],
