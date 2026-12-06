@@ -58,7 +58,7 @@
       <button type="button" aria-pressed="false" data-topic="3">Inzichten</button>
     </div>
     <section id="rico-workflow-film" aria-label="Rico Workflow-demonstratie">
-    <header class="rw-top"><strong>Rico<span>.</span></strong><span>Workflow</span><button type="button" data-play>Speel animatie</button></header>
+    <header class="rw-top">
     <ol class="rw-timeline" aria-label="Workflowstappen">
       <li><button type="button" aria-current="step">Voorraad</button></li>
       <li><button type="button">Inkooporder</button></li>
@@ -66,6 +66,8 @@
       <li><button type="button">Controle</button></li>
       <li><button type="button">Betaling</button></li>
     </ol>
+    <button class="rw-replay" type="button" data-play aria-label="Speel Workflow-animatie opnieuw af"><span aria-hidden="true">↻</span></button>
+    </header>
     <div class="rw-stage">
       <section data-scene>
         <div class="rw-heading"><h2>Voorraad onder de norm</h2><span class="rw-alert">Lage voorraad</span></div>
@@ -92,7 +94,6 @@
         <dl class="rw-record"><div class="rw-field"><dt>Automatische betaling</dt><dd>€ 1.210 · 18 dec</dd></div><div class="rw-field"><dt>Vervaldatum</dt><dd>20 dec</dd></div><div class="rw-field"><dt>Banktransactie gekoppeld</dt><dd>✓ HF-2308</dd></div></dl>
       </section>
     </div>
-    <p class="rw-caption">Gesimuleerde workflow · automatische betaling volgens ingestelde betaalregels</p>
     <span class="rw-sr" role="status" data-status></span>
   </section>
     <div class="rico-window" hidden>
@@ -198,11 +199,10 @@
   #rico-workflow-film *{box-sizing:border-box}
   #rico-workflow-film [hidden]{display:none}
   #rico-workflow-film button{font:inherit;color:inherit}
-  #rico-workflow-film .rw-top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border)}
-  #rico-workflow-film .rw-top strong{font-size:23px}
-  #rico-workflow-film .rw-top strong span{color:#d39a10}
-  #rico-workflow-film .rw-top button{margin-left:auto;background:var(--soft);border:1px solid var(--border);border-radius:8px;padding:5px 9px;min-height:44px}
-  #rico-workflow-film .rw-timeline{display:flex;flex-wrap:wrap;gap:4px;padding:9px 14px 0;margin:0;list-style:none}
+  #rico-workflow-film .rw-top{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;padding:4px 8px 0 10px;border-bottom:1px solid var(--border)}
+  #rico-workflow-film .rw-replay{flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;background:transparent;border:0;border-radius:8px;font-size:23px}
+  #rico-workflow-film .rw-replay:hover{background:var(--soft)}
+  #rico-workflow-film .rw-timeline{display:flex;flex-wrap:wrap;gap:0 4px;padding:0;margin:0;list-style:none}
   #rico-workflow-film .rw-timeline button{min-height:44px;padding:4px 7px;border:0;border-bottom:2px solid transparent;background:none;font-size:13px}
   #rico-workflow-film .rw-timeline [aria-current]{border-bottom-color:#cf960c;font-weight:700}
   #rico-workflow-film .rw-stage{padding:16px;min-height:254px}
@@ -225,7 +225,6 @@
   #rico-workflow-film .rw-match{grid-template-columns:1fr auto 1fr;align-items:center}
   #rico-workflow-film .rw-match strong{display:block}
   #rico-workflow-film .rw-match-check{font-size:24px;color:var(--ok)}
-  #rico-workflow-film .rw-caption{margin:0;padding:0 16px 13px;color:var(--sub);font-size:12px}
   #rico-workflow-film .rw-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
   @keyframes rw-point{0%,30%{opacity:0;transform:translate(-85px,-40px)} 65%,82%{opacity:1;transform:translate(0,0)} 88%{opacity:1;transform:scale(.84)} 100%{opacity:1;transform:scale(1)}}
   @keyframes rw-press{0%,82%,100%{transform:none}88%{transform:scale(.96)}}
@@ -257,7 +256,6 @@
     });
     const scene = scenes[index];
     root.querySelector('[data-status]').textContent = scene.querySelector('h2').textContent;
-    play.textContent = 'Speel opnieuw af';
     if (playing && index < delays.length) {
       void scene.offsetWidth;
       scene.classList.add('rw-animate');
