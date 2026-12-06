@@ -125,7 +125,7 @@
 </div></section>
 <style>
   #rico-hero-voorstel {--ink:light-dark(#142440,#f1f5ff);--sub:light-dark(#455674,#b8c6df);--paper:light-dark(#fff,#18243a);--bg:light-dark(#f3f7fd,#10192b);--stroke:light-dark(#d5dfef,#374969);--brand:light-dark(#2156ac,#a2c6ff);--active:light-dark(#e9f1ff,#263d61);--yellow:#ffd466;box-sizing:border-box;color:var(--ink)}
-    #rico-hero-voorstel .rico-hero-grid {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);align-items:center;gap:clamp(24px,4vw,52px)}
+    #rico-hero-voorstel .rico-hero-grid {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);align-items:start;gap:clamp(24px,4vw,52px)}
   #rico-hero-voorstel::before {
     content:"";
     position:absolute;
@@ -144,7 +144,7 @@
     }
   }
   .home-route.dot-route {--route-x:calc((100% - var(--route-width)) / 2 + var(--route-gutter) - 16px)}
-  @media(min-width:981px){#rico-hero-voorstel {padding-block:clamp(16px,3vh,32px);align-content:center}}
+  @media(min-width:981px){#rico-hero-voorstel {padding-block:clamp(34px,9vh,108px) clamp(24px,4vh,48px);align-content:start}}
   #rico-hero-voorstel h1,#rico-hero-voorstel h2,#rico-hero-voorstel p {margin:0;color:inherit}
   #rico-hero-voorstel .rico-intro {display:grid;gap:15px;justify-items:start}
   #rico-hero-voorstel h1 {font-size:clamp(29px,4vw,48px);line-height:1.04;letter-spacing:-.043em;font-weight:750}
@@ -172,7 +172,17 @@
   }
   @keyframes rico-trace {from{stroke-dashoffset:1}}
   @keyframes rico-mark {from{opacity:0;transform:translateY(7px) scale(.93)}}
-  #rico-hero-voorstel .rico-demo {min-width:0;display:grid;gap:8px}
+  #rico-hero-voorstel .rico-demo {min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}
+  #rico-hero-voorstel .rico-tabs {grid-area:1 / 1}
+  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film) {grid-area:2 / 1;align-self:start}
+  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film)[hidden] {display:block;visibility:hidden}
+  #rico-hero-voorstel .rico-window {min-inline-size:0}
+  #rico-hero-voorstel .rico-window [data-title] {min-block-size:2.4em}
+  @media(max-width:480px){
+    #rico-hero-voorstel .rico-window [data-title]{min-block-size:3.6em}
+    #rico-hero-voorstel .rico-window .rico-steps li{min-height:62px}
+    #rico-hero-voorstel .rico-window .rico-note{min-block-size:4.05em}
+  }
   #rico-hero-voorstel .rico-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
   #rico-hero-voorstel .rico-tabs button {min-width:0;min-height:44px;padding:4px 2px;background:transparent;border:1px solid transparent;border-radius:8px;font-size:13px;font-weight:650}
   #rico-hero-voorstel .rico-tabs [aria-pressed=true] {color:var(--brand);background:var(--active);border-color:var(--stroke)}
@@ -183,7 +193,7 @@
   #rico-hero-voorstel h2 {min-block-size:2.4em;font-size:20px;line-height:1.2;letter-spacing:-.025em;font-weight:730}
   #rico-hero-voorstel .rico-steps {list-style:none;padding:0;margin:0;display:grid;gap:5px}
   #rico-hero-voorstel .rico-steps li {display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:9px;min-height:48px;padding:5px 6px;border-radius:8px}
-  #rico-hero-voorstel .rico-steps li[hidden] {display:none}
+  #rico-hero-voorstel .rico-steps li[hidden] {display:grid;visibility:hidden}
   #rico-hero-voorstel .rico-steps li[data-current] {background:var(--active)}
   #rico-hero-voorstel .rico-icon {display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--active);color:var(--brand);font-weight:750}
   #rico-hero-voorstel strong,#rico-hero-voorstel small {display:block;overflow-wrap:anywhere}
@@ -207,7 +217,9 @@
   #rico-workflow-film .rw-timeline{display:flex;flex-wrap:wrap;gap:0 4px;padding:0;margin:0;list-style:none}
   #rico-workflow-film .rw-timeline button{min-height:44px;padding:4px 7px;border:0;border-bottom:2px solid transparent;background:none;font-size:13px}
   #rico-workflow-film .rw-timeline [aria-current]{border-bottom-color:#cf960c;font-weight:700}
-  #rico-workflow-film .rw-stage{padding:16px;min-height:254px}
+  #rico-workflow-film .rw-stage{display:grid;align-items:start;grid-template-columns:minmax(0,1fr);padding:16px;min-height:254px}
+  #rico-workflow-film .rw-stage > [data-scene]{grid-area:1 / 1}
+  #rico-workflow-film .rw-stage > [data-scene][hidden]{display:block;visibility:hidden}
   #rico-workflow-film .rw-heading,#rico-workflow-film .rw-field{display:flex;justify-content:space-between;align-items:center;gap:5px 12px;flex-wrap:wrap}
   #rico-workflow-film h2{color:inherit;font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif;margin:0}
   #rico-workflow-film :is(.rw-alert,.rw-ok,.rw-blue){border-radius:20px;padding:4px 9px;font-size:12px;font-weight:700}
