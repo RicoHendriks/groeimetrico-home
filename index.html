@@ -541,11 +541,11 @@
 <style>
   #rico-communicatie-film {--ink:light-dark(#142440,#edf4ff);--sub:light-dark(#455b77,#c5d1e5);--panel:light-dark(#fff,#18243a);--soft:light-dark(#edf4ff,#253a58);--edge:light-dark(#d5e0ef,#405476);--blue:light-dark(#2054a3,#b2d1ff);--green:light-dark(#176044,#b7f5d6);--green-bg:light-dark(#e4f6ed,#214638);--red:light-dark(#9b2437,#ffd0d7);--red-bg:light-dark(#fff1f3,#542332);min-width:0;margin:0;background:var(--panel);border:1px solid var(--edge);border-radius:16px;overflow:hidden;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
   #rico-communicatie-film * {box-sizing:border-box}
-  #rico-communicatie-film .rc-top {display:flex;align-items:flex-start;justify-content:space-between;gap:4px;padding:4px 8px 0 10px;border-bottom:1px solid var(--edge)}
+  #rico-communicatie-film .rc-top {display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:4px 8px 0 10px;border-bottom:1px solid var(--edge)}
   #rico-communicatie-film ol {display:flex;flex-wrap:wrap;gap:0 4px;list-style:none;padding:0;margin:0}
   #rico-communicatie-film button {min-height:44px;background:transparent;color:inherit;font:inherit;border:0}
-  #rico-communicatie-film ol button {padding:4px 7px;border-bottom:2px solid transparent;font-size:13px}
-  #rico-communicatie-film ol [aria-current] {border-bottom-color:#cf960c;font-weight:700}
+  #rico-communicatie-film ol button {padding:4px 6px;border-bottom:2px solid transparent;font-size:13px;font-weight:650}
+  #rico-communicatie-film ol [aria-current] {border-bottom-color:#cf960c}
   #rico-communicatie-film .rc-play {min-width:44px;font-size:25px;border-radius:8px}
   #rico-communicatie-film .rc-play:hover {background:var(--soft)}
   #rico-communicatie-film .rc-stage {display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:16px}
@@ -559,7 +559,7 @@
   #rico-communicatie-film .rc-record > strong {font-size:22px}
   #rico-communicatie-film .rc-reply {border-inline-start:3px solid var(--blue)}
   #rico-communicatie-film .rc-tools,#rico-communicatie-film .rc-counts,#rico-communicatie-film .rc-counter {display:flex;align-items:center;gap:6px}
-  #rico-communicatie-film .rc-tools {margin-inline-start:auto}
+  #rico-communicatie-film .rc-tools {justify-content:flex-end;flex-wrap:wrap}
   #rico-communicatie-film .rc-counts {font-size:13px;font-variant-numeric:tabular-nums}
   #rico-communicatie-film .rc-counter {gap:3px;color:var(--blue)}
   #rico-communicatie-film .rc-counter strong {min-inline-size:1.55em;text-align:center;border-radius:20px;background:var(--soft)}
@@ -570,7 +570,6 @@
   #rico-communicatie-film .rc-invoice {width:min(420px,calc(100% - 24px));padding:14px;color:var(--ink);background:var(--panel);border:1px solid var(--edge);border-radius:12px}
   #rico-communicatie-film .rc-invoice .rc-record {margin-top:9px}
   #rico-communicatie-film .rc-invoice button {min-width:44px;font-size:23px}
-  @media(max-width:480px){#rico-communicatie-film .rc-top{flex-wrap:wrap}#rico-communicatie-film .rc-tools{order:-1}}
   #rico-communicatie-film .rc-agenda {display:grid;gap:4px;padding:0}
   #rico-communicatie-film .rc-agenda li {display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;padding:6px 8px;border-bottom:1px solid var(--edge)}
   #rico-communicatie-film .rc-agenda time {color:var(--sub);font-variant-numeric:tabular-nums}
