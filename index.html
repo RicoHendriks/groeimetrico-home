@@ -44,7 +44,11 @@
     <h1>Minder administratie.<br><em>Meer grip op je bedrijf.</em></h1>
     <p class="rico-lead">Van facturen en berichten tot planning en cijfers. Rico doet het routinewerk en laat zien waar jij nodig bent.</p>
     <a class="rico-primary button" href="#cockpit-voorbeeld">Bekijk de demo</a>
-    <p class="rico-trust">Nederlands bedrijf · Veilig samenwerken · Groeit met je mee</p>
+    <ul class="rico-usps">
+      <li><strong><a href="#overstappen">Overstap in 5 minuten geregeld</a></strong><small>Voor het klaarzetten van je overstap. De importtijd hangt af van je administratie.</small><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small></li>
+      <li><strong>Klaar om met je mee te groeien</strong></li>
+      <li><strong>Veilig en vertrouwd</strong><small>Rico is een Nederlands bedrijf.</small></li>
+    </ul>
   </div>
   <div class="rico-demo" id="cockpit-voorbeeld">
     <div class="rico-tabs" role="group" aria-label="Kies een animatie">
@@ -55,11 +59,17 @@
     </div>
     <div class="rico-window">
       <header class="rico-window-head">
-        <span data-example>Noordlicht Interieur · Voorbeeld</span>
+        <span>Noordlicht Interieur</span>
         <button type="button" data-replay aria-label="Speel animatie opnieuw af">↻</button>
       </header>
       <div class="rico-scene">
         <h2 data-title>Van factuur naar betaling</h2>
+        <div class="rico-graphic" aria-hidden="true">
+          <div class="rico-art"><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M75 55H285"/><g class="rico-mark"><rect x="41" y="23" width="60" height="64" rx="9"/><path d="M54 43h33M54 54h33M54 65h20"/></g><g class="rico-mark"><circle cx="180" cy="55" r="24"/><path d="m169 55 7 7 15-15"/></g><g class="rico-mark"><rect x="251" y="34" width="68" height="42" rx="8"/><path d="M252 47h66m-55 16h19"/></g></svg></div>
+          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M188 55H260V38M188 56H231V80H285M144 56H86"/><g class="rico-mark"><rect x="135" y="22" width="62" height="67" rx="9"/><path d="M149 41h33m-33 11h33m-33 11h22"/></g><g class="rico-mark"><rect x="28" y="36" width="62" height="39" rx="9"/><path d="m33 43 26 17 26-17"/></g><g class="rico-mark"><path d="M248 14h69a7 7 0 0 1 7 7v18a7 7 0 0 1-7 7h-44l-13 9v-9h-12a7 7 0 0 1-7-7V21a7 7 0 0 1 7-7z"/><path d="M255 27h53m-53 8h33"/></g><g class="rico-mark"><circle cx="291" cy="80" r="16"/><path d="M291 73v14m-7-7h14"/></g></svg></div>
+          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M87 64c34 0 32-27 67-27s55 37 88 37h30"/><g class="rico-mark"><rect x="30" y="24" width="61" height="65" rx="9"/><path d="M31 44h59M45 17v16m29-16v16m-27 32 9 8 18-19"/></g><g class="rico-mark"><circle cx="155" cy="36" r="9"/><circle cx="216" cy="66" r="7"/></g><g class="rico-mark"><circle cx="286" cy="68" r="23"/><path d="M286 54v15l10 5"/></g></svg></div>
+          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><g class="rico-mark"><path d="M34 22v66h189"/><path class="rico-bars" d="M59 83V68m38 15V57m38 26V61m38 22V42m38 41V29"/></g><path class="rico-trace" pathLength="1" d="m57 59 40-15 38 6 39-21 38-15"/><g class="rico-mark"><path d="M255 31h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-38l-15 11V75h-5a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8z"/><path d="M264 46h39m-39 13h26"/></g></svg></div>
+        </div>
         <ol class="rico-steps">
           <li><span class="rico-icon" aria-hidden="true">↓</span><div><strong>Inkoopfactuur ontvangen</strong><small>Factuur van Hout &amp; Co · € 1.240</small></div></li>
           <li><span class="rico-icon" aria-hidden="true">⇄</span><div><strong>Order en factuur komen overeen</strong><small>Rico controleert bedrag en regels</small></div></li>
@@ -86,7 +96,25 @@
   #rico-hero-voorstel .rico-lead {max-width:35ch;color:var(--sub);font-size:16px;line-height:1.55}
   #rico-hero-voorstel button {font:inherit;color:inherit}
   #rico-hero-voorstel .rico-primary {padding:10px 17px;min-height:44px;background:var(--yellow);color:#152540;border:0;border-radius:10px;font-weight:700}
-  #rico-hero-voorstel .rico-trust {color:var(--sub);font-size:12px}
+  #rico-hero-voorstel .rico-usps {display:grid;gap:8px;list-style:none;padding:0;margin:0}
+  #rico-hero-voorstel .rico-usps li {padding-inline-start:18px;position:relative}
+  #rico-hero-voorstel .rico-usps li::before {content:'✓';position:absolute;inset-inline-start:0;color:var(--brand);font-weight:750}
+  #rico-hero-voorstel .rico-usps a {color:var(--ink);text-underline-offset:3px}
+  #rico-hero-voorstel .rico-usps small+small {margin-top:3px}
+  #rico-hero-voorstel .rico-graphic {display:grid;place-items:center;min-height:84px;border-radius:10px;background:var(--active);color:var(--brand)}
+  #rico-hero-voorstel .rico-art {width:100%;max-width:390px}
+  #rico-hero-voorstel .rico-art svg {display:block;width:100%;height:auto;max-height:106px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  #rico-hero-voorstel .rico-mark :is(rect,circle) {fill:var(--paper)}
+  #rico-hero-voorstel .rico-trace {stroke-dasharray:1;stroke-dashoffset:0}
+  #rico-hero-voorstel .rico-bars {stroke-width:11;opacity:.5}
+  @media(prefers-reduced-motion:no-preference){
+    #rico-hero-voorstel .rico-art.is-playing .rico-trace {animation:rico-trace 1.25s ease-out both}
+    #rico-hero-voorstel .rico-art.is-playing .rico-mark {animation:rico-mark .5s ease-out both;transform-box:fill-box;transform-origin:center}
+    #rico-hero-voorstel .rico-art.is-playing .rico-mark:nth-of-type(2) {animation-delay:.45s}
+    #rico-hero-voorstel .rico-art.is-playing .rico-mark:nth-of-type(n+3) {animation-delay:.85s}
+  }
+  @keyframes rico-trace {from{stroke-dashoffset:1}}
+  @keyframes rico-mark {from{opacity:0;transform:translateY(7px) scale(.93)}}
   #rico-hero-voorstel .rico-demo {min-width:0;display:grid;gap:8px}
   #rico-hero-voorstel .rico-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
   #rico-hero-voorstel .rico-tabs button {min-width:0;min-height:44px;padding:4px 2px;background:transparent;border:1px solid transparent;border-radius:8px;font-size:13px;font-weight:650}
@@ -97,7 +125,7 @@
   #rico-hero-voorstel .rico-scene {display:grid;gap:12px;padding:14px}
   #rico-hero-voorstel h2 {min-block-size:2.4em;font-size:20px;line-height:1.2;letter-spacing:-.025em;font-weight:730}
   #rico-hero-voorstel .rico-steps {list-style:none;padding:0;margin:0;display:grid;gap:5px}
-  #rico-hero-voorstel .rico-steps li {display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:9px;min-height:62px;padding:6px;border-radius:8px}
+  #rico-hero-voorstel .rico-steps li {display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:9px;min-height:48px;padding:5px 6px;border-radius:8px}
   #rico-hero-voorstel .rico-steps li[data-current] {background:var(--active)}
   #rico-hero-voorstel .rico-icon {display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--active);color:var(--brand);font-weight:750}
   #rico-hero-voorstel strong,#rico-hero-voorstel small {display:block;overflow-wrap:anywhere}
@@ -122,7 +150,7 @@
     ]},
     {title:'Alle communicatie bij de factuur',note:'De leverancier, je collega en het klantbericht bij hetzelfde dossier.',steps:[
       ['≠','Rico signaleert € 60 verschil','De inkoopfactuur wijkt af van de order'],
-      ['↗','Leverancier krijgt bericht','Voorbeeld van een ingestelde automatische melding'],
+      ['↗','Leverancier krijgt bericht','Automatische melding volgens je ingestelde regels'],
       ['@','Je tagt @Sanne op de factuur','“Kun jij de gewijzigde prijs controleren?”'],
       ['✦','AI zet klantmail klaar','“We hebben de levering ingepland voor donderdag.”']
     ]},
@@ -142,6 +170,7 @@
   const controls = [...root.querySelectorAll('[data-topic]')];
   const rows = [...root.querySelectorAll('.rico-steps li')];
   const bar = root.querySelector('.rico-progress span');
+  const illustrations = [...root.querySelectorAll('.rico-art')];
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   let selected = 0;
   let animations = [];
@@ -150,6 +179,13 @@
     for (const animation of animations) animation.cancel();
     animations = [];
     const topic = topics[index];
+    illustrations.forEach((illustration, i) => {
+      illustration.hidden = i !== index;
+      illustration.classList.remove('is-playing');
+    });
+    const illustration = illustrations[index];
+    void illustration.offsetWidth;
+    illustration.classList.add('is-playing');
     root.querySelector('[data-title]').textContent = topic.title;
     root.querySelector('[data-note]').textContent = topic.note;
     controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
