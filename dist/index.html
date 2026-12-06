@@ -184,6 +184,71 @@
     </dialog>
     <span class="rc-status" role="status" data-scene-status></span>
   </section>
+    <section hidden id="rico-planning-film" aria-label="Planning in Rico">
+    <header class="rp-top">
+      <ol aria-label="Planningstappen">
+        <li><button type="button" aria-current="step">Afspraken</button></li>
+        <li><button type="button">Planning</button></li>
+        <li><button type="button">Werkbon</button></li>
+        <li><button type="button">Facturatie</button></li>
+      </ol>
+      <button class="rp-play" type="button" aria-label="Speel Planning-animatie af"><span aria-hidden="true">↻</span></button>
+    </header>
+    <div class="rp-stage">
+      <section data-scene>
+        <h2>Marieke vraagt om een afspraak</h2>
+        <div class="rp-record"><span>Marieke · Studio Noordlicht</span><p>Hallo, kan iemand aanstaande vrijdag langskomen om de deur te installeren? Ik ben tussen 09.00 en 12.00 uur aanwezig.</p></div>
+        <div class="rp-actions"><button type="button" data-next="1">Plan afspraak</button></div>
+      </section>
+      <section data-scene hidden>
+        <h2>Suggestie</h2>
+        <p><strong>Eva · vrijdag 11 december om 10.30 uur</strong><br>Rico vergelijkt de dagroutes van beschikbare monteurs met de juiste vakkennis.</p>
+        <div class="rp-record rp-options">
+          <div><div><strong>Eva · 31 km</strong><small>Beschikbaar voor deurmontage · kortste passende route</small></div><span class="rp-badge">✓ Gekozen</span></div>
+          <div><div><strong>Eva · 39 km</strong><small>Dezelfde afspraken in een andere volgorde</small></div></div>
+          <div><div><strong>Thomas</strong><small>Ingepland voor storingsdienst · niet beschikbaar voor montage</small></div></div>
+        </div>
+        <div class="rp-record">
+          <span>Dagroute van Eva · 8 km minder rijden</span>
+          <ol class="rp-route">
+            <li>Werkplaats</li><li>De Meern</li><li aria-current="location"><strong>Utrecht · Marieke</strong></li><li>Maarssen</li>
+          </ol>
+        </div>
+        <div class="rp-actions"><button type="button" data-confirm-appointment>Afspraak bevestigen</button></div>
+        <p class="rp-badge" data-appointment-status hidden>✓ Vrijdag om 10.30 uur bevestigd aan Marieke en in Eva’s agenda gezet</p>
+      </section>
+      <section data-scene hidden>
+        <h2>Eva vult de werkbon in op locatie</h2>
+        <div class="rp-record">
+          <span>Werkbon WB-1048 · Deurinstallatie bij Marieke</span>
+          <div class="rp-times"><time>10.30</time><span aria-hidden="true"></span><time>11.12</time></div>
+          <strong>42 minuten op locatie</strong>
+        </div>
+        <fieldset class="rp-checklist">
+          <legend>Controlepunten ingesteld door kantoor</legend>
+          <label><input type="checkbox" data-criterion> Scharnieren gemonteerd en vastgezet</label>
+          <label><input type="checkbox" data-criterion> Deur sluit en vergrendelt goed</label>
+          <label><input type="checkbox" data-criterion> Werking aan Marieke uitgelegd</label>
+          <label class="rp-note">Notitie voor kantoor<input type="text" data-work-note placeholder="Voeg een notitie toe"></label>
+        </fieldset>
+        <div class="rp-actions"><button type="button" data-save-hours disabled>Werkbon opslaan</button></div>
+        <p class="rp-badge" data-hours-status hidden>✓ Werkbon klaar voor de binnendienst</p>
+      </section>
+      <section data-scene hidden>
+        <h2>Factureer vanuit de werkbon</h2>
+        <dl class="rp-record rp-fields">
+          <div><dt>Arbeid · 42 min à € 90 per uur</dt><dd>€ 63,00</dd></div>
+          <div><dt>Voorrijkosten</dt><dd>€ 60,00</dd></div>
+          <div><dt>Totaal excl. btw</dt><dd>€ 123,00</dd></div>
+          <div><dt>Te betalen incl. 21% btw</dt><dd>€ 148,83</dd></div>
+        </dl>
+        <div class="rp-actions"><button type="button" data-confirm-invoice>Bevestigen</button><button type="button" data-invoice disabled>Factureer</button></div>
+        <p class="rp-badge" data-confirmation-status hidden>✓ Werkbon goedgekeurd · klaar om te factureren</p>
+        <p class="rp-badge" data-invoice-status hidden>✓ Factuur VF-1048 verstuurd naar Marieke</p>
+      </section>
+    </div>
+    <span class="rp-status" role="status" data-announcement></span>
+  </section>
     <div class="rico-window" hidden>
       <header class="rico-window-head">
         <button type="button" data-replay aria-label="Speel animatie opnieuw af">↻</button>
@@ -191,7 +256,6 @@
       <div class="rico-scene">
         <h2 data-title></h2>
         <div class="rico-graphic" aria-hidden="true">
-          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M87 64c28 0 27-27 59-27s44 32 69 32h92"/><g class="rico-mark"><rect x="30" y="24" width="61" height="65" rx="9"/><path d="M31 44h59M45 17v16m29-16v16m-27 32 9 8 18-19"/></g><g class="rico-mark"><circle cx="145" cy="36" r="13"/><path d="M145 29v8l5 3"/></g><g class="rico-mark"><rect x="196" y="46" width="48" height="46" rx="8"/><path d="M207 58h25m-25 10h25m-25 10h15"/></g><g class="rico-mark"><circle cx="301" cy="69" r="21"/><path d="m291 69 6 6 13-13"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><g class="rico-mark"><path d="M34 22v66h189"/><path class="rico-bars" d="M59 83V68m38 15V57m38 26V61m38 22V42m38 41V29"/></g><path class="rico-trace" pathLength="1" d="m57 59 40-15 38 6 39-21 38-15"/><g class="rico-mark"><path d="M255 31h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-38l-15 11V75h-5a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8z"/><path d="M264 46h39m-39 13h26"/></g></svg></div>
         </div>
         <ol class="rico-steps">
@@ -259,8 +323,8 @@
   @keyframes rico-mark {from{opacity:0;transform:translateY(7px) scale(.93)}}
   #rico-hero-voorstel .rico-demo {min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}
   #rico-hero-voorstel .rico-tabs {grid-area:1 / 1}
-  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film) {grid-area:2 / 1;align-self:stretch;margin:0}
-  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film)[hidden] {display:block;visibility:hidden}
+  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film,#rico-planning-film) {grid-area:2 / 1;align-self:stretch;margin:0}
+  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film,#rico-planning-film)[hidden] {display:block;visibility:hidden}
   #rico-hero-voorstel .rico-window {min-inline-size:0;min-block-size:clamp(0px,calc(1060px - 100vw),740px)}
   #rico-hero-voorstel .rico-window [data-title] {min-block-size:2.4em}
   @media(max-width:480px){
@@ -639,6 +703,131 @@
   }));
 })();
 </script>
+<style>
+  #rico-planning-film{--ink:light-dark(#142440,#edf4ff);--sub:light-dark(#455b77,#c5d1e5);--panel:light-dark(#fff,#18243a);--soft:light-dark(#edf4ff,#253a58);--edge:light-dark(#d5e0ef,#405476);--blue:light-dark(#2054a3,#b2d1ff);--green:light-dark(#176044,#b7f5d6);--green-bg:light-dark(#e4f6ed,#214638);min-width:0;margin:0;background:var(--panel);border:1px solid var(--edge);border-radius:16px;overflow:hidden;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+  #rico-planning-film *{box-sizing:border-box}
+  #rico-planning-film .rp-top{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;padding:4px 8px 0 10px;border-bottom:1px solid var(--edge)}
+  #rico-planning-film ol{padding:0;margin:0;list-style:none}
+  #rico-planning-film .rp-top ol{display:flex;flex-wrap:wrap;gap:0 4px}
+  #rico-planning-film button{min-height:44px;background:transparent;color:inherit;font:inherit;border:0}
+  #rico-planning-film .rp-top ol button{padding:4px 7px;border-bottom:2px solid transparent;font-size:13px}
+  #rico-planning-film .rp-top [aria-current]{border-bottom-color:#cf960c;font-weight:700}
+  #rico-planning-film .rp-play{min-width:44px;font-size:25px;border-radius:8px}
+  #rico-planning-film .rp-play:hover{background:var(--soft)}
+  #rico-planning-film .rp-stage{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:16px}
+  #rico-planning-film [data-scene]{display:grid;grid-area:1 / 1;gap:12px}
+  #rico-planning-film [data-scene][hidden],#rico-planning-film .rp-badge[hidden]{display:grid;visibility:hidden}
+  #rico-planning-film h2,#rico-planning-film p{margin:0;color:inherit}
+  #rico-planning-film h2{font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif}
+  #rico-planning-film .rp-record{display:grid;gap:9px;padding:12px;margin:0;background:var(--soft);border:1px solid var(--edge);border-radius:10px}
+  #rico-planning-film .rp-record > span,#rico-planning-film small{color:var(--sub);font-size:13px}
+  #rico-planning-film .rp-options > div{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+  #rico-planning-film .rp-options > div + div{border-top:1px solid var(--edge);padding-top:6px}
+  #rico-planning-film .rp-checklist{min-width:0;margin:0;padding:8px 10px 10px;border:1px solid var(--edge);border-radius:8px}
+  #rico-planning-film .rp-checklist legend{padding:0 4px;font-size:13px;font-weight:700}
+  #rico-planning-film .rp-checklist label{display:flex;align-items:center;gap:7px;min-height:32px}
+  #rico-planning-film .rp-checklist input[type=checkbox]{accent-color:#2156ac}
+  #rico-planning-film .rp-checklist .rp-note{display:grid;gap:3px;margin-top:5px;font-size:13px}
+  #rico-planning-film .rp-note input{width:100%;min-height:39px;padding:4px 7px;border:1px solid var(--edge);border-radius:6px;background:var(--panel);color:inherit;font:inherit;font-size:16px}
+  #rico-planning-film button:disabled{opacity:.55}
+  #rico-planning-film small{display:block}
+  #rico-planning-film .rp-route{display:grid;gap:7px;border-inline-start:2px solid var(--edge);margin-inline-start:6px}
+  #rico-planning-film .rp-route li{position:relative;padding-inline-start:14px}
+  #rico-planning-film .rp-route li::before{content:'';position:absolute;inset-inline-start:-6px;top:.42em;width:10px;height:10px;border-radius:50%;background:var(--blue)}
+  #rico-planning-film .rp-route li[aria-current]{color:var(--blue)}
+  #rico-planning-film .rp-route li[aria-current]::before{background:#e5ad25}
+  #rico-planning-film .rp-times{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+  #rico-planning-film .rp-times span{flex:1;height:4px;background:var(--blue);border-radius:4px;transform-origin:left}
+  #rico-planning-film .rp-fields div{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+  #rico-planning-film .rp-fields dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+  #rico-planning-film .rp-fields div:last-child{border-top:1px solid var(--edge);padding-top:6px}
+  #rico-planning-film .rp-actions{display:flex;flex-wrap:wrap;gap:8px}
+  #rico-planning-film .rp-actions button{background:#ffd466;color:#142440;padding:4px 12px;border-radius:8px;font-weight:700}
+  #rico-planning-film .rp-badge{justify-self:start;max-width:100%;padding:5px 9px;border-radius:8px;background:var(--green-bg);color:var(--green);font-size:13px;font-weight:700}
+  #rico-planning-film .rp-status{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('rico-planning-film');
+  const scenes = [...root.querySelectorAll('[data-scene]')];
+  const tabs = [...root.querySelectorAll('.rp-top li button')];
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const criteria = [...root.querySelectorAll('[data-criterion]')];
+  const workNote = root.querySelector('[data-work-note]');
+  const saveWork = root.querySelector('[data-save-hours]');
+  const invoice = root.querySelector('[data-invoice]');
+  const confirmation = root.querySelector('[data-confirmation-status]');
+  const updateWork = () => { saveWork.disabled = !criteria.every(criterion => criterion.checked); };
+  const actions = [
+    null,
+    ['[data-confirm-appointment]', '[data-appointment-status]'],
+    ['[data-save-hours]', '[data-hours-status]'],
+    ['[data-invoice]', '[data-invoice-status]']
+  ];
+  let timers = [];
+  function showResult(selector, animate = true) {
+    const result = root.querySelector(selector);
+    result.hidden = false;
+    root.querySelector('[data-announcement]').textContent = result.textContent;
+    if (animate && !reduced.matches) result.animate([{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:280});
+  }
+  function confirmInvoice() {
+    invoice.disabled = false;
+    showResult('[data-confirmation-status]');
+  }
+  function show(index, playing = false) {
+    timers.forEach(clearTimeout);
+    timers = [];
+    for (const [i, scene] of scenes.entries()) {
+      scene.hidden = i !== index;
+      if (i === index) tabs[i].setAttribute('aria-current','step');
+      else tabs[i].removeAttribute('aria-current');
+    }
+    const scene = scenes[index];
+    root.querySelector('[data-announcement]').textContent = scene.querySelector('h2').textContent;
+    if (actions[index]) root.querySelector(actions[index][1]).hidden = true;
+    if (index === 3) {
+      invoice.disabled = true;
+      confirmation.hidden = true;
+      if (playing) timers.push(setTimeout(confirmInvoice, 1600));
+    }
+    if (!reduced.matches) {
+      const drawing = scene.querySelector('.rp-route,.rp-times span,.rp-record');
+      if (drawing) drawing.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:470});
+    }
+    if (playing && index === 2) {
+      criteria.forEach((criterion, i) => timers.push(setTimeout(() => {
+        criterion.checked = true;
+        updateWork();
+      }, 700 + i * 650)));
+      timers.push(setTimeout(() => { workNote.value = 'Deur afgesteld en samen getest.'; }, 2450));
+    }
+    if (playing && actions[index]) timers.push(setTimeout(() => showResult(actions[index][1]), index >= 2 ? 3150 : 2200));
+    if (playing && index < scenes.length - 1) timers.push(setTimeout(() => show(index + 1, true), index === 2 ? 5050 : index === 1 ? 4350 : 3400));
+  }
+  root.addEventListener('rico-planning-stop', () => {
+    timers.forEach(clearTimeout);
+    timers = [];
+  });
+  tabs.forEach((tab, index) => tab.addEventListener('click', () => show(index)));
+  root.querySelector('.rp-play').addEventListener('click', () => {
+    criteria.forEach(criterion => { criterion.checked = false; });
+    workNote.value = '';
+    updateWork();
+    show(0, true);
+  });
+  criteria.forEach(criterion => criterion.addEventListener('change', updateWork));
+  root.querySelector('[data-next]').addEventListener('click', () => show(1));
+  root.querySelector('[data-confirm-invoice]').addEventListener('click', confirmInvoice);
+  for (const [button, result] of actions.slice(1)) {
+    root.querySelector(button).addEventListener('click', () => {
+      timers.forEach(clearTimeout);
+      timers = [];
+      showResult(result);
+    });
+  }
+})();
+</script>
 <script>
 (() => {
   const root = document.getElementById('rico-hero-voorstel');
@@ -658,13 +847,6 @@
     });
   }
   const topics = [
-    {title:'Van afspraak naar betaalde factuur',note:'De afspraak, rit, uren en betaling blijven bij dezelfde opdracht.',steps:[
-      ['◷','Montage ingepland','Donderdag · 09.30 · Utrecht'],
-      ['↗','Route en rit bijgehouden','Werkplaats → klantlocatie · 42 km geregistreerd'],
-      ['◷','Uren geregistreerd','3 uur op dezelfde opdracht'],
-      ['€','Verkoopfactuur automatisch gemaakt','Rico zet de geregistreerde uren op de factuur'],
-      ['✓','Betaling gecontroleerd','Rico koppelt de bankbetaling aan de factuur en markeert die als betaald']
-    ]},
     {title:'Van cijfers naar een volgende actie',note:'Rico maakt zichtbaar welke actie nu aandacht vraagt.',steps:[
       ['€','Btw-aangifte voorbereid','€ 2.700 te betalen'],
       ['◇','Reservering zichtbaar','€ 3.000 gereserveerd voor btw'],
@@ -675,6 +857,7 @@
   const controls = [...root.querySelectorAll('[data-topic]')];
   const workflow = root.querySelector('#rico-workflow-film');
   const communication = root.querySelector('#rico-communicatie-film');
+  const planning = root.querySelector('#rico-planning-film');
   const otherTopics = root.querySelector('.rico-window');
   const rows = [...root.querySelectorAll('.rico-steps li')];
   const bar = root.querySelector('.rico-progress span');
@@ -689,9 +872,11 @@
     controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     workflow.hidden = index !== 0;
     communication.hidden = index !== 1;
-    otherTopics.hidden = index < 2;
+    planning.hidden = index !== 2;
+    otherTopics.hidden = index < 3;
     if (index !== 0) workflow.dispatchEvent(new Event('rico-workflow-stop'));
     if (index !== 1) communication.dispatchEvent(new Event('rico-communication-stop'));
+    if (index !== 2) planning.dispatchEvent(new Event('rico-planning-stop'));
     if (index === 0) {
       workflow.querySelector('[data-play]').click();
       return;
@@ -700,7 +885,11 @@
       communication.querySelector('.rc-play').click();
       return;
     }
-    const topicIndex = index - 2;
+    if (index === 2) {
+      planning.querySelector('.rp-play').click();
+      return;
+    }
+    const topicIndex = index - 3;
     const topic = topics[topicIndex];
     illustrations.forEach((illustration, i) => {
       illustration.hidden = i !== topicIndex;
