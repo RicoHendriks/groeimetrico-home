@@ -42,17 +42,17 @@
   <div class="rico-intro">
     <p class="rico-eyebrow">Boekhouding en ERP voor ondernemers</p>
     <h1>Minder administratie.<br><em>Meer grip op je bedrijf.</em></h1>
-    <p class="rico-lead">Van facturen en berichten tot planning en cijfers. Rico doet het routinewerk en laat zien waar jij nodig bent.</p>
-    <a class="rico-primary button" href="#cockpit-voorbeeld">Bekijk de demo</a>
+    <p class="rico-lead">Rico brengt boekhouding, inkoop, planning en klantcontact samen. Het bereidt bestellingen, facturen en berichten voor. Jij ziet wat klaarstaat en beslist waar goedkeuring nodig is.</p>
+    <a class="rico-primary button" href="#cockpit-voorbeeld">Bekijk hoe Rico werkt</a>
     <ul class="rico-usps">
-      <li><strong><a href="#overstappen">Overstap in 5 minuten geregeld</a></strong><small>Voor het klaarzetten van je overstap. De importtijd hangt af van je administratie.</small><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small></li>
+      <li><strong><a href="#overstappen">Zet je overstap in 5 minuten klaar</a></strong><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small><small>De importtijd hangt af van je administratie.</small></li>
       <li><strong>Klaar om met je mee te groeien</strong></li>
       <li><strong>Veilig en vertrouwd</strong><small>Rico is een Nederlands bedrijf.</small></li>
     </ul>
   </div>
   <div class="rico-demo" id="cockpit-voorbeeld">
     <div class="rico-tabs" role="group" aria-label="Kies een animatie">
-      <button type="button" aria-pressed="true" data-topic="0">Workflow</button>
+      <button type="button" aria-pressed="true" data-topic="0">Automatisering</button>
       <button type="button" aria-pressed="false" data-topic="1">Communicatie</button>
       <button type="button" aria-pressed="false" data-topic="2">Planning</button>
       <button type="button" aria-pressed="false" data-topic="3">Inzichten</button>
@@ -70,7 +70,7 @@
     </header>
     <div class="rw-stage">
       <section data-scene>
-        <div class="rw-heading"><h2>Voorraad onder de norm</h2><span class="rw-alert">Lage voorraad</span></div>
+        <div class="rw-heading"><h2>3 artikelen onder voorraadnorm</h2></div>
         <table class="rw-stock"><thead><tr><th scope="col">Product</th><th scope="col">Voorraad</th><th scope="col">Norm</th><th scope="col">Bestellen</th></tr></thead><tbody>
 <tr data-price="25"><th scope="row"><label><input type="checkbox" checked aria-label="Berkenplaat selecteren"> Berkenplaat</label></th><td class="rw-low">8</td><td>30</td><td><input class="rw-quantity" type="number" min="1" max="9999" step="1" required value="22" aria-label="Aantal Berkenplaat bestellen"></td></tr>
 <tr data-price="30"><th scope="row"><label><input type="checkbox" checked aria-label="Scharnieren selecteren"> Scharnieren</label></th><td class="rw-low">4</td><td>20</td><td><input class="rw-quantity" type="number" min="1" max="9999" step="1" required value="16" aria-label="Aantal Scharnieren bestellen"></td></tr>
@@ -1259,18 +1259,23 @@
     return {panel, replay: panel.querySelector(replay), stopEvent};
   });
   let selected = 0;
-  function show(index) {
+  function show(index, autoplay = true) {
     selected = index;
     controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     panels.forEach(({panel, stopEvent}, i) => {
       panel.hidden = i !== index;
       if (i !== index) panel.dispatchEvent(new Event(stopEvent));
     });
-    panels[index].replay.click();
+    if (autoplay) panels[index].replay.click();
   }
   controls.forEach((button, i) => button.addEventListener('click', () => show(i)));
+  const introLink = root.querySelector('.rico-primary');
+  introLink.addEventListener('click', () => {
+    show(0, false);
+    panels[0].panel.querySelector('.rw-timeline button').click();
+  });
   for (const link of document.querySelectorAll('a[href="#cockpit-voorbeeld"]')) {
-    link.addEventListener('click', () => show(selected));
+    if (link !== introLink) link.addEventListener('click', () => show(selected));
   }
 })();
 </script>
