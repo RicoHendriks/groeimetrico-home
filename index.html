@@ -249,27 +249,130 @@
     </div>
     <span class="rp-status" role="status" data-announcement></span>
   </section>
-    <div class="rico-window" hidden>
-      <header class="rico-window-head">
-        <button type="button" data-replay aria-label="Speel animatie opnieuw af">↻</button>
-      </header>
-      <div class="rico-scene">
-        <h2 data-title></h2>
-        <div class="rico-graphic" aria-hidden="true">
-          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><g class="rico-mark"><path d="M34 22v66h189"/><path class="rico-bars" d="M59 83V68m38 15V57m38 26V61m38 22V42m38 41V29"/></g><path class="rico-trace" pathLength="1" d="m57 59 40-15 38 6 39-21 38-15"/><g class="rico-mark"><path d="M255 31h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-38l-15 11V75h-5a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8z"/><path d="M264 46h39m-39 13h26"/></g></svg></div>
-        </div>
-        <ol class="rico-steps">
-          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
-          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
-          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
-          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
-          <li><span class="rico-icon" aria-hidden="true"></span><div><strong></strong><small></small></div></li>
+    <section hidden id="rico-inzichten-film" aria-label="Inzichten voor de eigenaar">
+    <header class="ri-top">
+      <ol aria-label="Stappen in Inzichten">
+        <li><button type="button" aria-current="step">Te doen</button></li>
+        <li><button type="button">Resultaat</button></li>
+        <li><button type="button">Aandachtspunten</button></li>
+        <li><button type="button">Advies</button></li>
+      </ol>
+      <button class="ri-play" type="button" aria-label="Speel Inzichten-animatie af"><span aria-hidden="true">↻</span></button>
+    </header>
+    <div class="ri-stage">
+      <section data-scene>
+        <h2>Te doen</h2>
+        <ul class="ri-record ri-tasks">
+          <li>
+            <details class="ri-invoices">
+              <summary><strong data-invoice-heading>3 leveranciersfacturen goed te keuren</strong></summary>
+              <ul>
+                <li data-supplier-invoice><div class="ri-invoice-details"><strong>Hout &amp; Co</strong><small>HF-2310 · € 1.210,00</small></div><div class="ri-decisions"><button type="button" data-verdict="Goedgekeurd" aria-label="Factuur HF-2310 goedkeuren"><span aria-hidden="true">✓</span></button><button type="button" data-verdict="Afgekeurd" aria-label="Factuur HF-2310 afkeuren"><span aria-hidden="true">×</span></button></div><p class="ri-sr" data-verdict-status hidden></p></li>
+                <li data-supplier-invoice><div class="ri-invoice-details"><strong>Werkplaatsservice</strong><small>WS-584 · € 363,00</small></div><div class="ri-decisions"><button type="button" data-verdict="Goedgekeurd" aria-label="Factuur WS-584 goedkeuren"><span aria-hidden="true">✓</span></button><button type="button" data-verdict="Afgekeurd" aria-label="Factuur WS-584 afkeuren"><span aria-hidden="true">×</span></button></div><p class="ri-sr" data-verdict-status hidden></p></li>
+                <li data-supplier-invoice><div class="ri-invoice-details"><strong>Montagepro</strong><small>MP-1172 · € 605,00</small></div><div class="ri-decisions"><button type="button" data-verdict="Goedgekeurd" aria-label="Factuur MP-1172 goedkeuren"><span aria-hidden="true">✓</span></button><button type="button" data-verdict="Afgekeurd" aria-label="Factuur MP-1172 afkeuren"><span aria-hidden="true">×</span></button></div><p class="ri-sr" data-verdict-status hidden></p></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <strong>BTW-aangifte kwartaal 1</strong><div class="ri-actions"><button type="button" data-file>Doe aangifte</button></div>
+            <p class="ri-status" data-file-status hidden>✓ Btw-aangifte ingediend</p>
+            <div class="ri-tax-payment" data-tax-payment hidden>
+              <strong>€ 2.700 overmaken</strong>
+              <dl><div><dt>IBAN</dt><dd>NL04 RABO 0200112244</dd></div><div><dt>Betalingskenmerk</dt><dd>2345 3452 2859 2349</dd></div></dl>
+              <div class="ri-actions"><button type="button" data-pay>Betaal</button></div>
+              <p class="ri-demo-label">Voorbeeldbetaling</p>
+            </div>
+            <p class="ri-status" data-pay-status hidden>✓ Betaling bevestigd in de demo · € 2.700</p>
+          </li>
+          <li><strong>Blokkeer BTW-periode kwartaal 1</strong><div class="ri-actions"><button type="button" data-lock disabled>Blokkeer</button></div><p class="ri-status" data-lock-status hidden>✓ Btw-periode kwartaal 1 is afgesloten tot 1 april</p></li>
+        </ul>
+      </section>
+      <section data-scene hidden>
+        <h2>Resultaat</h2>
+        <dl class="ri-metrics ri-balances">
+          <div><dt>Vrij te besteden</dt><dd>€ 8.400</dd></div>
+          <div><dt>Banksaldo <button type="button" class="ri-refresh" aria-label="Ververs banksaldo" data-refresh><span aria-hidden="true">↻</span></button></dt><dd>€ 12.600</dd></div>
+          <div><dt>Gereserveerd</dt><dd>€ 4.200</dd></div>
+        </dl>
+        <h3>Openstaande bedragen</h3>
+        <dl class="ri-record">
+          <div><dt>Te ontvangen</dt><dd>€ 78.400</dd></div>
+          <div><dt>Waarvan verlopen</dt><dd>€ 9.600</dd></div>
+          <div><dt>Te betalen</dt><dd>€ 18.250</dd></div>
+        </dl>
+        <section class="ri-chart" aria-labelledby="rico-maandgrafiek">
+          <h3 id="rico-maandgrafiek">Omzet, kosten en winst per maand</h3>
+          <div class="ri-chart-body">
+            <div class="ri-scale" aria-hidden="true"><span>€ 100k</span><span>€ 50k</span><span>€ 0</span></div>
+            <div class="ri-chart-months" data-chart-months aria-label="Kies een maand voor de bedragen"></div>
+          </div>
+          <dl class="ri-chart-values" aria-label="Bedragen per gekozen maand">
+            <div><dt><i class="ri-swatch ri-revenue" aria-hidden="true"></i> Omzet</dt><dd data-chart-value>€ 92.000</dd></div>
+            <div><dt><i class="ri-swatch ri-costs" aria-hidden="true"></i> Kosten</dt><dd data-chart-value>€ 75.000</dd></div>
+            <div><dt><i class="ri-swatch ri-profit" aria-hidden="true"></i> Winst</dt><dd data-chart-value>€ 17.000</dd></div>
+          </dl>
+        </section>
+      </section>
+      <section data-scene hidden>
+        <h2>Aandachtspunten</h2>
+        <ul class="ri-record ri-alerts">
+          <li><div><strong>5 klanten hebben na de tweede aanmaning nog niet betaald</strong><small>Samen staat er € 9.600 open.</small></div><div class="ri-actions"><button type="button" data-open-alert="ri-overdue">Overzicht</button></div></li>
+          <li><div><strong>Onvoldoende saldo voor verwachte betalingen</strong><small>Op de lopende rekening staat € 12.600. De komende 7 dagen verwacht je € 15.000 aan betalingen. Het verwachte tekort is € 2.400.</small></div><div class="ri-actions"><button type="button" data-open-alert="ri-deposit">Storten</button></div></li>
+          <li><div><strong>2 offertes verlopen deze week</strong><small>Er is nog geen reactie op offertes met een totale waarde van € 7.250.</small></div><div class="ri-actions"><button type="button" data-open-alert="ri-quotes">Opvolgen</button></div></li>
+          <li><div><strong>De kosten van november zitten € 5.000 boven budget</strong><small>Waarschijnlijke oorzaak: een onverwachte reparatie aan de CNC-machine van € 5.000. Deze eenmalige kostenpost was niet begroot.</small></div></li>
+        </ul>
+      </section>
+      <section data-scene hidden>
+        <h2>Waar kun je meer verdienen of besparen?</h2>
+        <ol class="ri-record ri-advice-list">
+          <li data-opportunity="ict"><details name="rico-inzichten-adviezen"><summary><strong>Vergelijk je ICT-leverancier</strong><span class="ri-opportunity-value">Tot € 5.760 per jaar besparen</span><span class="ri-status" data-dismissed hidden>Afgewezen</span></summary><div class="ri-opportunity-detail"><small>Je betaalt € 120 per uur. Een tweede offerte voor vergelijkbare ondersteuning rekent € 100 per uur. Bij 24 uur per maand is het verschil € 480.</small><div class="ri-opportunity-actions"><button type="button" data-investigate aria-label="Onderzoek: Vergelijk je ICT-leverancier">Onderzoek</button><button type="button" data-dismiss aria-label="Wijs af: Vergelijk je ICT-leverancier">Wijs af</button></div></div></details></li>
+          <li data-opportunity="hours"><details name="rico-inzichten-adviezen"><summary><strong>Factureer 18 uur die nog openstaan</strong><span class="ri-opportunity-value">€ 1.620 mogelijke extra omzet</span><span class="ri-status" data-dismissed hidden>Afgewezen</span></summary><div class="ri-opportunity-detail"><small>Op drie afgeronde opdrachten staan samen 18 goedgekeurde uren die nog niet op een factuur staan. Het afgesproken tarief is € 90 per uur.</small><div class="ri-opportunity-actions"><button type="button" data-investigate aria-label="Onderzoek: Factureer 18 uur die nog openstaan">Onderzoek</button><button type="button" data-dismiss aria-label="Wijs af: Factureer 18 uur die nog openstaan">Wijs af</button></div></div></details></li>
+          <li data-opportunity="software"><details name="rico-inzichten-adviezen"><summary><strong>Breng dubbele software terug</strong><span class="ri-opportunity-value">€ 2.220 per jaar besparen</span><span class="ri-status" data-dismissed hidden>Afgewezen</span></summary><div class="ri-opportunity-detail"><small>Twee planningstools overlappen. Het aanvullende abonnement kost € 185 per maand. Controleer of het team nog functies gebruikt die alleen daarin zitten.</small><div class="ri-opportunity-actions"><button type="button" data-investigate aria-label="Onderzoek: Breng dubbele software terug">Onderzoek</button><button type="button" data-dismiss aria-label="Wijs af: Breng dubbele software terug">Wijs af</button></div></div></details></li>
+          <li data-opportunity="margin"><details name="rico-inzichten-adviezen"><summary><strong>Herprijs montageklussen met lage marge</strong><span class="ri-opportunity-value">€ 1.760 meer marge bij gelijke kosten</span><span class="ri-status" data-dismissed hidden>Afgewezen</span></summary><div class="ri-opportunity-detail"><small>Een recente montageklus leverde € 12.000 omzet op en kostte € 10.320. Dat is 14% marge. Voor 25% marge zou eenzelfde klus € 13.760 moeten opleveren.</small><div class="ri-opportunity-actions"><button type="button" data-investigate aria-label="Onderzoek: Herprijs montageklussen met lage marge">Onderzoek</button><button type="button" data-dismiss aria-label="Wijs af: Herprijs montageklussen met lage marge">Wijs af</button></div></div></details></li>
         </ol>
-        <div class="rico-progress" aria-hidden="true"><span></span></div>
-        <p class="rico-note" data-note></p>
-        <span class="rico-sr" role="status" data-announcement></span>
-      </div>
+      </section>
     </div>
+    <dialog id="ri-overdue" class="ri-alert-dialog" aria-labelledby="ri-overdue-title">
+      <h3 id="ri-overdue-title">Openstaand na de tweede aanmaning</h3>
+      <ul class="ri-contact-list">
+      <li data-debtor="Bouwstudio West"><div><strong>Bouwstudio West</strong> · € 4.200<small>020 000 0120</small><small data-debtor-status hidden></small></div><div class="ri-contact-actions"><button type="button" data-contact="note">Notitie</button><button type="button" data-contact="task">Taak plannen</button></div></li>
+      <li data-debtor="Atelier Kade"><div><strong>Atelier Kade</strong> · € 1.800<small>020 000 0121</small><small data-debtor-status hidden></small></div><div class="ri-contact-actions"><button type="button" data-contact="note">Notitie</button><button type="button" data-contact="task">Taak plannen</button></div></li>
+      <li data-debtor="Projectbureau Haven"><div><strong>Projectbureau Haven</strong> · € 1.500<small>020 000 0122</small><small data-debtor-status hidden></small></div><div class="ri-contact-actions"><button type="button" data-contact="note">Notitie</button><button type="button" data-contact="task">Taak plannen</button></div></li>
+      <li data-debtor="Werkplaats Zuid"><div><strong>Werkplaats Zuid</strong> · € 1.200<small>020 000 0123</small><small data-debtor-status hidden></small></div><div class="ri-contact-actions"><button type="button" data-contact="note">Notitie</button><button type="button" data-contact="task">Taak plannen</button></div></li>
+      <li data-debtor="Studio Binnen"><div><strong>Studio Binnen</strong> · € 900<small>020 000 0124</small><small data-debtor-status hidden></small></div><div class="ri-contact-actions"><button type="button" data-contact="note">Notitie</button><button type="button" data-contact="task">Taak plannen</button></div></li>
+      </ul>
+      <p class="ri-note">Totaal openstaand · € 9.600</p>
+      <form class="ri-contact-editor" data-debtor-editor hidden>
+        <strong data-editor-title></strong>
+        <label><span data-editor-label>Notitie</span><input type="text" data-editor-text maxlength="180" required></label>
+        <label data-task-date hidden>Datum<input type="date" data-editor-date></label>
+        <button type="submit" data-editor-save>Opslaan</button>
+      </form>
+      <form method="dialog"><button type="submit">Sluiten</button></form>
+    </dialog>
+    <dialog id="ri-deposit" class="ri-alert-dialog" aria-labelledby="ri-deposit-title">
+      <h3 id="ri-deposit-title">Saldo aanvullen</h3>
+      <dl class="ri-record"><div><dt>Rekening</dt><dd>Lopende rekening</dd></div><div><dt>Voorgesteld bij te storten</dt><dd>€ 2.400</dd></div></dl>
+      <p class="ri-note">Voorbeeld van een saldoaanvulling</p>
+      <form method="dialog"><button type="submit">Sluiten</button></form>
+    </dialog>
+    <dialog id="ri-quotes" class="ri-alert-dialog" aria-labelledby="ri-quotes-title">
+      <h3 id="ri-quotes-title">Offertes om op te volgen</h3>
+      <ul class="ri-contact-list">
+        <li data-quote-client="Atelier Linde" data-phone="020 000 0131" data-email="atelier-linde@example.invalid"><div><strong>Atelier Linde</strong> · € 4.250<small>Vervalt donderdag</small></div><div class="ri-contact-actions"><button type="button" data-quote-contact="mail">Mailen</button><button type="button" data-quote-contact="call">Bellen</button></div></li>
+        <li data-quote-client="Studio Aan de Singel" data-phone="020 000 0132" data-email="studio-singel@example.invalid"><div><strong>Studio Aan de Singel</strong> · € 3.000<small>Vervalt vrijdag</small></div><div class="ri-contact-actions"><button type="button" data-quote-contact="mail">Mailen</button><button type="button" data-quote-contact="call">Bellen</button></div></li>
+      </ul>
+      <div class="ri-contact-editor" data-quote-result hidden role="status"><strong data-quote-heading></strong><p data-quote-message></p></div>
+      <form method="dialog"><button type="submit">Sluiten</button></form>
+    </dialog>
+    <dialog id="ri-opportunity" class="ri-alert-dialog" aria-labelledby="ri-opportunity-title">
+      <h3 id="ri-opportunity-title"></h3>
+      <p class="ri-record" data-opportunity-detail></p>
+      <p class="ri-note" data-opportunity-next></p>
+      <form method="dialog"><button type="submit">Sluiten</button></form>
+    </dialog>
+    <span class="ri-sr" role="status" data-announcement></span>
+  </section>
   </div>
 </div></section>
 <style>
@@ -307,51 +410,17 @@
   #rico-hero-voorstel .rico-usps li::before {content:'✓';position:absolute;inset-inline-start:0;color:var(--brand);font-weight:750}
   #rico-hero-voorstel .rico-usps a {color:var(--ink);text-underline-offset:3px}
   #rico-hero-voorstel .rico-usps small+small {margin-top:3px}
-  #rico-hero-voorstel .rico-graphic {display:grid;place-items:center;min-height:84px;border-radius:10px;background:var(--active);color:var(--brand)}
-  #rico-hero-voorstel .rico-art {width:100%;max-width:390px}
-  #rico-hero-voorstel .rico-art svg {display:block;width:100%;height:auto;max-height:106px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-  #rico-hero-voorstel .rico-mark :is(rect,circle) {fill:var(--paper)}
-  #rico-hero-voorstel .rico-trace {stroke-dasharray:1;stroke-dashoffset:0}
-  #rico-hero-voorstel .rico-bars {stroke-width:11;opacity:.5}
-  @media(prefers-reduced-motion:no-preference){
-    #rico-hero-voorstel .rico-art.is-playing .rico-trace {animation:rico-trace 1.25s ease-out both}
-    #rico-hero-voorstel .rico-art.is-playing .rico-mark {animation:rico-mark .5s ease-out both;transform-box:fill-box;transform-origin:center}
-    #rico-hero-voorstel .rico-art.is-playing .rico-mark:nth-of-type(2) {animation-delay:.45s}
-    #rico-hero-voorstel .rico-art.is-playing .rico-mark:nth-of-type(n+3) {animation-delay:.85s}
-  }
-  @keyframes rico-trace {from{stroke-dashoffset:1}}
-  @keyframes rico-mark {from{opacity:0;transform:translateY(7px) scale(.93)}}
   #rico-hero-voorstel .rico-demo {min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}
   #rico-hero-voorstel .rico-tabs {grid-area:1 / 1}
-  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film,#rico-planning-film) {grid-area:2 / 1;align-self:stretch;margin:0}
-  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film,#rico-planning-film)[hidden] {display:block;visibility:hidden}
-  #rico-hero-voorstel .rico-window {min-inline-size:0;min-block-size:clamp(0px,calc(1060px - 100vw),740px)}
-  #rico-hero-voorstel .rico-window [data-title] {min-block-size:2.4em}
-  @media(max-width:480px){
-    #rico-hero-voorstel .rico-window [data-title]{min-block-size:3.6em}
-    #rico-hero-voorstel .rico-window .rico-steps li{min-height:62px}
-    #rico-hero-voorstel .rico-window .rico-note{min-block-size:4.05em}
-  }
+  #rico-hero-voorstel .rico-demo > :is(#rico-workflow-film,#rico-communicatie-film,#rico-planning-film,#rico-inzichten-film) {grid-area:2 / 1;align-self:stretch;margin:0}
+  #rico-hero-voorstel .rico-demo > :is(#rico-workflow-film,#rico-communicatie-film,#rico-planning-film,#rico-inzichten-film)[hidden] {display:block;visibility:hidden}
   #rico-hero-voorstel .rico-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
   #rico-hero-voorstel .rico-tabs button {min-width:0;min-height:44px;padding:4px 2px;background:transparent;border:1px solid transparent;border-radius:8px;font-size:13px;font-weight:650}
   #rico-hero-voorstel .rico-tabs [aria-pressed=true] {color:var(--brand);background:var(--active);border-color:var(--stroke)}
-  #rico-hero-voorstel .rico-window {background:var(--paper);border:1px solid var(--stroke);border-radius:16px;overflow:hidden}
-  #rico-hero-voorstel .rico-window-head {display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:4px 9px 4px 15px;border-bottom:1px solid var(--stroke);color:var(--sub);font-size:12px}
-  #rico-hero-voorstel [data-replay] {min-width:44px;min-height:44px;background:transparent;border:0;color:var(--brand);font-size:24px}
-  #rico-hero-voorstel .rico-scene {display:grid;gap:12px;padding:14px}
   #rico-hero-voorstel h2 {min-block-size:2.4em;font-size:20px;line-height:1.2;letter-spacing:-.025em;font-weight:730}
-  #rico-hero-voorstel .rico-steps {list-style:none;padding:0;margin:0;display:grid;gap:5px}
-  #rico-hero-voorstel .rico-steps li {display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:9px;min-height:48px;padding:5px 6px;border-radius:8px}
-  #rico-hero-voorstel .rico-steps li[hidden] {display:grid;visibility:hidden}
-  #rico-hero-voorstel .rico-steps li[data-current] {background:var(--active)}
-  #rico-hero-voorstel .rico-icon {display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--active);color:var(--brand);font-weight:750}
   #rico-hero-voorstel strong,#rico-hero-voorstel small {display:block;overflow-wrap:anywhere}
   #rico-hero-voorstel strong {font-size:14px;line-height:1.3}
-  #rico-hero-voorstel small,#rico-hero-voorstel .rico-note {color:var(--sub);font-size:12px;line-height:1.35}
-  #rico-hero-voorstel .rico-note {min-block-size:2.7em}
-  #rico-hero-voorstel .rico-progress {height:4px;border-radius:8px;background:var(--stroke);overflow:hidden}
-  #rico-hero-voorstel .rico-progress span {display:block;width:100%;height:100%;transform-origin:left;transform:scaleX(0);background:var(--brand)}
-  #rico-hero-voorstel .rico-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #rico-hero-voorstel small {color:var(--sub);font-size:12px;line-height:1.35}
   @media(max-width:860px){#rico-hero-voorstel .rico-hero-grid {grid-template-columns:1fr}#rico-hero-voorstel h2{min-block-size:0}}
   @media(max-width:400px){#rico-hero-voorstel .rico-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -828,6 +897,340 @@
   }
 })();
 </script>
+<style>
+  #rico-inzichten-film{--ink:light-dark(#142440,#edf4ff);--sub:light-dark(#455b77,#c5d1e5);--panel:light-dark(#fff,#18243a);--soft:light-dark(#edf4ff,#253a58);--edge:light-dark(#d5e0ef,#405476);--blue:light-dark(#2054a3,#b2d1ff);--green:light-dark(#176044,#b7f5d6);--green-bg:light-dark(#e4f6ed,#214638);min-width:0;margin:0;background:var(--panel);border:1px solid var(--edge);border-radius:16px;overflow:hidden;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+  #rico-inzichten-film *{box-sizing:border-box}
+  #rico-inzichten-film .ri-top{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;padding:4px 8px 0 10px;border-bottom:1px solid var(--edge)}
+  #rico-inzichten-film ol{display:flex;flex-wrap:wrap;gap:0 4px;list-style:none;padding:0;margin:0}
+  #rico-inzichten-film button{min-height:44px;background:transparent;color:inherit;font:inherit;border:0}
+  #rico-inzichten-film ol button{padding:4px 7px;border-bottom:2px solid transparent;font-size:13px}
+  #rico-inzichten-film ol [aria-current]{border-bottom-color:#cf960c;font-weight:700}
+  #rico-inzichten-film .ri-play{min-width:44px;font-size:25px;border-radius:8px}
+  #rico-inzichten-film .ri-play:hover{background:var(--soft)}
+  #rico-inzichten-film .ri-stage{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:16px}
+  #rico-inzichten-film [data-scene]{display:grid;grid-area:1 / 1;gap:12px}
+  #rico-inzichten-film [data-scene][hidden],#rico-inzichten-film .ri-status[hidden]{display:grid;visibility:hidden}
+  #rico-inzichten-film h2,#rico-inzichten-film p{margin:0;color:inherit}
+  #rico-inzichten-film h2{font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif}
+  #rico-inzichten-film :is(.ri-record,.ri-metrics,.ri-recommendation){display:grid;gap:8px;padding:12px;margin:0;background:var(--soft);border:1px solid var(--edge);border-radius:10px}
+  #rico-inzichten-film .ri-record div{display:flex;justify-content:space-between;gap:3px 12px;flex-wrap:wrap}
+  #rico-inzichten-film .ri-record div+div{border-top:1px solid var(--edge);padding-top:6px}
+  #rico-inzichten-film .ri-tasks{list-style:none}
+  #rico-inzichten-film .ri-alerts{list-style:none}
+  #rico-inzichten-film .ri-advice-list{display:grid;list-style:none;padding:10px 12px}
+  #rico-inzichten-film .ri-advice-list summary{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;min-height:44px;padding:4px 0}
+  #rico-inzichten-film .ri-advice-list summary::-webkit-details-marker{display:none}
+  #rico-inzichten-film .ri-advice-list summary::before{content:'›';font-size:20px;line-height:1;color:var(--blue)}
+  #rico-inzichten-film .ri-advice-list details[open] summary::before{transform:rotate(90deg)}
+  #rico-inzichten-film .ri-advice-list summary strong{flex:1}
+  #rico-inzichten-film .ri-opportunity-detail{display:grid;gap:6px;padding:1px 0 5px 16px}
+  #rico-inzichten-film .ri-advice-list li+li{border-top:1px solid var(--edge);padding-top:7px}
+  #rico-inzichten-film .ri-advice-list small{display:block;color:var(--sub);font-size:13px}
+  #rico-inzichten-film .ri-advice-list button{font-size:13px}
+  #rico-inzichten-film .ri-opportunity-value{display:block;color:var(--green);font-size:13px;font-weight:700}
+  #rico-inzichten-film .ri-opportunity-actions{display:flex;flex-wrap:wrap;gap:4px}
+  #rico-inzichten-film .ri-opportunity-actions button{padding:4px 8px;border:1px solid var(--edge);border-radius:8px;color:var(--blue)}
+  #rico-inzichten-film .ri-opportunity-actions button:first-child{background:var(--panel);font-weight:700}
+  #rico-inzichten-film .ri-opportunity-actions[hidden]{display:none}
+  #rico-inzichten-film .ri-advice-list [data-dismissed]:not([hidden]){background:var(--panel);color:var(--sub)}
+  #rico-inzichten-film .ri-advice-list li[data-rejected] .ri-opportunity-value{color:var(--sub)}
+  @media(max-width:500px){#rico-inzichten-film .ri-advice-list summary .ri-opportunity-value{flex:0 0 calc(100% - 16px);margin-inline-start:16px}}
+  #rico-inzichten-film .ri-alerts li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 8px}
+  #rico-inzichten-film .ri-alerts li:last-child{grid-template-columns:1fr}
+  #rico-inzichten-film .ri-alerts li+li{border-top:1px solid var(--edge);padding-top:7px}
+  #rico-inzichten-film .ri-alerts small{display:block;color:var(--sub);font-size:13px}
+  #rico-inzichten-film .ri-alerts button{font-size:13px}
+  #rico-inzichten-film .ri-alert-dialog{width:min(440px,calc(100% - 24px));padding:14px;color:var(--ink);background:var(--panel);border:1px solid var(--edge);border-radius:12px}
+  #rico-inzichten-film .ri-alert-dialog .ri-record{margin-block:10px}
+  #rico-inzichten-film .ri-alert-dialog form{display:flex;justify-content:flex-end}
+  #rico-inzichten-film .ri-alert-dialog form button{padding-inline:10px;color:var(--blue)}
+  #rico-inzichten-film .ri-contact-list{display:grid;gap:6px;list-style:none;padding:0;margin:8px 0}
+  #rico-inzichten-film .ri-contact-list li{display:flex;justify-content:space-between;align-items:center;gap:3px 8px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding-block:3px}
+  #rico-inzichten-film .ri-contact-list small{display:block;color:var(--sub)}
+  #rico-inzichten-film .ri-contact-list small[hidden]{display:none}
+  #rico-inzichten-film .ri-contact-actions{display:flex;flex-wrap:wrap;gap:3px}
+  #rico-inzichten-film .ri-contact-actions button{padding:3px 6px;color:var(--blue);font-size:13px;font-weight:650}
+  #rico-inzichten-film .ri-alert-dialog .ri-contact-editor{display:grid;gap:6px;padding:8px;background:var(--soft);border-radius:8px;margin-top:8px}
+  #rico-inzichten-film .ri-alert-dialog .ri-contact-editor[hidden],#rico-inzichten-film .ri-contact-editor label[hidden]{display:none}
+  #rico-inzichten-film .ri-contact-editor label{display:grid;gap:3px;font-size:13px}
+  #rico-inzichten-film .ri-contact-editor input{width:100%;min-height:40px;padding:4px 7px;background:var(--panel);color:var(--ink);border:1px solid var(--edge);border-radius:6px;font:inherit;font-size:16px}
+  #rico-inzichten-film .ri-contact-editor button{justify-self:end}
+  @media(max-width:390px){#rico-inzichten-film .ri-alerts li{grid-template-columns:1fr}}
+  #rico-inzichten-film .ri-tasks > li,#rico-inzichten-film [data-supplier-invoice]{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 10px}
+  #rico-inzichten-film .ri-tasks > li+li,#rico-inzichten-film [data-supplier-invoice]+li{border-top:1px solid var(--edge);padding-top:8px}
+  #rico-inzichten-film .ri-invoices,#rico-inzichten-film .ri-tax-payment{grid-column:1 / -1}
+  #rico-inzichten-film .ri-invoices summary{min-height:44px;align-content:center;color:var(--blue)}
+  #rico-inzichten-film .ri-invoices ul{display:grid;gap:6px;list-style:none;padding:0 0 6px;margin:0}
+  #rico-inzichten-film .ri-invoice-details{display:flex;align-items:baseline;gap:5px 8px;min-width:0;white-space:nowrap}
+  #rico-inzichten-film .ri-invoice-details strong{overflow:hidden;text-overflow:ellipsis}
+  #rico-inzichten-film .ri-invoice-details small{flex:none;color:var(--sub);font-variant-numeric:tabular-nums}
+  #rico-inzichten-film .ri-decisions{display:flex;gap:2px}
+  #rico-inzichten-film .ri-decisions button{width:44px;border:1px solid transparent;border-radius:8px;background:transparent;padding:0;font-size:21px;line-height:1}
+  #rico-inzichten-film .ri-decisions [data-verdict="Goedgekeurd"]{color:var(--green)}
+  #rico-inzichten-film .ri-decisions [data-verdict="Afgekeurd"]{color:light-dark(#a32338,#ffb4be)}
+  #rico-inzichten-film .ri-decisions button:hover:not(:disabled),#rico-inzichten-film .ri-decisions button[data-chosen]{border-color:var(--edge);background:var(--panel)}
+  #rico-inzichten-film .ri-decisions button:disabled:not([data-chosen]){opacity:.38}
+  #rico-inzichten-film .ri-tax-payment{display:grid;gap:6px;padding:8px 10px;background:var(--panel);border-radius:8px}
+  #rico-inzichten-film .ri-tax-payment[hidden]{display:none}
+  #rico-inzichten-film .ri-tax-payment dl{display:grid;gap:5px;margin:0}
+  #rico-inzichten-film .ri-tax-payment dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 8px}
+  #rico-inzichten-film .ri-demo-label{font-size:12px;color:var(--sub)}
+  #rico-inzichten-film .ri-tasks .ri-status{grid-column:1 / -1}
+  #rico-inzichten-film .ri-tasks .ri-status[hidden]{display:none}
+  @media(max-width:480px){#rico-inzichten-film .ri-tasks > li{grid-template-columns:1fr}#rico-inzichten-film .ri-invoice-details{font-size:12px}#rico-inzichten-film [data-supplier-invoice]{column-gap:4px}}
+  #rico-inzichten-film dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+  #rico-inzichten-film .ri-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #rico-inzichten-film .ri-metrics dd{font-size:clamp(18px,4vw,24px)}
+  #rico-inzichten-film h3{margin:0;color:inherit;font-size:15px}
+  #rico-inzichten-film .ri-balances{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  #rico-inzichten-film .ri-balances dt{display:flex;align-items:center;gap:3px;min-height:44px;font-size:12px}
+  #rico-inzichten-film .ri-balances dd{font-size:clamp(15px,3vw,22px);white-space:nowrap}
+  #rico-inzichten-film .ri-refresh{padding:0 3px;color:var(--blue);font-size:19px}
+  #rico-inzichten-film .ri-refresh span{display:inline-block}
+  #rico-inzichten-film .ri-chart{display:grid;gap:6px;--revenue:light-dark(#2865b6,#87b7fe);--costs:light-dark(#677891,#a9b5cb);--profit:light-dark(#218261,#75d7ac)}
+  #rico-inzichten-film .ri-chart-body{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px}
+  #rico-inzichten-film .ri-scale{height:104px;display:flex;flex-direction:column;justify-content:space-between;font-size:11px;color:var(--sub)}
+  #rico-inzichten-film .ri-chart-months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:linear-gradient(to bottom,var(--edge) 1px,transparent 1px) left 4px / 100% 48px repeat-y}
+  #rico-inzichten-film .ri-month{display:grid;grid-template-rows:100px auto;gap:3px;justify-items:stretch;min-width:0;padding:4px 3px 0;font-size:12px}
+  #rico-inzichten-film .ri-month[aria-pressed=true]{color:var(--blue);font-weight:750}
+  #rico-inzichten-film .ri-bars{height:100%;display:flex;justify-content:center;align-items:flex-end;gap:2px}
+  #rico-inzichten-film .ri-bars span{width:24%;max-width:18px;border-radius:4px 4px 0 0;transform-origin:bottom}
+  #rico-inzichten-film .ri-revenue{background:var(--revenue)}
+  #rico-inzichten-film .ri-costs{background:var(--costs)}
+  #rico-inzichten-film .ri-profit{background:var(--profit)}
+  #rico-inzichten-film .ri-chart-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0;padding:6px;border-radius:8px;background:var(--soft)}
+  #rico-inzichten-film .ri-chart-values dt{font-size:12px}
+  #rico-inzichten-film .ri-chart-values dd{font-size:13px;white-space:nowrap}
+  #rico-inzichten-film .ri-swatch{display:inline-block;width:7px;height:7px;border-radius:2px}
+  #rico-inzichten-film .ri-actions button{background:#ffd466;color:#142440;padding:4px 12px;border-radius:8px;font-weight:700}
+  #rico-inzichten-film .ri-actions button:disabled{opacity:.55}
+  #rico-inzichten-film .ri-recommendation span,#rico-inzichten-film .ri-note{color:var(--sub);font-size:13px}
+  #rico-inzichten-film .ri-status{justify-self:start;padding:5px 9px;border-radius:8px;background:var(--green-bg);color:var(--green);font-size:13px;font-weight:700}
+  #rico-inzichten-film .ri-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('rico-inzichten-film');
+  const scenes = [...root.querySelectorAll('[data-scene]')];
+  const tabs = [...root.querySelectorAll('.ri-top li button')];
+  const file = root.querySelector('[data-file]');
+  const lock = root.querySelector('[data-lock]');
+  const pay = root.querySelector('[data-pay]');
+  const taxPayment = root.querySelector('[data-tax-payment]');
+  const payStatus = root.querySelector('[data-pay-status]');
+  const invoiceList = root.querySelector('.ri-invoices');
+  const supplierInvoices = [...root.querySelectorAll('[data-supplier-invoice]')];
+  const invoiceHeading = root.querySelector('[data-invoice-heading]');
+  const fileStatus = root.querySelector('[data-file-status]');
+  const lockStatus = root.querySelector('[data-lock-status]');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const announcement = root.querySelector('[data-announcement]');
+  const refresh = root.querySelector('[data-refresh]');
+  const opportunities = [...root.querySelectorAll('[data-opportunity]')];
+  const opportunityDialog = root.querySelector('#ri-opportunity');
+  const investigation = {
+    ict: ['24 uur × € 20 verschil × 12 maanden = € 5.760 per jaar.', 'Vergelijk de dekking, reactietijden en overstapkosten. Vraag de huidige leverancier eerst om een nieuw voorstel.'],
+    hours: ['18 goedgekeurde uren × € 90 = € 1.620 omzet excl. btw.', 'Open de drie werkbonnen en controleer per opdracht of de uren volgens afspraak factureerbaar zijn.'],
+    software: ['€ 185 per maand × 12 = € 2.220 per jaar.', 'Controleer licenties, opzegtermijn en functies. Test of alle gebruikers over kunnen voordat je het abonnement opzegt.'],
+    margin: ['€ 10.320 kosten ÷ 0,75 = € 13.760 omzet voor 25% marge.', 'Vergelijk bij de volgende offerte de benodigde uren, materiaalprijs en verkoopprijs. € 1.760 is het verschil bij gelijkblijvende kosten.']
+  };
+  opportunities.forEach(row => {
+    row.querySelector('[data-investigate]').addEventListener('click', () => {
+      stop();
+      const [calculation, next] = investigation[row.dataset.opportunity];
+      opportunityDialog.querySelector('h3').textContent = row.querySelector('strong').textContent;
+      opportunityDialog.querySelector('[data-opportunity-detail]').textContent = calculation;
+      opportunityDialog.querySelector('[data-opportunity-next]').textContent = next;
+      opportunityDialog.showModal();
+    });
+    row.querySelector('[data-dismiss]').addEventListener('click', () => {
+      stop();
+      row.setAttribute('data-rejected', '');
+      row.querySelector('details').open = false;
+      row.querySelector('.ri-opportunity-actions').hidden = true;
+      row.querySelector('[data-dismissed]').hidden = false;
+      announcement.textContent = 'Advies afgewezen: ' + row.querySelector('strong').textContent;
+    });
+  });
+
+  root.querySelectorAll('[data-open-alert]').forEach(button => button.addEventListener('click', () => {
+    stop();
+    root.querySelector('#' + button.dataset.openAlert).showModal();
+  }));
+  const editor = root.querySelector('[data-debtor-editor]');
+  const editorText = editor.querySelector('[data-editor-text]');
+  const editorDate = editor.querySelector('[data-editor-date]');
+  let editedDebtor;
+  let editingTask = false;
+  root.querySelectorAll('[data-contact]').forEach(button => button.addEventListener('click', () => {
+    editedDebtor = button.closest('[data-debtor]');
+    editingTask = button.dataset.contact === 'task';
+    const type = editingTask ? 'Taak' : 'Notitie';
+    editor.querySelector('[data-editor-title]').textContent = type + ' · ' + editedDebtor.dataset.debtor;
+    editor.querySelector('[data-editor-label]').textContent = editingTask ? 'Wat wil je opvolgen?' : 'Notitie';
+    editor.querySelector('[data-editor-save]').textContent = editingTask ? 'Plan taak' : 'Sla notitie op';
+    editor.querySelector('[data-task-date]').hidden = !editingTask;
+    editorDate.required = editingTask;
+    editorDate.value = '';
+    editorText.value = '';
+    editor.hidden = false;
+    editorText.focus();
+  }));
+  editor.addEventListener('submit', event => {
+    event.preventDefault();
+    const text = editorText.value.trim();
+    if (!text || !editor.reportValidity() || !editedDebtor) return;
+    const feedback = editedDebtor.querySelector('[data-debtor-status]');
+    const date = editorDate.value.split('-').reverse().join('-');
+    const entry = editingTask ? 'Taak ' + date + ': ' + text : 'Notitie: ' + text;
+    feedback.textContent = feedback.textContent ? feedback.textContent + ' · ' + entry : entry;
+    feedback.hidden = false;
+    editor.hidden = true;
+    announcement.textContent = entry;
+  });
+  root.querySelectorAll('[data-quote-contact]').forEach(button => button.addEventListener('click', () => {
+    const client = button.closest('[data-quote-client]').dataset;
+    const result = root.querySelector('[data-quote-result]');
+    const mail = button.dataset.quoteContact === 'mail';
+    result.querySelector('[data-quote-heading]').textContent = mail ? 'Conceptmail aan ' + client.quoteClient : 'Bel ' + client.quoteClient;
+    result.querySelector('[data-quote-message]').textContent = mail ? 'Aan: ' + client.email + ' · Heb je nog vragen over onze offerte? Ik denk graag met je mee.' : client.phone + ' · Voorbeeldnummer';
+    result.hidden = false;
+  }));
+  const months = [
+    ['jun', 'Juni', 69000, 59500], ['jul', 'Juli', 76000, 64400],
+    ['aug', 'Augustus', 72800, 63000], ['sep', 'September', 81000, 67800],
+    ['okt', 'Oktober', 88700, 73600], ['nov', 'November', 92000, 75000]
+  ];
+  const currency = new Intl.NumberFormat('nl-NL', {style:'currency',currency:'EUR',maximumFractionDigits:0});
+  const chart = root.querySelector('[data-chart-months]');
+  const values = [...root.querySelectorAll('[data-chart-value]')];
+  const monthButtons = [];
+  function chooseMonth(index, announce = true) {
+    const [, name, revenue, costs] = months[index];
+    monthButtons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+    [revenue, costs, revenue - costs].forEach((value, i) => { values[i].textContent = currency.format(value); });
+    if (announce) announcement.textContent = name + ': omzet ' + values[0].textContent + ', kosten ' + values[1].textContent + ', winst ' + values[2].textContent;
+  }
+  months.forEach(([shortName, name, revenue, costs], index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'ri-month';
+    button.setAttribute('aria-label', name);
+    const bars = document.createElement('span');
+    bars.className = 'ri-bars';
+    bars.setAttribute('aria-hidden', 'true');
+    [revenue, costs, revenue - costs].forEach((value, i) => {
+      const bar = document.createElement('span');
+      bar.className = ['ri-revenue', 'ri-costs', 'ri-profit'][i];
+      bar.style.height = (value / 1000) + '%';
+      bars.append(bar);
+    });
+    button.append(bars, shortName);
+    button.addEventListener('click', () => { stop(); chooseMonth(index); });
+    chart.append(button);
+    monthButtons.push(button);
+  });
+  chooseMonth(months.length - 1, false);
+  refresh.addEventListener('click', () => {
+    stop();
+    announcement.textContent = 'Banksaldo ververst: € 12.600';
+    if (!reduced.matches) refresh.querySelector('span').animate([{transform:'rotate(0deg)'},{transform:'rotate(360deg)'}],{duration:420});
+  });
+  let timers = [];
+  function stop() {
+    timers.forEach(clearTimeout);
+    timers = [];
+  }
+  function show(index, playing = false) {
+    stop();
+    scenes.forEach((scene, i) => {
+      scene.hidden = i !== index;
+      if (i === index) tabs[i].setAttribute('aria-current', 'step');
+      else tabs[i].removeAttribute('aria-current');
+    });
+    const scene = scenes[index];
+    announcement.textContent = scene.querySelector('h2').textContent;
+    if (!reduced.matches) scene.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:380});
+    if (index === 1 && !reduced.matches) {
+      chart.querySelectorAll('.ri-bars span').forEach((bar, i) => bar.animate(
+        [{transform:'scaleY(0)'},{transform:'scaleY(1)'}],
+        {duration:520,delay:Math.floor(i / 3) * 90,fill:'both',easing:'ease-out'}
+      ));
+    }
+    if (index === 2 && !reduced.matches) {
+      scene.querySelectorAll('.ri-alerts li').forEach((item, i) => item.animate(
+        [{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],
+        {duration:300,delay:i * 420,fill:'both'}
+      ));
+    }
+    if (!playing) return;
+    if (index === 0) timers.push(setTimeout(() => { invoiceList.open = true; }, 750), setTimeout(() => { invoiceList.open = false; fileReturn(); }, 3200), setTimeout(payTax, 6900), setTimeout(lockPeriod, 8900));
+    if (index < scenes.length - 1) timers.push(setTimeout(() => show(index + 1, true), index === 0 ? 10800 : 3600));
+  }
+  function fileReturn() {
+    file.disabled = true;
+    lock.disabled = false;
+    fileStatus.hidden = false;
+    taxPayment.hidden = false;
+    announcement.textContent = fileStatus.textContent;
+  }
+  function payTax() {
+    pay.disabled = true;
+    payStatus.hidden = false;
+    announcement.textContent = payStatus.textContent;
+  }
+  function lockPeriod() {
+    lock.disabled = true;
+    lockStatus.hidden = false;
+    announcement.textContent = lockStatus.textContent;
+  }
+  file.addEventListener('click', () => { stop(); fileReturn(); });
+  pay.addEventListener('click', () => { stop(); payTax(); });
+  lock.addEventListener('click', () => { stop(); lockPeriod(); });
+  supplierInvoices.forEach(invoice => {
+    const buttons = [...invoice.querySelectorAll('[data-verdict]')];
+    const result = invoice.querySelector('[data-verdict-status]');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      stop();
+      buttons.forEach(choice => { choice.disabled = true; });
+      button.setAttribute('data-chosen', '');
+      result.hidden = false;
+      result.textContent = button.dataset.verdict;
+      const remaining = supplierInvoices.filter(row => row.querySelector('[data-verdict-status]').hidden).length;
+      invoiceHeading.textContent = remaining === 0 ? 'Alle leveranciersfacturen beoordeeld' : remaining === 1 ? '1 leveranciersfactuur goed te keuren' : remaining + ' leveranciersfacturen goed te keuren';
+      announcement.textContent = result.textContent;
+    }));
+  });
+  tabs.forEach((tab, index) => tab.addEventListener('click', () => show(index)));
+  root.addEventListener('rico-insights-stop', () => {
+    stop();
+    root.querySelectorAll('details[open]').forEach(details => { details.open = false; });
+    root.querySelectorAll('dialog[open]').forEach(dialog => dialog.close());
+  });
+  root.querySelector('.ri-play').addEventListener('click', () => {
+    file.disabled = false;
+    lock.disabled = true;
+    pay.disabled = false;
+    fileStatus.hidden = lockStatus.hidden = taxPayment.hidden = payStatus.hidden = true;
+    opportunities.forEach(row => {
+      row.removeAttribute('data-rejected');
+      row.querySelector('details').open = false;
+      row.querySelector('.ri-opportunity-actions').hidden = false;
+      row.querySelector('[data-dismissed]').hidden = true;
+    });
+    invoiceList.open = false;
+    invoiceHeading.textContent = '3 leveranciersfacturen goed te keuren';
+    supplierInvoices.forEach(invoice => {
+      invoice.querySelectorAll('[data-verdict]').forEach(button => {
+        button.disabled = false;
+        button.removeAttribute('data-chosen');
+      });
+      invoice.querySelector('[data-verdict-status]').hidden = true;
+    });
+    show(0, true);
+  });
+})();
+</script>
 <script>
 (() => {
   const root = document.getElementById('rico-hero-voorstel');
@@ -846,84 +1249,27 @@
       root.style.removeProperty('--rico-bg-y');
     });
   }
-  const topics = [
-    {title:'Van cijfers naar een volgende actie',note:'Rico maakt zichtbaar welke actie nu aandacht vraagt.',steps:[
-      ['€','Btw-aangifte voorbereid','€ 2.700 te betalen'],
-      ['◇','Reservering zichtbaar','€ 3.000 gereserveerd voor btw'],
-      ['↗','Resultaat bijgewerkt','€ 17.000 winst in november'],
-      ['✦','Advies over kasstroom en opvolging','Volg 3 verlopen facturen op · € 9.600 open']
-    ]}
-  ];
   const controls = [...root.querySelectorAll('[data-topic]')];
-  const workflow = root.querySelector('#rico-workflow-film');
-  const communication = root.querySelector('#rico-communicatie-film');
-  const planning = root.querySelector('#rico-planning-film');
-  const otherTopics = root.querySelector('.rico-window');
-  const rows = [...root.querySelectorAll('.rico-steps li')];
-  const bar = root.querySelector('.rico-progress span');
-  const illustrations = [...root.querySelectorAll('.rico-art')];
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const panels = [
+    ['#rico-workflow-film', '[data-play]', 'rico-workflow-stop'],
+    ['#rico-communicatie-film', '.rc-play', 'rico-communication-stop'],
+    ['#rico-planning-film', '.rp-play', 'rico-planning-stop'],
+    ['#rico-inzichten-film', '.ri-play', 'rico-insights-stop']
+  ].map(([selector, replay, stopEvent]) => {
+    const panel = root.querySelector(selector);
+    return {panel, replay: panel.querySelector(replay), stopEvent};
+  });
   let selected = 0;
-  let animations = [];
   function show(index) {
     selected = index;
-    for (const animation of animations) animation.cancel();
-    animations = [];
     controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-    workflow.hidden = index !== 0;
-    communication.hidden = index !== 1;
-    planning.hidden = index !== 2;
-    otherTopics.hidden = index < 3;
-    if (index !== 0) workflow.dispatchEvent(new Event('rico-workflow-stop'));
-    if (index !== 1) communication.dispatchEvent(new Event('rico-communication-stop'));
-    if (index !== 2) planning.dispatchEvent(new Event('rico-planning-stop'));
-    if (index === 0) {
-      workflow.querySelector('[data-play]').click();
-      return;
-    }
-    if (index === 1) {
-      communication.querySelector('.rc-play').click();
-      return;
-    }
-    if (index === 2) {
-      planning.querySelector('.rp-play').click();
-      return;
-    }
-    const topicIndex = index - 3;
-    const topic = topics[topicIndex];
-    illustrations.forEach((illustration, i) => {
-      illustration.hidden = i !== topicIndex;
-      illustration.classList.remove('is-playing');
+    panels.forEach(({panel, stopEvent}, i) => {
+      panel.hidden = i !== index;
+      if (i !== index) panel.dispatchEvent(new Event(stopEvent));
     });
-    const illustration = illustrations[topicIndex];
-    void illustration.offsetWidth;
-    illustration.classList.add('is-playing');
-    root.querySelector('[data-title]').textContent = topic.title;
-    root.querySelector('[data-note]').textContent = topic.note;
-    rows.forEach((row, i) => {
-      const step = topic.steps[i];
-      row.hidden = !step;
-      if (!step) return;
-      const [symbol, title, detail] = step;
-      row.querySelector('.rico-icon').textContent = symbol;
-      row.querySelector('strong').textContent = title;
-      row.querySelector('small').textContent = detail;
-      row.toggleAttribute('data-current', i === topic.steps.length - 1);
-      if (!reduced.matches) {
-        animations.push(row.animate(
-          [{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'none'}],
-          {duration:420,delay:i*870,fill:'both',easing:'ease-out'}
-        ));
-      }
-    });
-    bar.style.transform = 'scaleX(1)';
-    if (!reduced.matches) {
-      animations.push(bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:420 + (topic.steps.length - 1) * 870,fill:'both'}));
-    }
-    root.querySelector('[data-announcement]').textContent = topic.title;
+    panels[index].replay.click();
   }
   controls.forEach((button, i) => button.addEventListener('click', () => show(i)));
-  root.querySelector('[data-replay]').addEventListener('click', () => show(selected));
   for (const link of document.querySelectorAll('a[href="#cockpit-voorbeeld"]')) {
     link.addEventListener('click', () => show(selected));
   }
