@@ -413,7 +413,7 @@
   #rico-hero-voorstel .rico-demo {min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}
   #rico-hero-voorstel .rico-tabs {grid-area:1 / 1}
   #rico-hero-voorstel .rico-demo > :is(#rico-workflow-film,#rico-communicatie-film,#rico-planning-film,#rico-inzichten-film) {grid-area:2 / 1;align-self:stretch;margin:0}
-  #rico-hero-voorstel .rico-demo > :is(#rico-workflow-film,#rico-communicatie-film,#rico-planning-film,#rico-inzichten-film)[hidden] {display:block;visibility:hidden}
+  #rico-hero-voorstel .rico-demo > :is(#rico-workflow-film,#rico-communicatie-film,#rico-planning-film,#rico-inzichten-film)[hidden] {display:none}
   #rico-hero-voorstel .rico-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
   #rico-hero-voorstel .rico-tabs button {min-width:0;min-height:44px;padding:4px 2px;background:transparent;border:1px solid transparent;border-radius:8px;font-size:13px;font-weight:650}
   #rico-hero-voorstel .rico-tabs [aria-pressed=true] {color:var(--brand);background:var(--active);border-color:var(--stroke)}
@@ -907,11 +907,11 @@
   #rico-inzichten-film ol [aria-current]{border-bottom-color:#cf960c;font-weight:700}
   #rico-inzichten-film .ri-play{min-width:44px;font-size:25px;border-radius:8px}
   #rico-inzichten-film .ri-play:hover{background:var(--soft)}
-  #rico-inzichten-film .ri-stage{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:16px}
-  #rico-inzichten-film [data-scene]{display:grid;grid-area:1 / 1;gap:12px}
-  #rico-inzichten-film [data-scene][hidden],#rico-inzichten-film .ri-status[hidden]{display:grid;visibility:hidden}
+  #rico-inzichten-film .ri-stage{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:12px}
+  #rico-inzichten-film [data-scene]{display:grid;grid-area:1 / 1;gap:8px}
+  #rico-inzichten-film [data-scene][hidden],#rico-inzichten-film .ri-status[hidden]{display:none}
   #rico-inzichten-film h2,#rico-inzichten-film p{margin:0;color:inherit}
-  #rico-inzichten-film h2{font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif}
+  #rico-inzichten-film h2{min-block-size:0;font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif}
   #rico-inzichten-film :is(.ri-record,.ri-metrics,.ri-recommendation){display:grid;gap:8px;padding:12px;margin:0;background:var(--soft);border:1px solid var(--edge);border-radius:10px}
   #rico-inzichten-film .ri-record div{display:flex;justify-content:space-between;gap:3px 12px;flex-wrap:wrap}
   #rico-inzichten-film .ri-record div+div{border-top:1px solid var(--edge);padding-top:6px}
