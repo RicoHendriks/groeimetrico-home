@@ -43,7 +43,7 @@
     <p class="rico-eyebrow">Boekhouding en ERP voor ondernemers</p>
     <h1>Minder administratie.<br><em>Meer grip op je bedrijf.</em></h1>
     <p class="rico-lead">Rico brengt boekhouding, inkoop, planning en klantcontact samen. Het bereidt bestellingen, facturen en berichten voor. Jij ziet wat klaarstaat en beslist waar goedkeuring nodig is.</p>
-    <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer 30 dagen gratis</a><a class="rico-primary button secondary" href="#cockpit-voorbeeld">Bekijk hoe Rico werkt</a></div>
+    <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer 30 dagen gratis</a><a class="rico-primary button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk hoe Rico werkt</a></div>
     <ul class="rico-usps">
       <li><strong><a href="#overstappen">Zet je overstap in 5 minuten klaar</a></strong><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small><small>De importtijd hangt af van je administratie.</small></li>
       <li><strong>Klaar om met je mee te groeien</strong></li>
@@ -1485,7 +1485,7 @@
 <li class="tile"><h4>Extra documentopslag</h4><p><strong>€ 5 per maand</strong> per extra bundel</p><p>25 GB extra documentopslag per bundel.</p></li>
 </ul>
 </div></div><p class="start-note">Alle prijzen zijn exclusief btw. Je kunt maandelijks opzeggen tegen de volgende verlengdatum. Die volgt de startdatum van je abonnement.</p>
-<div class="actions start-actions"><a class="button" href="https://wa.me/31641939332?text=Hallo%20Rico%2C%20ik%20wil%20Rico%20graag%2030%20dagen%20gratis%20uitproberen.">Vraag een gratis proefaccount aan</a></div>
+<div class="actions start-actions"><a class="button" data-ga-event="rico_trial_request_click" href="https://wa.me/31641939332?text=Hallo%20Rico%2C%20ik%20wil%20Rico%20graag%2030%20dagen%20gratis%20uitproberen.">Vraag een gratis proefaccount aan</a></div>
 </div></section>
 <style>
 #direct-starten .rico-price{margin:.5rem 0 0;color:var(--ink)}
@@ -1648,7 +1648,7 @@
 </div>
 </section>
 </main>
-<a class="rico-whatsapp" href="https://wa.me/31641939332" aria-label="Chat met Rico via WhatsApp">
+<a class="rico-whatsapp" data-ga-event="rico_whatsapp_click" href="https://wa.me/31641939332" aria-label="Chat met Rico via WhatsApp">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.7a8.6 8.6 0 0 1-12.6 7.6L4 20.5l1.2-3.8A8.6 8.6 0 1 1 20.5 11.7Z"/><path d="M9 8.5c.3 2.8 2.7 5.2 5.5 5.5l1-1.2-1.8-1-1 .6a5.7 5.7 0 0 1-2.1-2.1l.6-1-1-1.8-1.2 1Z"/></svg>
 </a>
 <style>
@@ -1677,7 +1677,7 @@
 </style>
 <aside class="rico-consent" id="rico-consent" aria-labelledby="rico-consent-title" hidden>
   <h2 id="rico-consent-title">Analytische cookies</h2>
-  <p>Rico gebruikt Google Analytics voor bezoekersstatistieken als je toestemming geeft. Je kunt je keuze later wijzigen via Cookie-instellingen in de footer.</p>
+  <p>Met je toestemming meet Rico via Google Analytics paginaweergaven en klikken op de demo, proefaanvraag en WhatsApp-knop. Je kunt je keuze later wijzigen via Cookie-instellingen in de footer.</p>
   <a href="./privacy/#cookiebeleid">Lees het cookiebeleid</a>
   <div class="rico-consent-actions">
     <button type="button" value="denied">Weigeren</button>
@@ -1705,12 +1705,13 @@
   let openedFromSettings = false;
   let analyticsStarted = false;
 
+  function gtag() { window.dataLayer.push(arguments); }
+
   function allowAnalytics() {
     if (analyticsStarted || location.origin !== 'https://groeimetrico.nl') return;
     analyticsStarted = true;
     window[disableKey] = false;
     window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
     gtag('consent', 'default', {
       analytics_storage: 'granted',
       ad_storage: 'denied',
@@ -1718,21 +1719,29 @@
       ad_personalization: 'denied'
     });
     gtag('js', new Date());
+    const referrer = document.referrer ? new URL(document.referrer) : null;
     gtag('config', id, {
+      page_location: location.origin + location.pathname,
+      page_referrer: referrer ? referrer.origin + referrer.pathname : '',
       send_page_view: false,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
-    const referrer = document.referrer ? new URL(document.referrer) : null;
-    gtag('event', 'page_view', {
-      page_location: location.origin + location.pathname,
-      page_referrer: referrer ? referrer.origin + referrer.pathname : ''
-    });
+    gtag('event', 'page_view');
     const tag = document.createElement('script');
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(tag);
   }
+
+  document.querySelectorAll('[data-ga-event]').forEach(link => {
+    function measureClick(event) {
+      if (!analyticsStarted || window[disableKey] || (event.type === 'auxclick' && event.button !== 1)) return;
+      gtag('event', link.dataset.gaEvent, {send_to: id});
+    }
+    link.addEventListener('click', measureClick);
+    link.addEventListener('auxclick', measureClick);
+  });
 
   function stopAnalytics() {
     window[disableKey] = true;
