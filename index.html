@@ -71,27 +71,29 @@
     <div class="rw-stage">
       <section data-scene>
         <div class="rw-heading"><h2>Voorraad onder de norm</h2><span class="rw-alert">Lage voorraad</span></div>
-        <table class="rw-stock"><thead><tr><th scope="col">Product</th><th scope="col">Voorraad</th><th scope="col">Norm</th><th scope="col">Bestellen</th></tr></thead><tbody><tr><th scope="row">Berkenplaat</th><td class="rw-low">8</td><td>30</td><td><strong>+22</strong></td></tr>
-<tr><th scope="row">Scharnieren</th><td class="rw-low">4</td><td>20</td><td><strong>+16</strong></td></tr>
-<tr><th scope="row">Montagelijm</th><td class="rw-low">12</td><td>24</td><td><strong>+12</strong></td></tr></tbody></table>
-        <div class="rw-actions"><button type="button" data-action>Bestel alle 3</button><span class="rw-pointer" aria-hidden="true"></span></div>
+        <table class="rw-stock"><thead><tr><th scope="col">Product</th><th scope="col">Voorraad</th><th scope="col">Norm</th><th scope="col">Bestellen</th></tr></thead><tbody>
+<tr data-price="25"><th scope="row"><label><input type="checkbox" checked aria-label="Berkenplaat selecteren"> Berkenplaat</label></th><td class="rw-low">8</td><td>30</td><td><input class="rw-quantity" type="number" min="1" max="9999" step="1" required value="22" aria-label="Aantal Berkenplaat bestellen"></td></tr>
+<tr data-price="30"><th scope="row"><label><input type="checkbox" checked aria-label="Scharnieren selecteren"> Scharnieren</label></th><td class="rw-low">4</td><td>20</td><td><input class="rw-quantity" type="number" min="1" max="9999" step="1" required value="16" aria-label="Aantal Scharnieren bestellen"></td></tr>
+<tr data-price="15"><th scope="row"><label><input type="checkbox" checked aria-label="Montagelijm selecteren"> Montagelijm</label></th><td class="rw-low">12</td><td>24</td><td><input class="rw-quantity" type="number" min="1" max="9999" step="1" required value="12" aria-label="Aantal Montagelijm bestellen"></td></tr>
+</tbody></table>
+        <div class="rw-actions"><button type="button" data-action>Bestel</button><span class="rw-pointer" aria-hidden="true"></span></div>
       </section>
       <section data-scene hidden>
         <div class="rw-heading"><h2>Inkooporder aangemaakt</h2><span class="rw-ok">✓ Bevestigd</span></div>
-        <dl class="rw-record"><div class="rw-field"><dt>Inkooporder</dt><dd>IO-1048</dd></div><div class="rw-field"><dt>Leverancier</dt><dd>Hout &amp; Co</dd></div><div class="rw-field"><dt>Besteld bij één leverancier</dt><dd>3 producten · 50 stuks</dd></div></dl>
+        <dl class="rw-record"><div class="rw-field"><dt>Inkooporder</dt><dd>IO-1048</dd></div><div class="rw-field"><dt>Leverancier</dt><dd>Hout &amp; Co</dd></div><div class="rw-field"><dt>Besteld bij één leverancier</dt><dd data-order-summary>3 producten · 50 stuks</dd></div></dl>
       </section>
       <section data-scene hidden>
         <div class="rw-heading"><h2>Levering is binnen</h2><span class="rw-blue">IO-1048</span></div>
-        <dl class="rw-record"><div class="rw-field"><dt>Geleverd</dt><dd>3 producten · 50 stuks</dd></div><div class="rw-field"><dt>Voorraad na ontvangst</dt><dd>Alle 3 op norm</dd></div></dl>
+        <dl class="rw-record"><div class="rw-field"><dt>Geleverd</dt><dd data-order-summary>3 producten · 50 stuks</dd></div><div class="rw-field"><dt>Voorraad na ontvangst</dt><dd>Bijgewerkt met de ontvangen aantallen</dd></div></dl>
         <div class="rw-actions"><button type="button" data-action>Ontvangen</button><span class="rw-pointer" aria-hidden="true"></span></div>
       </section>
       <section data-scene hidden>
         <div class="rw-heading"><h2>Factuur komt overeen</h2><span class="rw-ok">✓ Gecontroleerd</span></div>
-        <div class="rw-match"><div><span>Inkooporder IO-1048</span><strong>3 artikelen · € 1.210</strong></div><span class="rw-match-check" aria-label="Komt overeen">✓</span><div><span>Inkoopfactuur HF-2308</span><strong>3 artikelen · € 1.210</strong></div></div>
+        <div class="rw-match"><div><span>Inkooporder IO-1048</span><strong data-invoice-summary>3 artikelen · € 1.210</strong></div><span class="rw-match-check" aria-label="Komt overeen">✓</span><div><span>Inkoopfactuur HF-2308</span><strong data-invoice-summary>3 artikelen · € 1.210</strong></div></div>
       </section>
       <section data-scene hidden>
         <div class="rw-heading"><h2>Tijdig betaald en afgeletterd</h2><span class="rw-ok">✓ Afgeletterd</span></div>
-        <dl class="rw-record"><div class="rw-field"><dt>Automatische betaling</dt><dd>€ 1.210 · 18 dec</dd></div><div class="rw-field"><dt>Vervaldatum</dt><dd>20 dec</dd></div><div class="rw-field"><dt>Banktransactie gekoppeld</dt><dd>✓ HF-2308</dd></div></dl>
+        <dl class="rw-record"><div class="rw-field"><dt>Automatische betaling</dt><dd><span data-paid-amount>€ 1.210</span> · 18 dec</dd></div><div class="rw-field"><dt>Vervaldatum</dt><dd>20 dec</dd></div><div class="rw-field"><dt>Banktransactie gekoppeld</dt><dd>✓ HF-2308</dd></div></dl>
       </section>
     </div>
     <span class="rw-sr" role="status" data-status></span>
@@ -236,6 +238,11 @@
   #rico-workflow-film .rw-stock :is(th,td){padding:7px 3px;text-align:right;border-bottom:1px solid var(--border)}
   #rico-workflow-film .rw-stock :first-child{text-align:left}
   #rico-workflow-film .rw-stock thead th{font-size:11px;color:var(--sub)}
+  #rico-workflow-film .rw-stock label{display:inline-flex;align-items:center;gap:4px;padding-block:4px}
+  #rico-workflow-film .rw-stock input[type=checkbox]{accent-color:#2156ac;margin:0}
+  #rico-workflow-film .rw-quantity{box-sizing:border-box;width:64px;max-width:100%;min-height:36px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:4px}
+  #rico-workflow-film .rw-quantity:invalid:not(:disabled){border-color:var(--bad)}
+  #rico-workflow-film [data-action]:disabled{opacity:.55}
   #rico-workflow-film .rw-low{color:var(--bad);font-weight:750}
 </style>
 <script>
@@ -244,6 +251,27 @@
   const scenes = [...root.querySelectorAll('[data-scene]')];
   const tabs = [...root.querySelectorAll('.rw-timeline button')];
   const play = root.querySelector('[data-play]');
+  const orderButton = scenes[0].querySelector('[data-action]');
+  const products = [...root.querySelectorAll('.rw-stock tbody tr')].map(row => ({
+    check: row.querySelector('input[type="checkbox"]'),
+    quantity: row.querySelector('input[type="number"]'),
+    price: Number(row.dataset.price),
+  }));
+  const euros = new Intl.NumberFormat('nl-NL', {style:'currency', currency:'EUR', maximumFractionDigits:0});
+  function updateOrder() {
+    const selected = products.filter(product => product.check.checked);
+    products.forEach(product => { product.quantity.disabled = !product.check.checked; });
+    const valid = selected.length > 0 && selected.every(product => product.quantity.validity.valid);
+    orderButton.disabled = !valid;
+    tabs.slice(1).forEach(button => { button.disabled = !valid; });
+    if (!valid) return;
+    const units = selected.reduce((sum, product) => sum + product.quantity.valueAsNumber, 0);
+    const total = euros.format(selected.reduce((sum, product) => sum + product.quantity.valueAsNumber * product.price, 0));
+    const count = selected.length === 1 ? '1 product' : selected.length + ' producten';
+    root.querySelectorAll('[data-order-summary]').forEach(element => { element.textContent = count + ' · ' + units + ' stuks'; });
+    root.querySelectorAll('[data-invoice-summary]').forEach(element => { element.textContent = count + ' · ' + total; });
+    root.querySelector('[data-paid-amount]').textContent = total;
+  }
   const delays = [2100, 1700, 2100, 2300];
   let timer;
   function show(index, playing = false) {
@@ -263,9 +291,20 @@
     }
   }
   root.addEventListener('rico-workflow-stop', () => clearTimeout(timer));
-  play.addEventListener('click', () => show(0, true));
+  scenes[0].addEventListener('input', () => {
+    clearTimeout(timer);
+    scenes[0].classList.remove('rw-animate');
+    updateOrder();
+  });
+  play.addEventListener('click', () => {
+    updateOrder();
+    show(0, !orderButton.disabled);
+  });
   tabs.forEach((button, index) => button.addEventListener('click', () => show(index)));
-  scenes[0].querySelector('[data-action]').addEventListener('click', () => show(1));
+  orderButton.addEventListener('click', () => {
+    updateOrder();
+    if (!orderButton.disabled) show(1);
+  });
   scenes[2].querySelector('[data-action]').addEventListener('click', () => show(3));
 })();
 </script>
