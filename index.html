@@ -98,6 +98,92 @@
     </div>
     <span class="rw-sr" role="status" data-status></span>
   </section>
+    <section hidden id="rico-communicatie-film" aria-label="Communicatie in Rico">
+    <header class="rc-top">
+      <ol aria-label="Communicatiestappen">
+        <li><button type="button" aria-current="step">Verschil</button></li>
+        <li><button type="button">Leverancier</button></li>
+        <li><button type="button">Collega</button></li>
+        <li><button type="button">Klant</button></li>
+        <li><button type="button">Buitendienst</button></li>
+        <li><button type="button">Facturatie</button></li>
+      </ol>
+      <div class="rc-tools">
+        <div class="rc-counts" role="status" aria-label="Communicatiemeldingen">
+          <span class="rc-counter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg><span class="rc-status">Interne berichten:</span><strong data-message-count>0</strong></span>
+          <span class="rc-counter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="rc-status">Activiteiten:</span><strong data-activity-count>0</strong></span>
+          <span class="rc-counter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></svg><span class="rc-status">Afspraken:</span><strong data-calendar-count>0</strong></span>
+          <span class="rc-counter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="rc-status">Ongelezen e-mails:</span><strong data-mail-count>0</strong></span>
+        </div>
+        <button class="rc-play" type="button" aria-label="Speel communicatieanimatie af"><span aria-hidden="true">↻</span></button>
+      </div>
+    </header>
+    <div class="rc-stage">
+      <section data-scene>
+        <h2>Rico vindt een prijsverschil</h2>
+        <div class="rc-columns">
+          <div class="rc-record"><span>Inkooporder IO-1048</span><strong>€ 1.210</strong></div>
+          <div class="rc-record"><span>Factuur HF-2308</span><strong>€ 1.270</strong></div>
+        </div>
+        <p class="rc-badge rc-warning">€ 60 te veel gefactureerd</p>
+        <div class="rc-actions"><button type="button" class="rc-primary" data-credit>Vraag creditnota aan<span class="rc-pointer" aria-hidden="true"></span></button><button type="button" data-internal>Onderzoek intern</button></div>
+      </section>
+      <section data-scene hidden>
+        <h2>Leverancier krijgt bericht</h2>
+        <div class="rc-record"><span>Aan Henk · Hout &amp; Co · Factuur HF-2308</span><p>Beste Henk,<br>Op factuur HF-2308 staat € 60 meer dan op onze inkooporder. Wil je voor het verschil een creditnota sturen?</p><p>Met vriendelijke groet,<br>Rico</p></div>
+        <div class="rc-record rc-reply"><span>Reactie van Henk · Hout &amp; Co</span><p>Bedankt voor de melding. Er is een verkeerd tarief gebruikt. Ik stuur de creditnota van € 60 deze week.</p></div>
+        <p class="rc-badge rc-done" data-supplier-opened hidden>✓ Bericht geopend</p>
+      </section>
+      <section data-scene hidden>
+        <h2>Sanne volgt de creditnota op</h2>
+        <div class="rc-record"><div class="rc-item-heading"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg> Intern bericht</span><a href="#rico-communicatie-factuur" data-invoice-link>Factuur HF-2308</a></div><p><strong class="rc-mention">@Sanne</strong> Wil jij volgende week maandag controleren of de creditnota van € 60 is binnengekomen?</p></div>
+        <div class="rc-record rc-reply"><div class="rc-item-heading"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Activiteit voor Sanne</span><span>Volgende week maandag</span></div><p>Creditnota controleren bij factuur HF-2308.</p></div>
+      </section>
+      <section data-scene hidden>
+        <h2>Scharnieren ontvangen, klantmail klaar</h2>
+        <p class="rc-badge rc-done">✓ Ontvangst geregistreerd · Scharnieren</p>
+        <div class="rc-record"><span>Automatisch voorbereid door AI na ontvangst · Aan Marieke, Studio Noordlicht</span><p>Beste Marieke,<br>De scharnieren voor je deur zijn binnen. We kunnen nu een afspraak inplannen om de deur te komen installeren. Past vrijdag voor jou?</p></div>
+        <div class="rc-record rc-reply"><span>Reactie van Marieke · Studio Noordlicht</span><p>Vrijdag komt goed uit. Ik ben tussen 09.00 en 12.00 uur aanwezig.</p></div>
+      </section>
+      <section data-scene hidden>
+        <h2>De montage staat op vrijdag</h2>
+        <p class="rc-badge rc-done">✓ Klant akkoord met vrijdag</p>
+        <div class="rc-record"><span>Monteursplanning</span><p><strong>Vrijdag 11 december · 10.30 uur</strong><br>Past tussen twee afspraken op de route van de monteur.</p></div>
+        <div class="rc-record rc-reply"><span>Afspraakbevestiging aan Marieke · Datum en tijd automatisch ingevuld</span><p>Beste Marieke,<br>We komen vrijdag 11 december om 10.30 uur langs om je deur te installeren.</p></div>
+      </section>
+      <section data-scene hidden>
+        <h2>Vrijdag</h2>
+        <ol class="rc-agenda" aria-label="Agenda van de monteur op vrijdag 11 december">
+          <li><time>08.30</time><div><strong>Raam afstellen</strong><small>Afgerond · De Meern</small></div></li>
+          <li class="rc-visit"><time>10.30</time><div><strong>Deur installeren bij Marieke</strong><small>Studio Noordlicht · Utrecht</small><span class="rc-badge rc-done" data-visit-status>● Op locatie · 42 min</span><div class="rc-actions"><button type="button" data-route>Navigeer</button><button type="button" class="rc-primary" data-report>Rapporteer<span class="rc-pointer" aria-hidden="true"></span></button></div></div></li>
+          <li><time>13.00</time><div><strong>Slot vervangen</strong><small>Gepland · Maarssen</small></div></li>
+        </ol>
+        <div class="rc-field-result" role="status">
+          <p data-route-result hidden>Route naar Studio Noordlicht in Utrecht staat klaar.</p>
+          <p data-report-result hidden><strong>✓ Werkbon naar binnendienst</strong> · Deur geïnstalleerd, 42 minuten geregistreerd.</p>
+        </div>
+      </section>
+      <section data-scene hidden>
+        <h2>Van werkbon naar factuur</h2>
+        <div class="rc-record"><span>Binnendienst · Werkbon WB-1048 · Marieke, Studio Noordlicht</span><p><strong>Deur geïnstalleerd</strong><br>42 minuten op locatie · € 60 voorrijkosten</p></div>
+        <p class="rc-badge" data-billing-status role="status">Werkbon ontvangen · Te beoordelen</p>
+        <div class="rc-actions">
+          <button type="button" class="rc-primary" data-approve>Goedkeuren</button>
+          <button type="button" data-bill disabled>Factureer</button>
+        </div>
+        <dl class="rc-record rc-bill" data-bill-lines hidden>
+          <div><dt>Arbeid · 42 min à € 90 per uur</dt><dd>€ 63,00</dd></div>
+          <div><dt>Voorrijkosten</dt><dd>€ 60,00</dd></div>
+          <div><dt>Totaal excl. btw</dt><dd>€ 123,00</dd></div>
+        </dl>
+      </section>
+    </div>
+    <dialog id="rico-communicatie-factuur" class="rc-invoice" aria-labelledby="rc-invoice-heading">
+      <div class="rc-item-heading"><h2 id="rc-invoice-heading">Factuur HF-2308</h2><form method="dialog"><button type="submit" aria-label="Sluit factuur">×</button></form></div>
+      <div class="rc-record"><span>Hout &amp; Co</span><p>Factuurbedrag <strong>€ 1.270</strong><br>Inkooporder IO-1048 · € 1.210<br>Creditnota van € 60 aangevraagd</p></div>
+    </dialog>
+    <span class="rc-status" role="status" data-scene-status></span>
+  </section>
     <div class="rico-window" hidden>
       <header class="rico-window-head">
         <button type="button" data-replay aria-label="Speel animatie opnieuw af">↻</button>
@@ -105,7 +191,6 @@
       <div class="rico-scene">
         <h2 data-title></h2>
         <div class="rico-graphic" aria-hidden="true">
-          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M188 55H260V38M188 56H231V80H285M144 56H86"/><g class="rico-mark"><rect x="135" y="22" width="62" height="67" rx="9"/><path d="M149 41h33m-33 11h33m-33 11h22"/></g><g class="rico-mark"><rect x="28" y="36" width="62" height="39" rx="9"/><path d="m33 43 26 17 26-17"/></g><g class="rico-mark"><path d="M248 14h69a7 7 0 0 1 7 7v18a7 7 0 0 1-7 7h-44l-13 9v-9h-12a7 7 0 0 1-7-7V21a7 7 0 0 1 7-7z"/><path d="M255 27h53m-53 8h33"/></g><g class="rico-mark"><circle cx="291" cy="80" r="16"/><path d="M291 73v14m-7-7h14"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M87 64c28 0 27-27 59-27s44 32 69 32h92"/><g class="rico-mark"><rect x="30" y="24" width="61" height="65" rx="9"/><path d="M31 44h59M45 17v16m29-16v16m-27 32 9 8 18-19"/></g><g class="rico-mark"><circle cx="145" cy="36" r="13"/><path d="M145 29v8l5 3"/></g><g class="rico-mark"><rect x="196" y="46" width="48" height="46" rx="8"/><path d="M207 58h25m-25 10h25m-25 10h15"/></g><g class="rico-mark"><circle cx="301" cy="69" r="21"/><path d="m291 69 6 6 13-13"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><g class="rico-mark"><path d="M34 22v66h189"/><path class="rico-bars" d="M59 83V68m38 15V57m38 26V61m38 22V42m38 41V29"/></g><path class="rico-trace" pathLength="1" d="m57 59 40-15 38 6 39-21 38-15"/><g class="rico-mark"><path d="M255 31h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-38l-15 11V75h-5a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8z"/><path d="M264 46h39m-39 13h26"/></g></svg></div>
         </div>
@@ -174,8 +259,8 @@
   @keyframes rico-mark {from{opacity:0;transform:translateY(7px) scale(.93)}}
   #rico-hero-voorstel .rico-demo {min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start}
   #rico-hero-voorstel .rico-tabs {grid-area:1 / 1}
-  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film) {grid-area:2 / 1;align-self:stretch;margin:0}
-  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film)[hidden] {display:block;visibility:hidden}
+  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film) {grid-area:2 / 1;align-self:stretch;margin:0}
+  #rico-hero-voorstel .rico-demo > :is(.rico-window,#rico-workflow-film,#rico-communicatie-film)[hidden] {display:block;visibility:hidden}
   #rico-hero-voorstel .rico-window {min-inline-size:0;min-block-size:clamp(0px,calc(1060px - 100vw),740px)}
   #rico-hero-voorstel .rico-window [data-title] {min-block-size:2.4em}
   @media(max-width:480px){
@@ -320,6 +405,240 @@
   scenes[2].querySelector('[data-action]').addEventListener('click', () => show(3));
 })();
 </script>
+<style>
+  #rico-communicatie-film {--ink:light-dark(#142440,#edf4ff);--sub:light-dark(#455b77,#c5d1e5);--panel:light-dark(#fff,#18243a);--soft:light-dark(#edf4ff,#253a58);--edge:light-dark(#d5e0ef,#405476);--blue:light-dark(#2054a3,#b2d1ff);--green:light-dark(#176044,#b7f5d6);--green-bg:light-dark(#e4f6ed,#214638);--red:light-dark(#9b2437,#ffd0d7);--red-bg:light-dark(#fff1f3,#542332);min-width:0;margin:0;background:var(--panel);border:1px solid var(--edge);border-radius:16px;overflow:hidden;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+  #rico-communicatie-film * {box-sizing:border-box}
+  #rico-communicatie-film .rc-top {display:flex;align-items:flex-start;justify-content:space-between;gap:4px;padding:4px 8px 0 10px;border-bottom:1px solid var(--edge)}
+  #rico-communicatie-film ol {display:flex;flex-wrap:wrap;gap:0 4px;list-style:none;padding:0;margin:0}
+  #rico-communicatie-film button {min-height:44px;background:transparent;color:inherit;font:inherit;border:0}
+  #rico-communicatie-film ol button {padding:4px 7px;border-bottom:2px solid transparent;font-size:13px}
+  #rico-communicatie-film ol [aria-current] {border-bottom-color:#cf960c;font-weight:700}
+  #rico-communicatie-film .rc-play {min-width:44px;font-size:25px;border-radius:8px}
+  #rico-communicatie-film .rc-play:hover {background:var(--soft)}
+  #rico-communicatie-film .rc-stage {display:grid;grid-template-columns:minmax(0,1fr);align-items:start;padding:16px}
+  #rico-communicatie-film [data-scene] {display:grid;grid-area:1 / 1;gap:12px}
+  #rico-communicatie-film [data-scene][hidden] {display:grid;visibility:hidden}
+  #rico-communicatie-film h2,#rico-communicatie-film p {margin:0;color:inherit}
+  #rico-communicatie-film h2 {font:700 clamp(19px,4vw,25px)/1.22 system-ui,sans-serif}
+  #rico-communicatie-film .rc-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #rico-communicatie-film .rc-record {display:grid;gap:7px;padding:12px;background:var(--soft);border:1px solid var(--edge);border-radius:10px}
+  #rico-communicatie-film .rc-record span {color:var(--sub);font-size:13px}
+  #rico-communicatie-film .rc-record > strong {font-size:22px}
+  #rico-communicatie-film .rc-reply {border-inline-start:3px solid var(--blue)}
+  #rico-communicatie-film .rc-tools,#rico-communicatie-film .rc-counts,#rico-communicatie-film .rc-counter {display:flex;align-items:center;gap:6px}
+  #rico-communicatie-film .rc-tools {margin-inline-start:auto}
+  #rico-communicatie-film .rc-counts {font-size:13px;font-variant-numeric:tabular-nums}
+  #rico-communicatie-film .rc-counter {gap:3px;color:var(--blue)}
+  #rico-communicatie-film .rc-counter strong {min-inline-size:1.55em;text-align:center;border-radius:20px;background:var(--soft)}
+  #rico-communicatie-film .rc-counter svg,#rico-communicatie-film .rc-item-heading svg {width:16px;height:16px;flex:none}
+  #rico-communicatie-film .rc-item-heading {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:5px 12px}
+  #rico-communicatie-film .rc-item-heading span {display:inline-flex;align-items:center;gap:5px}
+  #rico-communicatie-film .rc-item-heading a {color:var(--blue);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+  #rico-communicatie-film .rc-invoice {width:min(420px,calc(100% - 24px));padding:14px;color:var(--ink);background:var(--panel);border:1px solid var(--edge);border-radius:12px}
+  #rico-communicatie-film .rc-invoice .rc-record {margin-top:9px}
+  #rico-communicatie-film .rc-invoice button {min-width:44px;font-size:23px}
+  @media(max-width:480px){#rico-communicatie-film .rc-top{flex-wrap:wrap}#rico-communicatie-film .rc-tools{order:-1}}
+  #rico-communicatie-film .rc-agenda {display:grid;gap:4px;padding:0}
+  #rico-communicatie-film .rc-agenda li {display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;padding:6px 8px;border-bottom:1px solid var(--edge)}
+  #rico-communicatie-film .rc-agenda time {color:var(--sub);font-variant-numeric:tabular-nums}
+  #rico-communicatie-film .rc-agenda small {display:block;color:var(--sub)}
+  #rico-communicatie-film .rc-visit {background:var(--soft);border-radius:8px}
+  #rico-communicatie-film .rc-visit .rc-badge {display:inline-block;margin:5px 0}
+  #rico-communicatie-film .rc-field-result {min-block-size:3.3em;color:var(--green);font-size:13px}
+  #rico-communicatie-film .rc-field-result [hidden] {display:none}
+  #rico-communicatie-film .rc-actions button:disabled {opacity:.55}
+  #rico-communicatie-film .rc-bill {margin:0;font-variant-numeric:tabular-nums}
+  #rico-communicatie-film .rc-bill[hidden] {display:grid;visibility:hidden}
+  #rico-communicatie-film .rc-bill div {display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  #rico-communicatie-film .rc-bill dd {margin:0;font-weight:700}
+  #rico-communicatie-film .rc-bill div:last-child {border-top:1px solid var(--edge);padding-top:7px;font-weight:700}
+  #rico-communicatie-film .rc-actions {display:flex;flex-wrap:wrap;gap:8px}
+  #rico-communicatie-film .rc-actions button {position:relative;padding:6px 12px;border:1px solid var(--edge);border-radius:8px}
+  #rico-communicatie-film .rc-actions .rc-primary {background:#ffd466;color:#142440;border-color:#ffd466;font-weight:700}
+  #rico-communicatie-film .rc-pointer {display:none;pointer-events:none;position:absolute;right:9px;bottom:1px;width:16px;height:20px;background:#142440;clip-path:polygon(0 0,100% 58%,55% 60%,76% 92%,57% 100%,36% 67%,0 89%)}
+  @media(prefers-reduced-motion:no-preference){
+    #rico-communicatie-film .rc-click .rc-pointer{display:block;animation:rc-point 2.3s both}
+    #rico-communicatie-film .rc-click .rc-primary{animation:rc-press 2.3s both}
+    #rico-communicatie-film .rc-report-click .rc-pointer{display:block;animation:rc-point 1.8s both}
+    #rico-communicatie-film .rc-report-click{animation:rc-press 1.8s both}
+    @keyframes rc-point{0%,43%{opacity:0;transform:translate(56px,23px)}70%,84%{opacity:1;transform:none}91%{opacity:1;transform:scale(.78)}100%{opacity:1;transform:none}}
+    @keyframes rc-press{0%,84%,100%{transform:none}91%{transform:scale(.96)}}
+  }
+  #rico-communicatie-film .rc-mention {color:var(--blue)}
+  #rico-communicatie-film .rc-badge {justify-self:start;padding:5px 9px;border-radius:8px;background:var(--soft);color:var(--blue);font-size:13px;font-weight:700}
+  #rico-communicatie-film .rc-warning {color:var(--red);background:var(--red-bg)}
+  #rico-communicatie-film .rc-done {color:var(--green);background:var(--green-bg)}
+  #rico-communicatie-film .rc-status {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+  @media(max-width:360px){#rico-communicatie-film .rc-columns{grid-template-columns:1fr}}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('rico-communicatie-film');
+  const scenes = [...root.querySelectorAll('[data-scene]')];
+  const steps = [...root.querySelectorAll('ol button')];
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const delays = [2600, 4600, 4800, 5400, 4200, 7600];
+  const sceneForStep = [0, 1, 2, 3, 5, 6];
+  const stepForScene = [0, 1, 2, 3, 3, 4, 5];
+  let timer;
+  let actionTimers = [];
+  let effects = [];
+  const invoice = root.querySelector('.rc-invoice');
+  const invoiceLink = root.querySelector('[data-invoice-link]');
+  const messageCount = root.querySelector('[data-message-count]');
+  const activityCount = root.querySelector('[data-activity-count]');
+  const calendarCount = root.querySelector('[data-calendar-count]');
+  const mailCount = root.querySelector('[data-mail-count]');
+  const supplierOpened = root.querySelector('[data-supplier-opened]');
+  let supplierUnread = false;
+  let customerUnread = false;
+  function updateMailCount() {
+    mailCount.textContent = String(Number(supplierUnread) + Number(customerUnread));
+  }
+  const routeResult = root.querySelector('[data-route-result]');
+  const reportResult = root.querySelector('[data-report-result]');
+  const visitStatus = root.querySelector('[data-visit-status]');
+  const report = root.querySelector('[data-report]');
+  const billingStatus = root.querySelector('[data-billing-status]');
+  const approve = root.querySelector('[data-approve]');
+  const bill = root.querySelector('[data-bill]');
+  const billLines = root.querySelector('[data-bill-lines]');
+  const openRoute = () => {
+    routeResult.hidden = false;
+    reportResult.hidden = true;
+  };
+  const sendReport = () => {
+    routeResult.hidden = true;
+    reportResult.hidden = false;
+    visitStatus.textContent = '✓ Afgerond · 42 min geregistreerd';
+    report.classList.remove('rc-report-click');
+  };
+  function approveWork() {
+    if (approve.disabled) return;
+    approve.disabled = true;
+    bill.disabled = false;
+    bill.classList.add('rc-primary');
+    approve.classList.remove('rc-primary');
+    billingStatus.textContent = '✓ Werkbon goedgekeurd door de binnendienst';
+  }
+  function invoiceWork() {
+    if (bill.disabled) return;
+    bill.disabled = true;
+    billLines.hidden = false;
+    billingStatus.textContent = '✓ Factuur opgemaakt en per e-mail verstuurd naar Marieke';
+  }
+  function show(index, playUntil = index, autoplay = false) {
+    clearTimeout(timer);
+    actionTimers.forEach(clearTimeout);
+    actionTimers = [];
+    report.classList.remove('rc-report-click');
+    effects.forEach(effect => effect.cancel());
+    effects = [];
+    for (const [i, scene] of scenes.entries()) {
+      scene.hidden = i !== index;
+      scene.classList.remove('rc-click');
+    }
+    steps.forEach((step, i) => {
+      if (i === stepForScene[index]) step.setAttribute('aria-current', 'step');
+      else step.removeAttribute('aria-current');
+    });
+    const active = scenes[index];
+    supplierUnread = false;
+    updateMailCount();
+    supplierOpened.hidden = true;
+    if (index === 1) {
+      actionTimers.push(
+        setTimeout(() => {
+          supplierUnread = true;
+          updateMailCount();
+        }, motion.matches ? 0 : 2180),
+        setTimeout(() => {
+          supplierOpened.hidden = false;
+          supplierUnread = false;
+          updateMailCount();
+        }, motion.matches ? 1250 : 3500)
+      );
+    }
+    if (index === 2) {
+      actionTimers.push(
+        setTimeout(() => { messageCount.textContent = '1'; }, 380),
+        setTimeout(() => { activityCount.textContent = '1'; }, 1030)
+      );
+    }
+    if (index === 3) actionTimers.push(setTimeout(() => {
+      customerUnread = true;
+      updateMailCount();
+    }, motion.matches ? 0 : 1530));
+    if (index === 4) actionTimers.push(setTimeout(() => { calendarCount.textContent = '1'; }, 1030));
+    if (index === 5) {
+      routeResult.hidden = true;
+      reportResult.hidden = true;
+      visitStatus.textContent = '● Op locatie · 42 min';
+      if (autoplay) {
+        actionTimers.push(
+          setTimeout(openRoute, 1650),
+          setTimeout(() => report.classList.add('rc-report-click'), 2600),
+          setTimeout(sendReport, 4400)
+        );
+      }
+    }
+    if (index === 6) {
+      approve.disabled = false;
+      approve.classList.add('rc-primary');
+      bill.disabled = true;
+      bill.classList.remove('rc-primary');
+      billLines.hidden = true;
+      billingStatus.textContent = 'Werkbon ontvangen · Te beoordelen';
+      if (autoplay) actionTimers.push(setTimeout(approveWork, 2000), setTimeout(invoiceWork, 3850));
+    }
+    root.querySelector('[data-scene-status]').textContent = active.querySelector('h2').textContent;
+    if (!motion.matches) {
+      if (index < playUntil && index === 0) {
+        void active.offsetWidth;
+        active.classList.add('rc-click');
+      }
+      for (const [i, element] of [...active.children].slice(1).filter(element => !element.hidden).entries()) {
+        effects.push(element.animate(
+          [{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],
+          {duration:380,delay:i*(index === 1 ? 1800 : index === 3 ? 1150 : 650),fill:'both',easing:'ease-out'}
+        ));
+      }
+    }
+    if (index < playUntil) timer = setTimeout(() => show(index + 1, playUntil, autoplay), delays[index]);
+  }
+  root.addEventListener('rico-communication-stop', () => {
+    clearTimeout(timer);
+    actionTimers.forEach(clearTimeout);
+    actionTimers = [];
+    effects.forEach(effect => effect.cancel());
+    effects = [];
+    if (invoice.open) invoice.close();
+  });
+  root.querySelector('.rc-play').addEventListener('click', () => {
+    messageCount.textContent = '0';
+    activityCount.textContent = '0';
+    calendarCount.textContent = '0';
+    customerUnread = false;
+    supplierUnread = false;
+    updateMailCount();
+    show(0, scenes.length - 1, true);
+  });
+  invoiceLink.addEventListener('click', (event) => {
+    event.preventDefault();
+    invoice.showModal();
+  });
+  root.querySelector('[data-credit]').addEventListener('click', () => show(1));
+  root.querySelector('[data-internal]').addEventListener('click', () => show(2));
+  root.querySelector('[data-route]').addEventListener('click', openRoute);
+  report.addEventListener('click', sendReport);
+  approve.addEventListener('click', approveWork);
+  bill.addEventListener('click', invoiceWork);
+  steps.forEach((button, index) => button.addEventListener('click', () => {
+    const scene = sceneForStep[index];
+    show(scene, index === 3 ? scene + 1 : scene);
+  }));
+})();
+</script>
 <script>
 (() => {
   const root = document.getElementById('rico-hero-voorstel');
@@ -339,13 +658,6 @@
     });
   }
   const topics = [
-    {title:'Alle communicatie bij de factuur',note:'De leverancier, je collega en het klantbericht bij hetzelfde dossier.',steps:[
-      ['≠','Rico signaleert € 60 verschil','De inkoopfactuur wijkt af van de order'],
-      ['↗','Leverancier krijgt bericht','Automatische melding volgens je ingestelde regels'],
-      ['@','Je tagt @Sanne op de factuur','“Kun jij de gewijzigde prijs controleren?”'],
-      ['✦','AI zet klantmail klaar','“We hebben de levering ingepland voor donderdag.”'],
-      ['◷','Activiteit ingepland','Volgende week: controleer bij deze factuur of de creditnota binnen is.']
-    ]},
     {title:'Van afspraak naar betaalde factuur',note:'De afspraak, rit, uren en betaling blijven bij dezelfde opdracht.',steps:[
       ['◷','Montage ingepland','Donderdag · 09.30 · Utrecht'],
       ['↗','Route en rit bijgehouden','Werkplaats → klantlocatie · 42 km geregistreerd'],
@@ -362,6 +674,7 @@
   ];
   const controls = [...root.querySelectorAll('[data-topic]')];
   const workflow = root.querySelector('#rico-workflow-film');
+  const communication = root.querySelector('#rico-communicatie-film');
   const otherTopics = root.querySelector('.rico-window');
   const rows = [...root.querySelectorAll('.rico-steps li')];
   const bar = root.querySelector('.rico-progress span');
@@ -375,13 +688,19 @@
     animations = [];
     controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     workflow.hidden = index !== 0;
-    otherTopics.hidden = index === 0;
+    communication.hidden = index !== 1;
+    otherTopics.hidden = index < 2;
+    if (index !== 0) workflow.dispatchEvent(new Event('rico-workflow-stop'));
+    if (index !== 1) communication.dispatchEvent(new Event('rico-communication-stop'));
     if (index === 0) {
       workflow.querySelector('[data-play]').click();
       return;
     }
-    workflow.dispatchEvent(new Event('rico-workflow-stop'));
-    const topicIndex = index - 1;
+    if (index === 1) {
+      communication.querySelector('.rc-play').click();
+      return;
+    }
+    const topicIndex = index - 2;
     const topic = topics[topicIndex];
     illustrations.forEach((illustration, i) => {
       illustration.hidden = i !== topicIndex;
