@@ -66,7 +66,7 @@
         <div class="rico-graphic" aria-hidden="true">
           <div class="rico-art"><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M75 55H285"/><g class="rico-mark"><rect x="41" y="23" width="60" height="64" rx="9"/><path d="M54 43h33M54 54h33M54 65h20"/></g><g class="rico-mark"><circle cx="180" cy="55" r="24"/><path d="m169 55 7 7 15-15"/></g><g class="rico-mark"><rect x="251" y="34" width="68" height="42" rx="8"/><path d="M252 47h66m-55 16h19"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M188 55H260V38M188 56H231V80H285M144 56H86"/><g class="rico-mark"><rect x="135" y="22" width="62" height="67" rx="9"/><path d="M149 41h33m-33 11h33m-33 11h22"/></g><g class="rico-mark"><rect x="28" y="36" width="62" height="39" rx="9"/><path d="m33 43 26 17 26-17"/></g><g class="rico-mark"><path d="M248 14h69a7 7 0 0 1 7 7v18a7 7 0 0 1-7 7h-44l-13 9v-9h-12a7 7 0 0 1-7-7V21a7 7 0 0 1 7-7z"/><path d="M255 27h53m-53 8h33"/></g><g class="rico-mark"><circle cx="291" cy="80" r="16"/><path d="M291 73v14m-7-7h14"/></g></svg></div>
-          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M87 64c34 0 32-27 67-27s55 37 88 37h30"/><g class="rico-mark"><rect x="30" y="24" width="61" height="65" rx="9"/><path d="M31 44h59M45 17v16m29-16v16m-27 32 9 8 18-19"/></g><g class="rico-mark"><circle cx="155" cy="36" r="9"/><circle cx="216" cy="66" r="7"/></g><g class="rico-mark"><circle cx="286" cy="68" r="23"/><path d="M286 54v15l10 5"/></g></svg></div>
+          <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><path class="rico-trace" pathLength="1" d="M87 64c28 0 27-27 59-27s44 32 69 32h92"/><g class="rico-mark"><rect x="30" y="24" width="61" height="65" rx="9"/><path d="M31 44h59M45 17v16m29-16v16m-27 32 9 8 18-19"/></g><g class="rico-mark"><circle cx="145" cy="36" r="13"/><path d="M145 29v8l5 3"/></g><g class="rico-mark"><rect x="196" y="46" width="48" height="46" rx="8"/><path d="M207 58h25m-25 10h25m-25 10h15"/></g><g class="rico-mark"><circle cx="301" cy="69" r="21"/><path d="m291 69 6 6 13-13"/></g></svg></div>
           <div class="rico-art" hidden><svg viewBox="0 0 360 112" aria-hidden="true"><g class="rico-mark"><path d="M34 22v66h189"/><path class="rico-bars" d="M59 83V68m38 15V57m38 26V61m38 22V42m38 41V29"/></g><path class="rico-trace" pathLength="1" d="m57 59 40-15 38 6 39-21 38-15"/><g class="rico-mark"><path d="M255 31h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-38l-15 11V75h-5a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8z"/><path d="M264 46h39m-39 13h26"/></g></svg></div>
         </div>
         <ol class="rico-steps">
@@ -125,6 +125,7 @@
   #rico-hero-voorstel h2 {min-block-size:2.4em;font-size:20px;line-height:1.2;letter-spacing:-.025em;font-weight:730}
   #rico-hero-voorstel .rico-steps {list-style:none;padding:0;margin:0;display:grid;gap:5px}
   #rico-hero-voorstel .rico-steps li {display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:9px;min-height:48px;padding:5px 6px;border-radius:8px}
+  #rico-hero-voorstel .rico-steps li[hidden] {display:none}
   #rico-hero-voorstel .rico-steps li[data-current] {background:var(--active)}
   #rico-hero-voorstel .rico-icon {display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--active);color:var(--brand);font-weight:750}
   #rico-hero-voorstel strong,#rico-hero-voorstel small {display:block;overflow-wrap:anywhere}
@@ -153,11 +154,12 @@
       ['@','Je tagt @Sanne op de factuur','“Kun jij de gewijzigde prijs controleren?”'],
       ['✦','AI zet klantmail klaar','“We hebben de levering ingepland voor donderdag.”']
     ]},
-    {title:'Van afspraak naar geregistreerde uren',note:'Van planning op kantoor tot registratie onderweg.',steps:[
+    {title:'Van afspraak naar betaalde factuur',note:'De afspraak, rit, uren en betaling blijven bij dezelfde opdracht.',steps:[
       ['◷','Montage ingepland','Donderdag · 09.30 · Utrecht'],
-      ['↗','Route naar de klant klaar','Werkplaats → klantlocatie'],
-      ['⌁','Rit geregistreerd','42 km in de kilometeradministratie'],
-      ['✓','Uren opgeslagen','3 uur op dezelfde opdracht']
+      ['↗','Route en rit bijgehouden','Werkplaats → klantlocatie · 42 km geregistreerd'],
+      ['◷','Uren geregistreerd','3 uur op dezelfde opdracht'],
+      ['€','Verkoopfactuur automatisch gemaakt','Rico zet de geregistreerde uren op de factuur'],
+      ['✓','Betaling gecontroleerd','Rico koppelt de bankbetaling aan de factuur en markeert die als betaald']
     ]},
     {title:'Van cijfers naar een volgende actie',note:'Rico maakt zichtbaar welke actie nu aandacht vraagt.',steps:[
       ['€','Btw-aangifte voorbereid','€ 2.700 te betalen'],
@@ -167,7 +169,12 @@
     ]}
   ];
   const controls = [...root.querySelectorAll('[data-topic]')];
-  const rows = [...root.querySelectorAll('.rico-steps li')];
+  const list = root.querySelector('.rico-steps');
+  const rows = [...list.children];
+  const extraRow = rows[0].cloneNode(true);
+  extraRow.hidden = true;
+  list.append(extraRow);
+  rows.push(extraRow);
   const bar = root.querySelector('.rico-progress span');
   const illustrations = [...root.querySelectorAll('.rico-art')];
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -189,11 +196,14 @@
     root.querySelector('[data-note]').textContent = topic.note;
     controls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     rows.forEach((row, i) => {
-      const [symbol, title, detail] = topic.steps[i];
+      const step = topic.steps[i];
+      row.hidden = !step;
+      if (!step) return;
+      const [symbol, title, detail] = step;
       row.querySelector('.rico-icon').textContent = symbol;
       row.querySelector('strong').textContent = title;
       row.querySelector('small').textContent = detail;
-      row.toggleAttribute('data-current', i === rows.length - 1);
+      row.toggleAttribute('data-current', i === topic.steps.length - 1);
       if (!reduced.matches) {
         animations.push(row.animate(
           [{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'none'}],
@@ -203,7 +213,7 @@
     });
     bar.style.transform = 'scaleX(1)';
     if (!reduced.matches) {
-      animations.push(bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:3030,fill:'both'}));
+      animations.push(bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:420 + (topic.steps.length - 1) * 870,fill:'both'}));
     }
     root.querySelector('[data-announcement]').textContent = topic.title;
   }
