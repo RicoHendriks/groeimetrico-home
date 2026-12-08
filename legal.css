@@ -1,4 +1,6 @@
-:root{font:1rem/1.6 system-ui,sans-serif;color:#172641;background:#f5f8fe}
+@import url("fonts.css");
+
+:root{font:1rem/1.6 Geist,system-ui,sans-serif;color:#172641;background:#f5f8fe}
 *{box-sizing:border-box}
 a{color:#2156ac;text-underline-offset:.24em}
 a:focus-visible{outline:3px solid #2156ac;outline-offset:4px}

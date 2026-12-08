@@ -1,3 +1,5 @@
+@import url("fonts.css");
+
 :root {
   --ink: #172641;
   --body: #40516c;
@@ -7,7 +9,11 @@
   --control-line: #c9d8ec;
 }
 
-body { font-family: "Segoe UI", system-ui, sans-serif; }
+body { font-family: Geist, system-ui, sans-serif; }
+.rico-eyebrow, .journey-label, .start-kicker {
+  font-family: "Fragment Mono", ui-monospace, monospace;
+  font-weight: 400;
+}
 .wrap { width: min(1280px, calc(100% - 80px)); }
 .site-header { background: #f7f9fc; border-color: var(--line); }
 .brand img { width: 111px; }

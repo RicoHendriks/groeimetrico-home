@@ -111,7 +111,7 @@ if (siteHeader) {
   else window.addEventListener('resize', syncHeaderHeight);
 }
 
-const cockpitExample = document.querySelector('#cockpit-voorbeeld');
+const cockpitExample = document.querySelector('details#cockpit-voorbeeld');
 if (cockpitExample) {
   function openCockpitExample() {
     cockpitExample.open = true;
