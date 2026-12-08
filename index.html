@@ -42,7 +42,7 @@
   <div class="rico-intro">
     <p class="rico-eyebrow">Boekhouding en ERP voor ondernemers</p>
     <h1>Minder administratie.<br><em>Meer grip op je bedrijf.</em></h1>
-    <p class="rico-lead">Rico brengt boekhouding, inkoop, planning en klantcontact samen. Het bereidt bestellingen, facturen en berichten voor. Jij ziet wat klaarstaat en beslist waar goedkeuring nodig is.</p>
+    <p class="rico-lead">Rico verbindt Sales, Buitendienst, Binnendienst, Finance en Klant. Het bereidt bestellingen, facturen en berichten voor. Jij ziet wat klaarstaat en beslist waar goedkeuring nodig is.</p>
     <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer 30 dagen gratis</a><a class="rico-primary button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk hoe Rico werkt</a></div>
     <ul class="rico-usps">
       <li><strong><a href="#overstappen">Zet je overstap in 5 minuten klaar</a></strong><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small><small>De importtijd hangt af van je administratie.</small></li>
@@ -79,24 +79,27 @@
   @media(min-width:981px){#rico-hero-voorstel {padding-block:clamp(34px,9vh,108px) clamp(24px,4vh,48px);align-content:center}}
   #rico-hero-voorstel h1,#rico-hero-voorstel h2,#rico-hero-voorstel p {margin:0;color:inherit}
   #rico-hero-voorstel .rico-intro {display:grid;gap:15px;justify-items:center;align-content:center;text-align:center}
-  #rico-hero-voorstel h1 {font-size:clamp(29px,4vw,48px);line-height:1.04;letter-spacing:-.043em;font-weight:750}
+  #rico-hero-voorstel h1 {font-size:clamp(33px,5.4vw,72px);overflow-wrap:anywhere;line-height:1.04;letter-spacing:-.043em;font-weight:750}
   #rico-hero-voorstel h1 em {color:var(--brand);font-style:normal}
   #rico-hero-voorstel .rico-eyebrow {color:var(--brand);font-size:13px;font-weight:680}
-  #rico-hero-voorstel .rico-lead {max-width:58ch;color:var(--sub);font-size:16px;line-height:1.55}
+  #rico-hero-voorstel .rico-lead {max-width:min(100%,78ch);color:var(--sub);font-size:clamp(17px,1.65vw,22px);line-height:1.55}
   #rico-hero-voorstel button {font:inherit;color:inherit}
   #rico-hero-voorstel .rico-primary {padding:10px 17px;min-height:44px;background:var(--yellow);color:#152540;border:0;border-radius:10px;font-weight:700}
   #rico-hero-voorstel .rico-usps {display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;list-style:none;padding:0;margin:0}
-  #rico-hero-voorstel .rico-usps li {padding-inline-start:18px;position:relative}
-  #rico-hero-voorstel .rico-usps li::before {content:'✓';position:absolute;inset-inline-start:0;color:var(--brand);font-weight:750}
+  #rico-hero-voorstel .rico-usps li {display:grid;grid-template-columns:1em minmax(0,1fr);column-gap:6px;align-content:start;text-align:start}
+  #rico-hero-voorstel .rico-usps li::before {content:'✓' / '';grid-column:1;grid-row:1;color:var(--brand);font-size:14px;line-height:1.3;font-weight:750}
+  #rico-hero-voorstel .rico-usps li > * {grid-column:2}
   #rico-hero-voorstel .rico-usps a {color:var(--ink);text-underline-offset:3px}
   #rico-hero-voorstel .rico-usps small+small {margin-top:3px}
   #rico-hero-voorstel strong,#rico-hero-voorstel small {display:block;overflow-wrap:anywhere}
   #rico-hero-voorstel strong {font-size:14px;line-height:1.3}
   #rico-hero-voorstel small {color:var(--sub);font-size:12px;line-height:1.35}
-  #rico-hero-voorstel .rico-trial-actions {justify-content:center}
+  #rico-hero-voorstel .rico-trial-actions {justify-content:center;max-width:100%}
+  #rico-hero-voorstel .rico-trial-actions .button {white-space:normal}
   #rico-hero-voorstel .rico-cockpit {width:min(100%,1080px);min-width:0;margin:0;text-align:center}
   #rico-hero-voorstel .rico-cockpit img {display:block;width:100%;height:auto;border-radius:clamp(10px,2vw,20px);border:1px solid var(--stroke);box-shadow:0 12px 28px #14244024}
   #rico-hero-voorstel .rico-cockpit figcaption {margin-top:8px;color:var(--sub);font-size:13px}
+  @media(max-width:600px){#rico-hero-voorstel .rico-usps{display:grid;justify-content:start}}
 </style>
 <section id="ai" class="section ai-section"><a class="route-dot" href="#slim" aria-label="Volgend punt: Slim" title="Slim"></a><div class="wrap split">
 <div><p class="journey-label">Processen</p><h2>Routinewerk loopt door. Uitzonderingen komen bij jou.</h2><p>In elke module volgt Rico. dezelfde werkwijze. Het systeem verwerkt binnenkomende gegevens, voert controles uit en handelt routinestappen automatisch af. Je ziet de status van het proces en krijgt inzicht en advies als iets aandacht vraagt.</p><p class="ai-exceptions"><strong>Jij houdt de regie.</strong> Je team beoordeelt uitzonderingen en geeft waar nodig goedkeuring. Bij inkoopfacturen gebeurt dat bijvoorbeeld bij een nieuwe of onbekende factuur, een urenfactuur of een andere afwijking.</p></div>
