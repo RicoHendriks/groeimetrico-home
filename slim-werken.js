@@ -77,6 +77,16 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
   for (const image of document.querySelectorAll('main figure.people')) {
     observer.observe(image);
   }
+
+  const surfaceObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('surface-arrived');
+      surfaceObserver.unobserve(entry.target);
+    }
+  }, { threshold: 0.28 });
+  const surfaces = document.querySelectorAll('.home-route :is(.rico-cockpit, .why-rico-flow, .customer-story, .slim-console, .finance-preview)');
+  for (const surface of surfaces) surfaceObserver.observe(surface);
 }
 
 const brandMotion = window.matchMedia('(prefers-reduced-motion: no-preference)');
