@@ -112,6 +112,14 @@ if (siteHeader) {
 }
 
 const cockpitExample = document.querySelector('details#cockpit-voorbeeld');
+const mobileCockpitMenu = document.querySelector('.rico-mobile-nav');
+const whatsappShortcut = document.querySelector('.rico-whatsapp');
+if (mobileCockpitMenu && whatsappShortcut && 'IntersectionObserver' in window) {
+  const menuObserver = new IntersectionObserver(([entry]) => {
+    whatsappShortcut.classList.toggle('is-behind-cockpit', entry.isIntersecting);
+  }, { rootMargin: '0px 0px 65px 0px' });
+  menuObserver.observe(mobileCockpitMenu);
+}
 if (cockpitExample) {
   function openCockpitExample() {
     cockpitExample.open = true;
