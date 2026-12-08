@@ -12,8 +12,8 @@
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
   <link rel="stylesheet" href="/ai.css?v=factuurproces">
-  <link rel="stylesheet" href="/design.css?v=hero-cockpit">
-  <script src="/slim-werken.js?v=registreren" defer></script>
+  <link rel="stylesheet" href="/design.css?v=hoofdnavigatie">
+  <script src="/slim-werken.js?v=hoofdnavigatie" defer></script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Skip to content</a>
@@ -31,7 +31,37 @@
 <circle class="brand-punctuation" cx="169" cy="43.5" r="4.5" fill="#FFD466" stroke="currentColor" stroke-width="1.3"/><path class="brand-wink" d="M30 30q3-3 6 0" fill="none" stroke="#172641" stroke-width="2.4" stroke-linecap="round"/></svg>
 </a>
 <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
-<nav id="site-menu" aria-label="Hoofdnavigatie"><a href="#functies">Features</a><a href="#platform">Who it’s for</a><a href="#faq">Support</a><a href="#direct-starten">Pricing</a><a href="#over-ons">About us</a></nav>
+<nav id="site-menu" aria-label="Main navigation">
+  <details class="site-nav-group" name="site-navigation">
+    <summary>Features<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+    <ul class="site-nav-links">
+      <li><a href="#sales-purchasing">From quote to invoice</a></li>
+      <li><a href="#scheduling-field-work">Scheduling and work orders</a></li>
+      <li><a href="#accounting-reporting">Accounting and dashboard</a></li>
+      <li><a href="#communication-ai">Communication and AI</a></li>
+      <li><a href="/#koppelingen">Integrations (Dutch)</a></li>
+    </ul>
+  </details>
+  <details class="site-nav-group" name="site-navigation">
+    <summary>Who it’s for<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+    <ul class="site-nav-links">
+      <li><a href="#zelfstandigen">Self-employed professionals</a></li>
+      <li><a href="#mkb-teams">Small business teams</a></li>
+      <li><a href="#installatie-service">Installation and service businesses</a></li>
+    </ul>
+  </details>
+  <details class="site-nav-group" name="site-navigation">
+    <summary>Support<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+    <ul class="site-nav-links">
+      <li><a href="#faq">Getting help</a></li>
+      <li><a href="/#overstappen">Switching to Rico. (Dutch)</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/beveiliging/">Security (Dutch)</a></li>
+    </ul>
+  </details>
+  <a href="#direct-starten">Pricing</a>
+  <a href="#over-ons">About us</a>
+</nav>
 <div class="actions">
   <details class="site-language">
     <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></summary>
@@ -46,7 +76,7 @@
     <div class="wrap rico-hero-grid">
       <div>
         <h1>Less admin. More control over your business.</h1>
-        <p class="rico-lead">You decide what needs approval. Rico. handles the rest, from first customer contact to payment.</p>
+        <p class="rico-lead">You decide what needs approval, and Rico. handles the rest.<br>From first customer contact through to payment.</p>
         <div class="rico-trial-actions"><a class="button" href="#registreren">Try for free</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">View demo</a></div>
         <ul class="rico-usps" role="list">
       <li><a href="/#overstappen">Get your switch ready in 20 minutes</a></li>
@@ -127,14 +157,20 @@
     <div class="wrap">
       <h2>Features</h2>
       <div class="features">
-        <article class="tile"><h3>Sales and purchasing</h3><p>Manage quotes, sales invoices, purchase orders and supplier invoices.</p></article>
-        <article class="tile"><h3>Scheduling and field work</h3><p>Plan appointments, prepare work orders and log hours and materials.</p></article>
-        <article class="tile"><h3>Accounting and reporting</h3><p>Track bank transactions, cash flow, profit and loss, open balances and VAT figures.</p></article>
-        <article class="tile"><h3>Communication and AI</h3><p>Keep customer and internal messages with their records and prepare drafts using your own rules.</p></article>
+        <article id="sales-purchasing" class="tile"><h3>Sales and purchasing</h3><p>Manage quotes, sales invoices, purchase orders and supplier invoices.</p></article>
+        <article id="scheduling-field-work" class="tile"><h3>Scheduling and field work</h3><p>Plan appointments, prepare work orders and log hours and materials.</p></article>
+        <article id="accounting-reporting" class="tile"><h3>Accounting and reporting</h3><p>Track bank transactions, cash flow, profit and loss, open balances and VAT figures.</p></article>
+        <article id="communication-ai" class="tile"><h3>Communication and AI</h3><p>Keep customer and internal messages with their records and prepare drafts using your own rules.</p></article>
       </div>
     </div>
   </section>
-  <section id="platform" class="section"><div class="wrap"><h2>Who it’s for</h2><p>Rico is for business owners who manage their own books and teams that share responsibility for sales, scheduling, field work and invoicing. Each colleague can be given access to the parts they need.</p></div></section>
+  <section id="platform" class="section"><div class="wrap"><h2>Who it’s for</h2><p>Rico is for business owners who manage their own books and teams that share responsibility for sales, scheduling, field work and invoicing. Each colleague can be given access to the parts they need.</p>
+  <div class="audience-grid">
+    <article id="zelfstandigen" class="tile"><h3>Self-employed professionals</h3><p>Prepare quotes and invoices, manage your books, and see which payments are outstanding.</p></article>
+    <article id="mkb-teams" class="tile"><h3>Small business teams</h3><p>Give sales, scheduling and finance access to the work they share, with permissions for each colleague.</p></article>
+    <article id="installatie-service" class="tile"><h3>Installation and service businesses</h3><p>Schedule customer visits, record hours and materials on work orders, and use that information when invoicing.</p></article>
+  </div>
+</div></section>
   <section id="faq" class="section white"><div class="wrap"><h2>Support</h2><p>Need help getting started, switching from another system or using Rico?</p><a class="link" href="/contact/">Contact us</a></div></section>
   <section id="direct-starten" class="section">
     <div class="wrap">

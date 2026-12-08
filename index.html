@@ -13,8 +13,8 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=hero-cockpit">
-<script src="slim-werken.js?v=hero-cockpit" defer></script>
+<link rel="stylesheet" href="design.css?v=hoofdnavigatie">
+<script src="slim-werken.js?v=hoofdnavigatie" defer></script>
 <script src="factuur-demo.js?v=factuuracties-2" defer></script>
 <script src="slim-demo.js?v=veilig-demo" defer></script>
 </head>
@@ -34,7 +34,38 @@
 <circle class="brand-punctuation" cx="169" cy="43.5" r="4.5" fill="#FFD466" stroke="currentColor" stroke-width="1.3"/><path class="brand-wink" d="M30 30q3-3 6 0" fill="none" stroke="#172641" stroke-width="2.4" stroke-linecap="round"/></svg>
 </a>
 <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
-<nav id="site-menu" aria-label="Hoofdnavigatie"><a href="#functies">Functies</a><a href="#platform">Voor wie</a><a href="#faq">Ondersteuning</a><a href="#direct-starten">Prijzen</a><a href="#over-ons">Over ons</a></nav>
+<nav id="site-menu" aria-label="Hoofdnavigatie">
+  <details class="site-nav-group" name="site-navigation">
+    <summary>Functies<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+    <ul class="site-nav-links">
+      <li><a href="#ai">Van offerte tot factuur</a></li>
+      <li><a href="#werkbonnen">Planning en werkbonnen</a></li>
+      <li><a href="#functies">Boekhouding en Cockpit</a></li>
+      <li><a href="#factuur-opvolgen">Klantcommunicatie</a></li>
+      <li><a href="#slim">Slim werken met AI</a></li>
+      <li><a href="#koppelingen">Koppelingen</a></li>
+    </ul>
+  </details>
+  <details class="site-nav-group" name="site-navigation">
+    <summary>Voor wie<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+    <ul class="site-nav-links">
+      <li><a href="#zelfstandigen">Zelfstandigen</a></li>
+      <li><a href="#mkb-teams">Mkb-teams</a></li>
+      <li><a href="#installatie-service">Installatie- en servicebedrijven</a></li>
+    </ul>
+  </details>
+  <details class="site-nav-group" name="site-navigation">
+    <summary>Ondersteuning<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+    <ul class="site-nav-links">
+      <li><a href="#faq">Veelgestelde vragen</a></li>
+      <li><a href="#overstappen">Overstappen naar Rico.</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/beveiliging/">Beveiliging</a></li>
+    </ul>
+  </details>
+  <a href="#direct-starten">Prijzen</a>
+  <a href="#over-ons">Over ons</a>
+</nav>
 <div class="actions">
   <details class="site-language">
     <summary aria-label="Taal kiezen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></summary>
@@ -49,7 +80,7 @@
   <div class="rico-intro">
     <p class="rico-eyebrow">Boekhouding en ERP voor ondernemers</p>
     <h1>Minder administratie.<br>Meer grip op je bedrijf.</h1>
-    <p class="rico-lead">Jij beslist waar goedkeuring nodig is. Rico. regelt de rest, van het eerste klantcontact tot de betaling.</p>
+    <p class="rico-lead">Jij beslist waar goedkeuring nodig is, Rico regelt de rest.<br>Van het eerste klantcontact tot aan de betaling.</p>
     <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer gratis</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk demo</a></div>
     <ul class="rico-usps" role="list">
       <li><a href="#overstappen">Zet je overstap klaar in 20 minuten</a></li>
@@ -107,7 +138,7 @@
           <ol class="why-rico-steps">
             <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h5m-10 7 2 2 4-5"/></svg><strong>Offerte</strong><span>Akkoord</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16v14H4zM8 3v6m8-6v6M4 11h16"/></svg><strong>Afspraak</strong><span>Di · 09:00</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5H5v16h14V5h-3M8 3h8v4H8zM8 14l3 3 5-6"/></svg><strong>Werkbon</strong><span>2 uur · 3 onderdelen</span></li>
+            <li id="werkbonnen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5H5v16h14V5h-3M8 3h8v4H8zM8 14l3 3 5-6"/></svg><strong>Werkbon</strong><span>2 uur · 3 onderdelen</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3l2 2 2-2 2 2 2-2 2 2 2-2v18l-2-2-2 2-2-2-2 2-2-2-2 2zM9 10h6m-6 4h6"/></svg><strong>Factuur</strong><span>Concept</span></li>
           </ol>
         </div>
@@ -254,6 +285,11 @@
 <div class="wrap">
   <h2>Voor wie is Rico?</h2>
   <p>Voor ondernemers die hun administratie zelf doen en voor bedrijven waar verkoop, planning, uitvoering en facturatie over verschillende collega’s zijn verdeeld.</p>
+  <div class="audience-grid">
+    <article id="zelfstandigen" class="tile"><h3>Zelfstandigen</h3><p>Maak offertes en facturen, houd je boekhouding bij en zie welke betalingen nog openstaan.</p></article>
+    <article id="mkb-teams" class="tile"><h3>Mkb-teams</h3><p>Laat verkoop, planning en finance samenwerken met rechten per collega.</p></article>
+    <article id="installatie-service" class="tile"><h3>Installatie- en servicebedrijven</h3><p>Plan klantbezoeken, registreer uren en materialen op werkbonnen en gebruik die gegevens voor je facturen.</p></article>
+  </div>
   <figure id="factuur-opvolgen" tabindex="-1" class="communication-example" aria-labelledby="communication-caption">
   <figcaption id="communication-caption"><strong>Een factuur opvolgen in Rico.</strong><span>Interactieve demo · Fictieve gegevens</span></figcaption>
   <div class="example-countdown">
