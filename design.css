@@ -439,6 +439,37 @@ body { font-family: Geist, system-ui, sans-serif; }
 .why-rico-phone img { display: block; width: 100%; height: auto; filter: drop-shadow(0 10px 14px #10244533); }
 .why-rico-principle { background: #f0f4f9; }
 .why-rico-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 12px; border-radius: 12px; background: #fff; }
+.home-route #klantverhalen { min-block-size: auto; background: #f4f7fc; }
+.customer-stories-heading { margin-bottom: clamp(20px, 4vw, 36px); text-align: center; }
+.customer-stories-heading .journey-label { margin-inline: auto; }
+.customer-stories-heading h2 { margin-bottom: 0; }
+.customer-stories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.customer-story {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  height: 100%;
+  margin: 0;
+  padding: clamp(16px, 2.5vw, 28px);
+  border: 1px solid #d5e0ef;
+  border-radius: 18px;
+  background: #fff;
+}
+.customer-story blockquote { margin: 0; }
+.customer-story blockquote p { color: #172641; font-size: clamp(.98rem, 1.4vw, 1.12rem); line-height: 1.55; }
+.customer-story figcaption { display: grid; grid-template-columns: 39px minmax(0, 1fr); align-items: center; gap: 10px; }
+.customer-story figcaption strong, .customer-story figcaption div span { display: block; }
+.customer-story figcaption div span { color: #536783; font-size: .79rem; }
+.customer-story-avatar { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 50%; color: #2156ac; background: #e6effc; font-size: .76rem; font-weight: 680; }
+@media (max-width: 700px) { .customer-stories-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {
   .why-rico-grid, .why-rico-flow { grid-template-columns: minmax(0, 1fr); }
 }
