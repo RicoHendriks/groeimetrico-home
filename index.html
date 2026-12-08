@@ -13,7 +13,7 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=mobiele-cockpit">
+<link rel="stylesheet" href="design.css?v=hero-cockpit">
 <script src="slim-werken.js?v=registreren" defer></script>
 <script src="factuur-demo.js?v=factuuracties-2" defer></script>
 <script src="slim-demo.js?v=veilig-demo" defer></script>
@@ -48,13 +48,13 @@
 <section id="rico-hero-voorstel" class="hero"><a class="route-dot" href="#ai" aria-label="Volgend punt: Waarom Rico?" title="Waarom Rico?"></a><div class="wrap rico-hero-grid">
   <div class="rico-intro">
     <p class="rico-eyebrow">Boekhouding en ERP voor ondernemers</p>
-    <h1>Minder administratie.<br><em>Meer grip op je bedrijf.</em></h1>
+    <h1>Minder administratie.<br>Meer grip op je bedrijf.</h1>
     <p class="rico-lead">Jij beslist waar goedkeuring nodig is. Rico. regelt de rest, van het eerste klantcontact tot de betaling.</p>
-    <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer 30 dagen gratis</a><a class="rico-primary button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk hoe Rico werkt</a></div>
-    <ul class="rico-usps">
-      <li><strong><a href="#overstappen">Zet je overstap in 5 minuten klaar</a></strong><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small><small>De importtijd hangt af van je administratie.</small></li>
-      <li><strong>Klaar om met je mee te groeien</strong></li>
-      <li><strong>Veilig en vertrouwd</strong><small>Rico. is een Nederlands bedrijf.</small></li>
+    <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer gratis</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk demo</a></div>
+    <ul class="rico-usps" role="list">
+      <li><a href="#overstappen">Zet je overstap klaar in 20 minuten</a></li>
+      <li><span>Richt je workflows in, snel, vriendelijk en makkelijk</span></li>
+      <li><span>Efficiënt en effectief werken vanaf dag 1</span></li>
     </ul>
   </div>
   <figure class="rico-cockpit" id="cockpit-voorbeeld">
@@ -93,57 +93,6 @@
     <figcaption>Cockpit van Rico. · Fictieve gegevens</figcaption>
   </figure>
 </div></section>
-<style>
-  #rico-hero-voorstel {--ink:light-dark(#142440,#f1f5ff);--sub:light-dark(#455674,#b8c6df);--paper:light-dark(#fff,#18243a);--bg:light-dark(#f3f7fd,#10192b);--stroke:light-dark(#d5dfef,#374969);--brand:light-dark(#2156ac,#a2c6ff);--active:light-dark(#e9f1ff,#263d61);--yellow:#ffd466;box-sizing:border-box;color:var(--ink)}
-    #rico-hero-voorstel .rico-hero-grid {display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:clamp(24px,4vw,48px)}
-  #rico-hero-voorstel::before {
-    content:"";
-    position:absolute;
-    inset:-16px;
-    pointer-events:none;
-    background:
-      url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22780%22%20viewBox%3D%220%200%201600%20780%22%20fill%3D%22none%22%3E%3Cg%20stroke%3D%22%235379af%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M-50%20638C238%20722%20364%20312%20598%20382s347%20332%20647%20137%20278-325%20420-335%22%20opacity%3D%22.32%22%2F%3E%3Cpath%20d%3D%22M-38%20669C250%20753%20376%20343%20610%20413s347%20332%20647%20137%20278-325%20420-335%22%20opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M-22%20701C266%20785%20392%20375%20626%20445s347%20332%20647%20137%20278-325%20420-335%22%20opacity%3D%22.14%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23e1ae31%22%20opacity%3D%22.65%22%3E%3Ccircle%20cx%3D%22248%22%20cy%3D%22573%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22598%22%20cy%3D%22382%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%221245%22%20cy%3D%22519%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center calc(100% + clamp(36px, 8vw, 106px)) / max(820px, 100%) auto no-repeat,
-      radial-gradient(ellipse at 86% 22%, #dce8f9, transparent 56%),
-      linear-gradient(125deg,#f9fbfe,#edf3fa);
-  }
-  #rico-hero-voorstel .rico-hero-grid {position:relative}
-  @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
-    #rico-hero-voorstel::before {
-      transform:translate(var(--rico-bg-x,0px),var(--rico-bg-y,0px));
-      transition:transform .65s ease-out;
-    }
-  }
-  .home-route.dot-route {--route-x:calc((100% - var(--route-width)) / 2 + var(--route-gutter) - 16px)}
-  @media(min-width:981px){#rico-hero-voorstel {padding-block:clamp(34px,9vh,108px) clamp(24px,4vh,48px);align-content:center}}
-  #rico-hero-voorstel h1,#rico-hero-voorstel h2,#rico-hero-voorstel p {margin:0;color:inherit}
-  #rico-hero-voorstel .rico-intro {display:grid;gap:15px;justify-items:center;align-content:center;text-align:center}
-  #rico-hero-voorstel h1 {font-size:clamp(33px,5.4vw,72px);overflow-wrap:anywhere;line-height:1.04;letter-spacing:-.043em;font-weight:750}
-  #rico-hero-voorstel h1 em {color:var(--brand);font-style:normal}
-  #rico-hero-voorstel .rico-eyebrow {color:var(--brand);font-size:13px;font-weight:680}
-  #rico-hero-voorstel .rico-lead {max-width:min(100%,78ch);color:var(--sub);font-size:clamp(17px,1.65vw,22px);line-height:1.55}
-  #rico-hero-voorstel button {font:inherit;color:inherit}
-  #rico-hero-voorstel .rico-primary {padding:10px 17px;min-height:44px;background:var(--yellow);color:#152540;border:0;border-radius:10px;font-weight:700}
-  #rico-hero-voorstel .rico-usps {display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;list-style:none;padding:0;margin:0}
-  #rico-hero-voorstel .rico-usps li {display:grid;grid-template-columns:1em minmax(0,1fr);column-gap:6px;align-content:start;text-align:start}
-  #rico-hero-voorstel .rico-usps li::before {content:'✓' / '';grid-column:1;grid-row:1;color:var(--brand);font-size:14px;line-height:1.3;font-weight:750}
-  #rico-hero-voorstel .rico-usps li > * {grid-column:2}
-  #rico-hero-voorstel .rico-usps a {color:var(--ink);text-underline-offset:3px}
-  #rico-hero-voorstel .rico-usps small+small {margin-top:3px}
-  #rico-hero-voorstel strong,#rico-hero-voorstel small {display:block;overflow-wrap:anywhere}
-  #rico-hero-voorstel strong {font-size:14px;line-height:1.3}
-  #rico-hero-voorstel small {color:var(--sub);font-size:12px;line-height:1.35}
-  #rico-hero-voorstel .rico-trial-actions {justify-content:center;max-width:100%}
-  #rico-hero-voorstel .rico-trial-actions .button {white-space:normal}
-  #rico-hero-voorstel .rico-cockpit {width:min(100%,1080px);min-width:0;margin:0;text-align:center}
-  #rico-hero-voorstel .rico-cockpit img {display:block;width:100%;height:auto;border-radius:clamp(10px,2vw,20px);border:1px solid var(--stroke);box-shadow:0 12px 28px #14244024}
-  #rico-hero-voorstel .rico-cockpit figcaption {margin-top:8px;color:var(--sub);font-size:13px}
-  @media(max-width:700px){
-    #rico-hero-voorstel {padding-block:32px 38px;min-block-size:auto}
-    #rico-hero-voorstel::before {background:linear-gradient(125deg,#f9fbfe,#edf3fa)}
-    #rico-hero-voorstel .rico-usps{display:grid;justify-content:start;width:min(100%,36ch);gap:10px}
-    #rico-hero-voorstel .rico-trial-actions{gap:8px}
-  }
-</style>
 <section id="ai" class="section ai-section why-rico" aria-labelledby="waarom-rico-title"><a class="route-dot" href="#slim" aria-label="Volgend punt: Slim" title="Slim"></a>
   <div class="wrap">
     <header class="why-rico-heading">
@@ -549,8 +498,6 @@
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.7a8.6 8.6 0 0 1-12.6 7.6L4 20.5l1.2-3.8A8.6 8.6 0 1 1 20.5 11.7Z"/><path d="M9 8.5c.3 2.8 2.7 5.2 5.5 5.5l1-1.2-1.8-1-1 .6a5.7 5.7 0 0 1-2.1-2.1l.6-1-1-1.8-1.2 1Z"/></svg>
 </a>
 <style>
-.rico-trial-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-#rico-hero-voorstel .rico-trial-actions .rico-primary.secondary{background:transparent;border:1px solid var(--stroke);color:var(--ink)}
 .rico-whatsapp{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:5;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#087545;color:#fff;box-shadow:0 4px 16px #17264140}
 .rico-whatsapp:hover{background:#065f38}
 .rico-whatsapp svg{width:26px;height:26px}

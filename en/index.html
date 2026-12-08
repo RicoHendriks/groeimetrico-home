@@ -12,7 +12,7 @@
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
   <link rel="stylesheet" href="/ai.css?v=factuurproces">
-  <link rel="stylesheet" href="/design.css?v=mobiele-cockpit">
+  <link rel="stylesheet" href="/design.css?v=hero-cockpit">
   <script src="/slim-werken.js?v=registreren" defer></script>
 </head>
 <body>
@@ -42,19 +42,19 @@
 </div>
 </div></header>
 <main id="inhoud" class="home-route">
-  <section class="hero">
-    <div class="wrap hero-grid">
+  <section id="rico-hero-voorstel" class="hero">
+    <div class="wrap rico-hero-grid">
       <div>
         <h1>Less admin. More control over your business.</h1>
-        <p class="lead">You decide what needs approval. Rico. handles the rest, from first customer contact to payment.</p>
-        <div class="actions"><a class="button" href="#registreren">Try Rico free for 30 days</a><a class="button secondary" href="#ai">Why Rico?</a></div>
-        <ul class="rico-hero-bullets">
-          <li><a href="/#overstappen">Prepare your switch</a></li>
-          <li>Built to grow with you</li>
-          <li>Made by a Dutch software company</li>
-        </ul>
+        <p class="rico-lead">You decide what needs approval. Rico. handles the rest, from first customer contact to payment.</p>
+        <div class="rico-trial-actions"><a class="button" href="#registreren">Try for free</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">View demo</a></div>
+        <ul class="rico-usps" role="list">
+      <li><a href="/#overstappen">Get your switch ready in 20 minutes</a></li>
+      <li><span>Set up your workflows quickly, easily and with friendly support</span></li>
+      <li><span>Work efficiently and effectively from day one</span></li>
+    </ul>
       </div>
-      <figure class="cockpit rico-cockpit-english"><picture class="rico-desktop-cockpit"><source media="(max-width: 700px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><img class="english-cockpit" src="/rico-cockpit-voorbeeld.png" alt="Example Rico dashboard in Dutch with fictional figures, appointments and recommendations" width="1774" height="887"></picture>
+      <figure class="rico-cockpit" id="cockpit-voorbeeld"><picture class="rico-desktop-cockpit"><source media="(max-width: 700px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><img src="/rico-cockpit-voorbeeld.png" alt="Example Rico dashboard in Dutch with fictional figures, appointments and recommendations" width="1774" height="887"></picture>
     <div class="rico-mobile-cockpit">
       <div class="rico-mobile-top"><strong>Rico.</strong><span>Settings</span></div>
       <div class="rico-mobile-assistant">How can I help?</div>
@@ -85,7 +85,7 @@
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-4-4M20 16H4l4 4"/></svg>Bank</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>More</li>
       </ul>
-    </div></figure>
+    </div><figcaption>Cockpit by Rico. · Fictional data</figcaption></figure>
     </div>
   </section>
   <section id="ai" class="section ai-section why-rico" aria-labelledby="why-rico-title">
