@@ -133,6 +133,18 @@ if (cockpitExample) {
 }
 
 const menuToggle = document.querySelector('.mobile-menu-toggle');
+const languageMenu = document.querySelector('.site-language');
+if (languageMenu) {
+  document.addEventListener('pointerdown', (event) => {
+    if (languageMenu.open && !languageMenu.contains(event.target)) languageMenu.open = false;
+  });
+  languageMenu.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !languageMenu.open) return;
+    event.stopPropagation();
+    languageMenu.open = false;
+    languageMenu.querySelector('summary').focus();
+  });
+}
 if (menuToggle) {
   const menu = document.getElementById(menuToggle.getAttribute('aria-controls'));
   const mobileMenu = window.matchMedia('(max-width: 1100px)');
