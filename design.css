@@ -350,8 +350,10 @@ body { font-family: Geist, system-ui, sans-serif; }
   align-content: start;
   gap: 6px;
   padding: 9px 11px;
+  border: 1px solid #d5e0ef;
   border-radius: 10px;
-  background: #f0f4f9;
+  background: linear-gradient(155deg, #fff, #edf3fa);
+  box-shadow: 0 2px 6px #16345c14, 0 7px 16px #16345c17;
   text-align: start;
   font-size: .88rem;
   line-height: 1.4;
@@ -441,7 +443,7 @@ body { font-family: Geist, system-ui, sans-serif; }
 .why-rico-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 12px; border-radius: 12px; background: #fff; }
 .home-route #klantverhalen {
   min-block-size: auto;
-  padding-block: clamp(68px, 9.5vw, 150px);
+  padding-block: clamp(56px, 7vw, 112px);
   background: radial-gradient(ellipse at 50% 35%, #fff 0%, #edf3fb 76%);
 }
 .customer-stories-heading { margin-bottom: clamp(28px, 5vw, 58px); text-align: center; }
@@ -470,6 +472,8 @@ body { font-family: Geist, system-ui, sans-serif; }
 }
 .customer-story blockquote { margin: 0; }
 .customer-story blockquote p { color: #172641; font-size: clamp(.98rem, 1.4vw, 1.12rem); line-height: 1.55; }
+.customer-story blockquote p + p { margin-top: 12px; }
+.customer-stories-note { margin: 16px auto 0; color: #536783; font-size: .79rem; text-align: center; }
 .customer-story figcaption { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 12px; }
 .customer-story figcaption strong, .customer-story figcaption div span { display: block; }
 .customer-story figcaption div span { color: #536783; font-size: .79rem; }
@@ -477,12 +481,12 @@ body { font-family: Geist, system-ui, sans-serif; }
 .home-route { --surface-depth: 0 4px 12px #16345c0c, 0 15px 34px #16345c14; }
 .home-route :is(.rico-cockpit, .why-rico-flow, .why-rico-principle, .slim-console, .finance-preview) { box-shadow: var(--surface-depth); }
 @media (prefers-reduced-motion: no-preference) {
-  .home-route .surface-arrived { animation: surface-light 860ms ease-out both; }
-  .customer-stories-grid li:nth-child(2) .surface-arrived { animation-delay: 80ms; }
-  .customer-stories-grid li:nth-child(3) .surface-arrived { animation-delay: 160ms; }
+  .home-route .surface-arrived { animation: surface-light 1150ms ease-in-out both; }
+  .customer-stories-grid li:nth-child(2) .surface-arrived { animation-delay: 115ms; }
+  .customer-stories-grid li:nth-child(3) .surface-arrived { animation-delay: 230ms; }
   @keyframes surface-light {
     0%, 100% { box-shadow: var(--surface-depth); }
-    42% { box-shadow: 0 0 0 2px #71a7ee66, 0 15px 40px #306db734; }
+    34%, 57% { box-shadow: 0 0 0 2px #4688dbb3, 0 0 26px #5a9df059, 0 16px 42px #204a803d; }
   }
 }
 @media (max-width: 700px) { .customer-stories-grid { grid-template-columns: minmax(0, 1fr); } }
