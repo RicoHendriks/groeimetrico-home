@@ -13,8 +13,8 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=klantverhalen-uitgelicht">
-<script src="slim-werken.js?v=klantportretten" defer></script>
+<link rel="stylesheet" href="design.css?v=doelgroepen">
+<script src="slim-werken.js?v=doelgroepen" defer></script>
 <script src="factuur-demo.js?v=factuuracties-2" defer></script>
 <script src="slim-demo.js?v=veilig-demo" defer></script>
 </head>
@@ -76,15 +76,19 @@
     <summary>Voor wie<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel">
       <ul class="site-nav-links">
-        <li><a href="#zelfstandigen" aria-label="Zelfstandigen">
-          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 5 0 0 1 14 0v2"/></svg></span>
-          <span class="site-nav-copy"><strong>Zelfstandigen</strong><small>Regel zelf je administratie</small></span>
+        <li><a href="#zelfstandigen" aria-label="Zzp’ers">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 5 0 0 1 14 0v2"/></svg></span><span class="site-nav-copy"><strong>Zzp’ers</strong></span>
         </a></li>
-        <li><a href="#mkb-teams" aria-label="Mkb-teams">
-          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm-9 12v-2a5.5 5 0 0 1 11 0v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 2 4v2"/></svg></span>
-          <span class="site-nav-copy"><strong>Mkb-teams</strong><small>Verbind kantoor, uitvoering en finance</small></span>
+        <li><a href="#mkb-teams" aria-label="BV’s en mkb-teams">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21h18M6 21V4h12v17M9 8h2m2 0h2m-6 4h2m2 0h2m-5 9v-5h4v5"/></svg></span><span class="site-nav-copy"><strong>BV’s en mkb-teams</strong></span>
         </a></li>
-        <li><a href="#installatie-service" aria-label="Installatie- en servicebedrijven">
+        <li><a href="#verenigingen" aria-label="Verenigingen">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm-9 12v-2a5.5 5 0 0 1 11 0v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 2 4v2"/></svg></span><span class="site-nav-copy"><strong>Verenigingen</strong></span>
+        </a></li>
+        <li><a href="#startups" aria-label="Startups">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M6 16l5-5 3 3 5-7m-5 0h5v5"/></svg></span><span class="site-nav-copy"><strong>Startups</strong></span>
+        </a></li>
+        <li><a href="#werkbonnen" aria-label="Installatie- en servicebedrijven">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 7l3 3 4-4a6 6 0 0 1-7 8L7 21l-4-4 7-7a6 6 0 0 1 8-7z"/></svg></span>
           <span class="site-nav-copy"><strong>Installatie- en servicebedrijven</strong><small>Plan klantbezoeken en werk op locatie</small></span>
         </a></li>
@@ -135,7 +139,7 @@
     <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer gratis</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk demo</a></div>
     <ul class="rico-usps" role="list">
       <li><a href="#overstappen">Zet je overstap klaar in 20 minuten</a></li>
-      <li><span>Richt je workflows in, snel, vriendelijk en makkelijk</span></li>
+      <li><span>Richt je workflows eenvoudig in</span></li>
       <li><span>Efficiënt en effectief werken vanaf dag 1</span></li>
     </ul>
   </div>
@@ -211,9 +215,10 @@
   </div>
 </section>
 <section class="section customer-stories" id="klantverhalen" aria-labelledby="klantverhalen-title">
-  <a class="route-dot" href="#slim" aria-label="Volgend punt: Slim" title="Slim"></a>
+  <a class="route-dot" href="#platform" aria-label="Volgend punt: Voor wie" title="Voor wie"></a>
   <div class="wrap">
     <header class="customer-stories-heading">
+      <p class="journey-label">Voorbeeldscenario’s</p>
       <h2 id="klantverhalen-title">Zo werken ondernemers met Rico.</h2>
     </header>
     <ul class="customer-stories-grid" role="list">
@@ -245,7 +250,34 @@
         </figure>
       </li>
     </ul>
-    <p class="customer-stories-note">De personen, portretten en citaten zijn verzonnen praktijkvoorbeelden.</p>
+  </div>
+</section>
+<section id="platform" class="section audience-section" aria-labelledby="audience-title">
+  <a class="route-dot" href="#slim" aria-label="Volgend punt: Slim" title="Slim"></a>
+  <div class="wrap">
+    <header class="audience-heading">
+      <p class="journey-label">Voor wie</p>
+      <h2 id="audience-title">Rico. is er voor iedereen</h2>
+      <p>Of je nu zzp’er bent, een BV of vereniging runt of met je startup snel groeit, met Rico. communiceer, plan, organiseer en rapporteer je slimmer.</p>
+    </header>
+    <div class="audience-grid">
+      <article id="zelfstandigen" class="audience-card">
+        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 5 0 0 1 14 0v2"/></svg></span>
+        <div><h3>Zzp’ers</h3><p>Van offerte tot betaling. Houd je afspraken, facturen en administratie op één plek.</p></div>
+      </article>
+      <article id="mkb-teams" class="audience-card">
+        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21h18M6 21V4h12v17M9 8h2m2 0h2m-6 4h2m2 0h2m-5 9v-5h4v5"/></svg></span>
+        <div><h3>BV’s en mkb-teams</h3><p>Verbind verkoop, planning, uitvoering en finance. Geef collega’s toegang tot het werk dat zij nodig hebben.</p></div>
+      </article>
+      <article id="verenigingen" class="audience-card">
+        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm-9 12v-2a5.5 5 0 0 1 11 0v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 2 4v2"/></svg></span>
+        <div><h3>Verenigingen</h3><p>Deel afspraken en taken binnen het bestuur en houd inkomsten en uitgaven overzichtelijk.</p></div>
+      </article>
+      <article id="startups" class="audience-card">
+        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M6 16l5-5 3 3 5-7m-5 0h5v5"/></svg></span>
+        <div><h3>Startups</h3><p>Maak werkafspraken duidelijk, houd je cashflow in het oog en geef nieuwe collega’s toegang als je team groeit.</p></div>
+      </article>
+    </div>
   </div>
 </section>
 <section id="slim" class="section slim-section">
@@ -333,7 +365,7 @@
   </section>
 </div></figure></div></section>
 <section id="belastingen" class="section" aria-labelledby="tax-heading">
-<a class="route-dot" href="#platform" aria-label="Volgend punt: Team" title="Team"></a>
+<a class="route-dot" href="#samenwerken" aria-label="Volgend punt: Klantcontact" title="Klantcontact"></a>
 <div class="wrap tax-layout">
 <div><p class="journey-label">Belastingen</p>
 <h2 id="tax-heading">Je aangifte begint bij je boekhouding.</h2>
@@ -369,16 +401,10 @@
 #belastingen .tax-overview summary{color:#2156ac}
 @media(max-width:850px){#belastingen .tax-layout{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="platform" class="section white">
+<section id="samenwerken" class="section white">
 <a class="route-dot" href="#overstappen" aria-label="Volgend punt: Overstappen" title="Overstappen"></a>
 <div class="wrap">
-  <h2>Voor wie is Rico?</h2>
-  <p>Voor ondernemers die hun administratie zelf doen en voor bedrijven waar verkoop, planning, uitvoering en facturatie over verschillende collega’s zijn verdeeld.</p>
-  <div class="audience-grid">
-    <article id="zelfstandigen" class="tile"><h3>Zelfstandigen</h3><p>Maak offertes en facturen, houd je boekhouding bij en zie welke betalingen nog openstaan.</p></article>
-    <article id="mkb-teams" class="tile"><h3>Mkb-teams</h3><p>Laat verkoop, planning en finance samenwerken met rechten per collega.</p></article>
-    <article id="installatie-service" class="tile"><h3>Installatie- en servicebedrijven</h3><p>Plan klantbezoeken, registreer uren en materialen op werkbonnen en gebruik die gegevens voor je facturen.</p></article>
-  </div>
+  <h2>Klantcontact en opvolging</h2>
   <figure id="factuur-opvolgen" tabindex="-1" class="communication-example" aria-labelledby="communication-caption">
   <figcaption id="communication-caption"><strong>Een factuur opvolgen in Rico.</strong><span>Interactieve demo · Fictieve gegevens</span></figcaption>
   <div class="example-countdown">
@@ -604,7 +630,7 @@
 <details><summary>Kan ik per medewerker bepalen wie wat mag?</summary><p>Ja. Stel rechten in per medewerker en werkruimte. Zo kun je bijvoorbeeld iemand facturen laten verwerken en betaalgoedkeuring beperken tot een bevoegde rol.</p></details>
 <details><summary>Kan ik mijn financiële overzicht zelf samenstellen?</summary><p>Ja. Je kiest welke onderdelen je in de Cockpit volgt. Vanuit dezelfde boekhouding bekijk je onder meer winst en verlies, balans, cashflow en omzetverdeling.</p></details>
 <details><summary>Wanneer moet mijn team een inkoopfactuur beoordelen?</summary><p>Rico. legt uitzonderingen, nieuwe of onbekende facturen en urenfacturen ter beoordeling en goedkeuring voor voordat ze worden betaald. Rico kan routinefacturen automatisch verwerken. Je controleert en bevestigt de betaling bij je bank.</p></details>
-<details><summary>Kan ik een klant mailen of een collega taggen vanuit een factuur?</summary><p>Ja. Vanuit dezelfde factuur kun je de klant mailen of bellen, een collega intern berichten of taggen en een activiteit plannen. Het gesprek en de opvolging blijven bij de factuur. <a href="#platform">Bekijk het factuurvoorbeeld</a>.</p></details>
+<details><summary>Kan ik een klant mailen of een collega taggen vanuit een factuur?</summary><p>Ja. Vanuit dezelfde factuur kun je de klant mailen of bellen, een collega intern berichten of taggen en een activiteit plannen. Het gesprek en de opvolging blijven bij de factuur. <a href="#factuur-opvolgen">Bekijk het factuurvoorbeeld</a>.</p></details>
 <details><summary>Hoe neem ik mijn bestaande boekhouding mee?</summary><p>Laat AI een Excel-importbestand voorbereiden op basis van je digitale facturen en bonnen. Laad het gecontroleerde bestand samen met de documenten in Rico. in. Je kunt ook een API-koppeling combineren met een XAF-bestand uit hetzelfde pakket om de aansluiting te controleren. Slim overstappen is beschikbaar voor Moneybird, e-Boekhouden.nl en SnelStart. <a href="#overstappen">Bekijk de overstaproutes</a>.</p></details>
 <details><summary>Wat gebeurt er na de proefperiode?</summary><p>Je kunt Rico 30 dagen gratis uitproberen. Na afloop kies je zelf of je doorgaat met een betaald abonnement.</p></details>
 <details><summary>Hoe kan ik beginnen met Rico.?</summary><p>Heb je al een account, dan kun je <a href="https://app.groeimetrico.nl/account">inloggen in de app</a>. Bij <a href="#direct-starten">Direct starten</a> kun je een gratis proefaccount aanvragen en de abonnementen vergelijken.</p></details>

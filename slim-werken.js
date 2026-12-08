@@ -85,7 +85,7 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
       surfaceObserver.unobserve(entry.target);
     }
   }, { threshold: 0.28 });
-  const surfaces = document.querySelectorAll('.home-route :is(.rico-cockpit, .why-rico-flow, .customer-story, .slim-console, .finance-preview)');
+  const surfaces = document.querySelectorAll('.home-route :is(.rico-cockpit, .why-rico-flow, .customer-story, .audience-card, .slim-console, .finance-preview)');
   for (const surface of surfaces) surfaceObserver.observe(surface);
 }
 

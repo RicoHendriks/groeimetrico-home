@@ -313,8 +313,25 @@ body { font-family: Geist, system-ui, sans-serif; }
   .site-nav-panel-wide { grid-template-columns: repeat(2, minmax(0, 1fr)); width: 590px; gap: 15px; }
   .site-nav-panel-wide .site-nav-column + .site-nav-column { padding-inline-start: 10px; border-inline-start: 1px solid var(--line); }
 }
-.audience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-block: 18px; }
-.audience-grid article { background: #f0f4f9; }
+.home-route #platform { min-block-size: auto; background: #fff; }
+.audience-heading { margin: 0 auto clamp(23px, 4vw, 42px); text-align: center; }
+.audience-heading .journey-label, .audience-heading > p { margin-inline: auto; }
+.audience-heading h2 { font-size: clamp(1.35rem, 3.9vw, 3.5rem); margin-bottom: 12px; }
+.audience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.audience-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: clamp(16px, 3vw, 26px);
+  border: 1px solid #d5e0ef;
+  border-radius: 17px;
+  background: #f0f4f9;
+  box-shadow: var(--surface-depth);
+}
+.audience-card h3 { margin-bottom: 5px; font-size: clamp(1rem, 2vw, 1.24rem); }
+.audience-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 11px; color: #2156ac; background: #fff; }
+.audience-icon svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 700px) { .audience-grid { grid-template-columns: minmax(0, 1fr); } }
 .home-route.dot-route { --route-x: calc((100% - var(--route-width)) / 2 + var(--route-gutter) - 16px); }
 #rico-hero-voorstel {
@@ -345,17 +362,18 @@ body { font-family: Geist, system-ui, sans-serif; }
   list-style: none;
 }
 .rico-usps li {
-  display: grid;
-  grid-template-columns: 1em minmax(0, 1fr);
-  align-content: start;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
   gap: 6px;
   padding: 9px 11px;
   border: 1px solid #d5e0ef;
   border-radius: 10px;
   background: linear-gradient(155deg, #fff, #edf3fa);
   box-shadow: 0 2px 6px #16345c14, 0 7px 16px #16345c17;
-  text-align: start;
-  font-size: .88rem;
+  text-align: center;
+  font-size: clamp(.74rem, 1.2vw, .88rem);
+  white-space: nowrap;
   line-height: 1.4;
 }
 .rico-usps li::before { content: '✓' / ''; color: #2156ac; font-weight: 720; }
@@ -371,9 +389,12 @@ body { font-family: Geist, system-ui, sans-serif; }
 .rico-desktop-cockpit img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .rico-cockpit figcaption { margin-top: 8px; color: #40516c; font-size: .81rem; text-align: center; }
 .rico-mobile-cockpit { display: none; }
+@media (max-width: 850px) {
+  .rico-usps { grid-template-columns: minmax(0, 1fr); width: min(100%, 430px); }
+}
 @media (max-width: 700px) {
   #rico-hero-voorstel .rico-hero-grid { grid-template-columns: minmax(0, 1fr); }
-  .rico-trial-actions, .rico-usps { display: grid; grid-template-columns: minmax(0, 1fr); width: min(100%, 430px); }
+  .rico-trial-actions { display: grid; grid-template-columns: minmax(0, 1fr); width: min(100%, 430px); }
   .rico-cockpit { max-width: 450px; }
   .rico-desktop-cockpit { display: none; }
   .rico-mobile-cockpit {
@@ -473,7 +494,6 @@ body { font-family: Geist, system-ui, sans-serif; }
 .customer-story blockquote { margin: 0; }
 .customer-story blockquote p { color: #172641; font-size: clamp(.98rem, 1.4vw, 1.12rem); line-height: 1.55; }
 .customer-story blockquote p + p { margin-top: 12px; }
-.customer-stories-note { margin: 16px auto 0; color: #536783; font-size: .79rem; text-align: center; }
 .customer-story figcaption { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 12px; }
 .customer-story figcaption strong, .customer-story figcaption div span { display: block; }
 .customer-story figcaption div span { color: #536783; font-size: .79rem; }
@@ -500,7 +520,7 @@ body { font-family: Geist, system-ui, sans-serif; }
   .site-header .actions .button { padding-inline: 8px; font-size: .81rem; }
 }
 
-#platform .communication-example { margin-block: 0; }
+#samenwerken .communication-example { margin-block: 0; }
 .communication-scope { margin-top: 12px; font-size: .92rem; }
 
 .invoice-actions { display: flex; flex-wrap: wrap; gap: 9px 20px; margin-bottom: 10px; }
