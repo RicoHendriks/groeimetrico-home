@@ -238,6 +238,50 @@ body { font-family: Geist, system-ui, sans-serif; }
 .site-language a { display: block; padding: 8px 12px; color: var(--ink); border-radius: 4px; }
 .site-language a:hover, .site-language a:focus-visible, .site-language a[aria-current] { background: #edf3fc; }
 .english-cockpit { display: block; width: 100%; height: auto; }
+.rico-mobile-cockpit { display: none; }
+.rico-hero-bullets { display: grid; gap: 5px; padding-inline-start: 1.3em; }
+@media (max-width: 700px) {
+  .rico-desktop-cockpit { display: none; }
+  .rico-mobile-cockpit {
+    display: block;
+    width: min(100%, 430px);
+    margin-inline: auto;
+    background: #edf3fa;
+    color: #172641;
+    border: 1px solid #d5e0ef;
+    border-radius: 17px;
+    overflow: hidden;
+    text-align: start;
+    box-shadow: 0 10px 24px #1424401a;
+  }
+  .rico-mobile-top, .rico-mobile-panel p {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  .rico-mobile-cockpit .rico-mobile-top { padding: 10px 12px 6px; background: #fff; }
+  .rico-mobile-cockpit .rico-mobile-top strong { font-size: 19px; line-height: 1.2; color: #174e97; }
+  .rico-mobile-top span { font-size: .75rem; }
+  .rico-mobile-assistant { padding: 7px 10px; margin: 3px 10px; border: 1px solid #d5e0ef; border-radius: 8px; background: #fff; color: #40516c; font-size: .76rem; }
+  .rico-mobile-body { display: grid; gap: 7px; padding: 9px 10px 10px; }
+  .rico-mobile-cockpit .rico-mobile-body h2, #rico-hero-voorstel .rico-mobile-body h2 { font-size: 1.05rem; text-wrap: initial; letter-spacing: -.025em; margin: 0; }
+  .rico-mobile-totals { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; padding: 7px; margin: 0; }
+  .rico-mobile-totals, .rico-mobile-panel { background: #fff; border: 1px solid #d5e0ef; border-radius: 9px; }
+  .rico-mobile-totals dt { font-size: .67rem; line-height: 1.2; }
+  .rico-mobile-totals dd { margin: 2px 0 0; font: 600 .77rem/1.3 "Fragment Mono",monospace; white-space: nowrap; }
+  .rico-mobile-panel { padding: 8px; }
+  .rico-mobile-panel h3 { margin: 0 0 3px; font-size: .84rem; }
+  .rico-mobile-panel p, #rico-hero-voorstel .rico-mobile-panel p { margin: 0; color: #40516c; font-size: .75rem; }
+  .rico-mobile-panel p + p { margin-top: 3px; }
+  .rico-mobile-panel p strong, #rico-hero-voorstel .rico-mobile-panel p strong { font-size: .76rem; }
+  .rico-mobile-chart { display: block; width: 100%; height: 54px; margin-top: 5px; }
+  .rico-mobile-nav { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 2px; margin: 0; padding: 6px 4px; background: #fff; border-top: 1px solid #d5e0ef; list-style: none; }
+  .rico-mobile-nav li { display: grid; justify-items: center; gap: 2px; color: #40516c; font-size: .7rem; }
+  .rico-mobile-nav .current { color: #184f98; font-weight: 720; }
+  .rico-mobile-nav svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+}
 
 .why-rico-heading { text-align: center; margin-bottom: clamp(24px, 4vw, 46px); }
 .why-rico-heading .journey-label { margin-inline: auto; }

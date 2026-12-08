@@ -13,7 +13,7 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=waarom-rico">
+<link rel="stylesheet" href="design.css?v=mobiele-cockpit">
 <script src="slim-werken.js?v=registreren" defer></script>
 <script src="factuur-demo.js?v=factuuracties-2" defer></script>
 <script src="slim-demo.js?v=veilig-demo" defer></script>
@@ -49,17 +49,48 @@
   <div class="rico-intro">
     <p class="rico-eyebrow">Boekhouding en ERP voor ondernemers</p>
     <h1>Minder administratie.<br><em>Meer grip op je bedrijf.</em></h1>
-    <p class="rico-lead">Rico verbindt Sales, Buitendienst, Binnendienst, Finance en Klant. Het bereidt bestellingen, facturen en berichten voor. Jij ziet wat klaarstaat en beslist waar goedkeuring nodig is.</p>
+    <p class="rico-lead">Jij beslist waar goedkeuring nodig is. Rico. regelt de rest, van het eerste klantcontact tot de betaling.</p>
     <div class="rico-trial-actions"><a class="button" href="#direct-starten">Probeer 30 dagen gratis</a><a class="rico-primary button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">Bekijk hoe Rico werkt</a></div>
     <ul class="rico-usps">
       <li><strong><a href="#overstappen">Zet je overstap in 5 minuten klaar</a></strong><small>Exact Online · e-Boekhouden.nl · Moneybird · SnelStart · Jort</small><small>De importtijd hangt af van je administratie.</small></li>
       <li><strong>Klaar om met je mee te groeien</strong></li>
-      <li><strong>Veilig en vertrouwd</strong><small>Rico is een Nederlands bedrijf.</small></li>
+      <li><strong>Veilig en vertrouwd</strong><small>Rico. is een Nederlands bedrijf.</small></li>
     </ul>
   </div>
   <figure class="rico-cockpit" id="cockpit-voorbeeld">
-    <img src="rico-cockpit-voorbeeld.png" alt="Rico Cockpit met fictieve resultaten, agenda, openstaande bedragen en aanbevelingen over factureerbare uren en offertes." width="1774" height="887" fetchpriority="high">
-    <figcaption>Voorbeeld van de Rico Cockpit met fictieve gegevens.</figcaption>
+    <picture class="rico-desktop-cockpit"><source media="(max-width: 700px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><img src="rico-cockpit-voorbeeld.png" alt="Rico Cockpit met fictieve resultaten, agenda, openstaande bedragen en aanbevelingen over factureerbare uren en offertes." width="1774" height="887" fetchpriority="high"></picture>
+    <div class="rico-mobile-cockpit">
+      <div class="rico-mobile-top"><strong>Rico.</strong><span>Instellingen</span></div>
+      <div class="rico-mobile-assistant">Waarmee kan ik je helpen?</div>
+      <div class="rico-mobile-body">
+        <h2>Cockpit</h2>
+        <dl class="rico-mobile-totals">
+          <div><dt>Vrij te besteden</dt><dd>€ 5.450</dd></div>
+          <div><dt>Banksaldo</dt><dd>€ 12.380</dd></div>
+          <div><dt>Gereserveerd</dt><dd>€ 6.930</dd></div>
+        </dl>
+        <div class="rico-mobile-panel">
+          <h3>Resultaat & kasstroom</h3>
+          <p>Resultaat dit jaar <strong>€ 17.000</strong></p>
+          <svg class="rico-mobile-chart" viewBox="0 0 260 65" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 16h260M0 40h260M0 64h260" fill="none" stroke="#d9e3f0"/>
+            <path d="M0 56 26 53 52 47 78 49 104 39 130 34 156 36 182 24 208 26 234 12 260 8V64H0Z" fill="#e1edfc"/>
+            <path d="M0 56 26 53 52 47 78 49 104 39 130 34 156 36 182 24 208 26 234 12 260 8" fill="none" stroke="#2156ac" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
+        <div class="rico-mobile-panel"><h3>Te doen</h3><p>2 offertes opvolgen</p></div>
+        <div class="rico-mobile-panel"><h3>Inzichten</h3><p>Controleer de nog te factureren uren.</p></div>
+        <div class="rico-mobile-panel"><h3>Openstaande bedragen</h3><p>Te ontvangen <strong>€ 2.950</strong></p><p>Waarvan verlopen <strong>€ 650</strong></p></div>
+        <div class="rico-mobile-panel"><h3>Agenda deze week</h3><p>Di 10:00 · Klantoverleg</p></div>
+      </div>
+      <ul class="rico-mobile-nav" role="list">
+        <li class="current"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Cockpit</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6m-6 4h6m-6 4h4"/></svg>Facturen</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-4-4M20 16H4l4 4"/></svg>Bank</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>Meer</li>
+      </ul>
+    </div>
+    <figcaption>Cockpit van Rico. · Fictieve gegevens</figcaption>
   </figure>
 </div></section>
 <style>
@@ -106,7 +137,12 @@
   #rico-hero-voorstel .rico-cockpit {width:min(100%,1080px);min-width:0;margin:0;text-align:center}
   #rico-hero-voorstel .rico-cockpit img {display:block;width:100%;height:auto;border-radius:clamp(10px,2vw,20px);border:1px solid var(--stroke);box-shadow:0 12px 28px #14244024}
   #rico-hero-voorstel .rico-cockpit figcaption {margin-top:8px;color:var(--sub);font-size:13px}
-  @media(max-width:600px){#rico-hero-voorstel .rico-usps{display:grid;justify-content:start}}
+  @media(max-width:700px){
+    #rico-hero-voorstel {padding-block:32px 38px;min-block-size:auto}
+    #rico-hero-voorstel::before {background:linear-gradient(125deg,#f9fbfe,#edf3fa)}
+    #rico-hero-voorstel .rico-usps{display:grid;justify-content:start;width:min(100%,36ch);gap:10px}
+    #rico-hero-voorstel .rico-trial-actions{gap:8px}
+  }
 </style>
 <section id="ai" class="section ai-section why-rico" aria-labelledby="waarom-rico-title"><a class="route-dot" href="#slim" aria-label="Volgend punt: Slim" title="Slim"></a>
   <div class="wrap">

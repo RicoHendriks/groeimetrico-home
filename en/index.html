@@ -12,7 +12,7 @@
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
   <link rel="stylesheet" href="/ai.css?v=factuurproces">
-  <link rel="stylesheet" href="/design.css?v=waarom-rico">
+  <link rel="stylesheet" href="/design.css?v=mobiele-cockpit">
   <script src="/slim-werken.js?v=registreren" defer></script>
 </head>
 <body>
@@ -46,10 +46,46 @@
     <div class="wrap hero-grid">
       <div>
         <h1>Less admin. More control over your business.</h1>
-        <p class="lead">Bring sales, office teams, field teams, finance and customers together. Rico prepares invoices and messages so you can focus on the decisions that need you.</p>
+        <p class="lead">You decide what needs approval. Rico. handles the rest, from first customer contact to payment.</p>
         <div class="actions"><a class="button" href="#registreren">Try Rico free for 30 days</a><a class="button secondary" href="#ai">Why Rico?</a></div>
+        <ul class="rico-hero-bullets">
+          <li><a href="/#overstappen">Prepare your switch</a></li>
+          <li>Built to grow with you</li>
+          <li>Made by a Dutch software company</li>
+        </ul>
       </div>
-      <figure class="cockpit"><img class="english-cockpit" src="/rico-cockpit-voorbeeld.png" alt="Example Rico dashboard in Dutch with fictional figures, appointments and recommendations" width="1774" height="887"></figure>
+      <figure class="cockpit rico-cockpit-english"><picture class="rico-desktop-cockpit"><source media="(max-width: 700px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><img class="english-cockpit" src="/rico-cockpit-voorbeeld.png" alt="Example Rico dashboard in Dutch with fictional figures, appointments and recommendations" width="1774" height="887"></picture>
+    <div class="rico-mobile-cockpit">
+      <div class="rico-mobile-top"><strong>Rico.</strong><span>Settings</span></div>
+      <div class="rico-mobile-assistant">How can I help?</div>
+      <div class="rico-mobile-body">
+        <h2>Cockpit</h2>
+        <dl class="rico-mobile-totals">
+          <div><dt>Available to spend</dt><dd>€ 5.450</dd></div>
+          <div><dt>Bank balance</dt><dd>€ 12.380</dd></div>
+          <div><dt>Reserved</dt><dd>€ 6.930</dd></div>
+        </dl>
+        <div class="rico-mobile-panel">
+          <h3>Profit & cash flow</h3>
+          <p>Profit this year <strong>€ 17.000</strong></p>
+          <svg class="rico-mobile-chart" viewBox="0 0 260 65" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 16h260M0 40h260M0 64h260" fill="none" stroke="#d9e3f0"/>
+            <path d="M0 56 26 53 52 47 78 49 104 39 130 34 156 36 182 24 208 26 234 12 260 8V64H0Z" fill="#e1edfc"/>
+            <path d="M0 56 26 53 52 47 78 49 104 39 130 34 156 36 182 24 208 26 234 12 260 8" fill="none" stroke="#2156ac" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
+        <div class="rico-mobile-panel"><h3>To do</h3><p>Follow up on 2 quotes</p></div>
+        <div class="rico-mobile-panel"><h3>Insights</h3><p>Check hours that still need to be invoiced.</p></div>
+        <div class="rico-mobile-panel"><h3>Outstanding amounts</h3><p>To receive <strong>€ 2.950</strong></p><p>Overdue <strong>€ 650</strong></p></div>
+        <div class="rico-mobile-panel"><h3>This week’s calendar</h3><p>Tue 10:00 · Customer meeting</p></div>
+      </div>
+      <ul class="rico-mobile-nav" role="list">
+        <li class="current"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Cockpit</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6m-6 4h6m-6 4h4"/></svg>Invoices</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-4-4M20 16H4l4 4"/></svg>Bank</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>More</li>
+      </ul>
+    </div></figure>
     </div>
   </section>
   <section id="ai" class="section ai-section why-rico" aria-labelledby="why-rico-title">
