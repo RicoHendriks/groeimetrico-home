@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="/base.css">
   <link rel="stylesheet" href="/ai.css?v=factuurproces">
   <link rel="stylesheet" href="/design.css?v=doelgroepen-mobiel">
-  <script src="/slim-werken.js?v=doelgroepen" defer></script>
+  <script src="/slim-werken.js?v=compacte-homepage" defer></script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Skip to content</a>
@@ -37,15 +37,15 @@
     <div class="site-nav-panel site-nav-panel-wide">
       <div class="site-nav-column"><p class="site-nav-title">Day-to-day work</p>
       <ul class="site-nav-links">
-        <li><a href="#sales-purchasing" aria-label="From quote to invoice">
+        <li><a href="#ai" aria-label="From quote to invoice">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h5m-10 5h6m-6 4h6"/></svg></span>
           <span class="site-nav-copy"><strong>From quote to invoice</strong><small>Prepare quotes and invoices</small></span>
         </a></li>
-        <li><a href="#scheduling-field-work" aria-label="Scheduling and work orders">
+        <li><a href="#work-order-example" aria-label="Scheduling and work orders">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16v14H4zM8 3v6m8-6v6M4 11h16m-11 5h6"/></svg></span>
           <span class="site-nav-copy"><strong>Scheduling and work orders</strong><small>Plan visits and record work</small></span>
         </a></li>
-        <li><a href="#communication-ai" aria-label="Communication and AI">
+        <li><a href="#faq" aria-label="Communication and AI">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4zm4 4h8m-8 3h5"/></svg></span>
           <span class="site-nav-copy"><strong>Communication and AI</strong><small>Manage customer messages and AI drafts</small></span>
         </a></li>
@@ -53,11 +53,11 @@
       </div>
       <div class="site-nav-column"><p class="site-nav-title">Reporting and automation</p>
       <ul class="site-nav-links">
-        <li><a href="#accounting-reporting" aria-label="Accounting and dashboard">
+        <li><a href="#cockpit-voorbeeld" aria-label="Accounting and dashboard">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 15l4-4 3 2 5-6"/></svg></span>
           <span class="site-nav-copy"><strong>Accounting and dashboard</strong><small>Track your figures and payments</small></span>
         </a></li>
-        <li><a href="/#koppelingen" aria-label="Integrations (Dutch)">
+        <li><a href="/#faq-koppelingen" aria-label="Integrations (Dutch)">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3v5m6-5v5M7 8h10v3a5 5 0 0 1-10 0zm5 8v5"/></svg></span>
           <span class="site-nav-copy"><strong>Integrations (Dutch)</strong><small>Connect your bank, inbox and calendar</small></span>
         </a></li>
@@ -81,7 +81,7 @@
         <li><a href="#startups" aria-label="Fast-growing startup">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M6 16l5-5 3 3 5-7m-5 0h5v5"/></svg></span><span class="site-nav-copy"><strong>Fast-growing startup</strong></span>
         </a></li>
-        <li><a href="#scheduling-field-work" aria-label="Installation and service businesses">
+        <li><a href="#work-order-example" aria-label="Installation and service businesses">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 7l3 3 4-4a6 6 0 0 1-7 8L7 21l-4-4 7-7a6 6 0 0 1 8-7z"/></svg></span>
           <span class="site-nav-copy"><strong>Installation and service businesses</strong><small>Plan visits and work on site</small></span>
         </a></li>
@@ -96,7 +96,7 @@
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.5 9.5a2.5 2.5 0 1 1 4.2 1.8c-1 .9-1.7 1.2-1.7 2.7m0 3h.01"/></svg></span>
           <span class="site-nav-copy"><strong>Getting help</strong><small>Find answers and get help</small></span>
         </a></li>
-        <li><a href="/#overstappen" aria-label="Switching to Rico. (Dutch)">
+        <li><a href="/export-en-overstappen/" aria-label="Switching to Rico. (Dutch)">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16l-4-4M20 16H4l4 4"/></svg></span>
           <span class="site-nav-copy"><strong>Switching to Rico. (Dutch)</strong><small>Bring your accounts with you</small></span>
         </a></li>
@@ -111,8 +111,6 @@
       </ul>
     </div>
   </details>
-  <a href="#direct-starten">Pricing</a>
-  <a href="#over-ons">About us</a>
 </nav>
 <div class="actions">
   <details class="site-language" name="site-navigation">
@@ -120,7 +118,7 @@
     <ul><li><a href="/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/en/" lang="en" hreflang="en" aria-current="page">English</a></li></ul>
   </details>
   <a class="login" href="https://app.groeimetrico.nl/account"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></svg><span>Log in</span></a>
-  <a class="button" href="#registreren">Sign up</a>
+  <a class="button" href="https://wa.me/31641939332?text=Hello%20Rico%2C%20I%20would%20like%20to%20try%20Rico%20free%20for%2030%20days.">Sign up</a>
 </div>
 </div></header>
 <main id="inhoud" class="home-route">
@@ -129,9 +127,9 @@
       <div>
         <h1>Less admin. More control over your business.</h1>
         <p class="rico-lead">You decide what needs approval, and Rico. handles the rest.<br>From first customer contact through to payment.</p>
-        <div class="rico-trial-actions"><a class="button" href="#registreren">Try for free</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">View demo</a></div>
+        <div class="rico-trial-actions"><a class="button" href="https://wa.me/31641939332?text=Hello%20Rico%2C%20I%20would%20like%20to%20try%20Rico%20free%20for%2030%20days.">Try for free</a><a class="button secondary" data-ga-event="rico_demo_click" href="#cockpit-voorbeeld">View demo</a></div>
         <ul class="rico-usps" role="list">
-      <li><a href="/#overstappen">Get your switch ready in 20 minutes</a></li>
+      <li><a href="/export-en-overstappen/">Get your switch ready in 20 minutes</a></li>
       <li><span>Set up your workflows easily</span></li>
       <li><span>Work efficiently and effectively from day one</span></li>
     </ul>
@@ -188,7 +186,7 @@
             <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3l2 2 2-2 2 2 2-2 2 2 2-2v18l-2-2-2 2-2-2-2 2-2-2-2 2zM9 10h6m-6 4h6"/></svg><strong>Invoice</strong><span>Draft</span></li>
           </ol>
         </div>
-        <figure class="why-rico-phone">
+        <figure id="work-order-example" class="why-rico-phone">
           <img src="/rico-offline-werkbon-iphone.png" alt="iPhone showing an offline work order in Dutch for installing a charging station, with materials and a customer-specific check." width="470" height="963" loading="lazy" decoding="async">
         </figure>
       </article>
@@ -304,28 +302,8 @@
     </div>
   </div>
 </section>
-  <section id="functies" class="section white">
-    <div class="wrap">
-      <h2>Features</h2>
-      <div class="features">
-        <article id="sales-purchasing" class="tile"><h3>Sales and purchasing</h3><p>Manage quotes, sales invoices, purchase orders and supplier invoices.</p></article>
-        <article id="scheduling-field-work" class="tile"><h3>Scheduling and field work</h3><p>Plan appointments, prepare work orders and log hours and materials.</p></article>
-        <article id="accounting-reporting" class="tile"><h3>Accounting and reporting</h3><p>Track bank transactions, cash flow, profit and loss, open balances and VAT figures.</p></article>
-        <article id="communication-ai" class="tile"><h3>Communication and AI</h3><p>Keep customer and internal messages with their records and prepare drafts using your own rules.</p></article>
-      </div>
-    </div>
-  </section>
   <section id="faq" class="section white"><div class="wrap"><h2>Support</h2><p>Need help getting started, switching from another system or using Rico?</p><a class="link" href="/contact/">Contact us</a></div></section>
-  <section id="direct-starten" class="section">
-    <div class="wrap">
-      <h2>Pricing</h2>
-      <p>Rico Basis is designed for owners who handle their own admin. Rico Team is designed for businesses that work together on their administration.</p>
-      <a class="link" href="/#direct-starten">View current prices and plan details (Dutch)</a>
-      <div id="registreren"><a class="link" href="https://wa.me/31641939332?text=Hello%20Rico%2C%20I%20would%20like%20to%20try%20Rico%20free%20for%2030%20days.">Request a free 30-day trial via WhatsApp</a></div>
-    </div>
-  </section>
-  <section id="over-ons" class="section white"><div class="wrap"><h2>About us</h2><p>Groei met Rico is a Dutch software company. We build Rico to connect the work business owners and their teams do every day with their accounts.</p><a class="link" href="/contact/">Contact Groei met Rico</a></div></section>
-</main>
+  </main>
 <footer class="foot"><div class="wrap"><p>© 2026 Groei met Rico · Dutch Chamber of Commerce 68731787</p><nav aria-label="Company information"><a href="/privacy/">Privacy</a> · <a href="/voorwaarden/">Terms</a> · <a href="/contact/">Contact</a></nav></div></footer>
 </body>
 </html>

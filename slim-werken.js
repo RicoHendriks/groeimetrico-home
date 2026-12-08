@@ -143,6 +143,12 @@ if (cockpitExample) {
 }
 
 const menuToggle = document.querySelector('.mobile-menu-toggle');
+function openLinkedQuestion() {
+  const question = document.getElementById(window.location.hash.slice(1));
+  if (question?.matches('.faq-list details')) question.open = true;
+}
+openLinkedQuestion();
+window.addEventListener('hashchange', openLinkedQuestion);
 const languageMenu = document.querySelector('.site-language');
 if (languageMenu) {
   document.addEventListener('pointerdown', (event) => {
