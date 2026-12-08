@@ -13,7 +13,7 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=doelgroepen">
+<link rel="stylesheet" href="design.css?v=doelgroepen-beeld">
 <script src="slim-werken.js?v=doelgroepen" defer></script>
 <script src="factuur-demo.js?v=factuuracties-2" defer></script>
 <script src="slim-demo.js?v=veilig-demo" defer></script>
@@ -76,17 +76,17 @@
     <summary>Voor wie<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel">
       <ul class="site-nav-links">
-        <li><a href="#zelfstandigen" aria-label="Zzp’ers">
-          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 5 0 0 1 14 0v2"/></svg></span><span class="site-nav-copy"><strong>Zzp’ers</strong></span>
+        <li><a href="#zelfstandigen" aria-label="ZZP'er">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 5 0 0 1 14 0v2"/></svg></span><span class="site-nav-copy"><strong>ZZP'er</strong></span>
         </a></li>
-        <li><a href="#mkb-teams" aria-label="BV’s en mkb-teams">
-          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21h18M6 21V4h12v17M9 8h2m2 0h2m-6 4h2m2 0h2m-5 9v-5h4v5"/></svg></span><span class="site-nav-copy"><strong>BV’s en mkb-teams</strong></span>
+        <li><a href="#mkb-teams" aria-label="BV">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21h18M6 21V4h12v17M9 8h2m2 0h2m-6 4h2m2 0h2m-5 9v-5h4v5"/></svg></span><span class="site-nav-copy"><strong>BV</strong></span>
         </a></li>
-        <li><a href="#verenigingen" aria-label="Verenigingen">
-          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm-9 12v-2a5.5 5 0 0 1 11 0v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 2 4v2"/></svg></span><span class="site-nav-copy"><strong>Verenigingen</strong></span>
+        <li><a href="#verenigingen" aria-label="Vereniging">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm-9 12v-2a5.5 5 0 0 1 11 0v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 2 4v2"/></svg></span><span class="site-nav-copy"><strong>Vereniging</strong></span>
         </a></li>
-        <li><a href="#startups" aria-label="Startups">
-          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M6 16l5-5 3 3 5-7m-5 0h5v5"/></svg></span><span class="site-nav-copy"><strong>Startups</strong></span>
+        <li><a href="#startups" aria-label="Snelgroeiende startup">
+          <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M6 16l5-5 3 3 5-7m-5 0h5v5"/></svg></span><span class="site-nav-copy"><strong>Snelgroeiende startup</strong></span>
         </a></li>
         <li><a href="#werkbonnen" aria-label="Installatie- en servicebedrijven">
           <span class="site-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 7l3 3 4-4a6 6 0 0 1-7 8L7 21l-4-4 7-7a6 6 0 0 1 8-7z"/></svg></span>
@@ -256,26 +256,61 @@
   <a class="route-dot" href="#slim" aria-label="Volgend punt: Slim" title="Slim"></a>
   <div class="wrap">
     <header class="audience-heading">
-      <p class="journey-label">Voor wie</p>
-      <h2 id="audience-title">Rico. is er voor iedereen</h2>
-      <p>Of je nu zzp’er bent, een BV of vereniging runt of met je startup snel groeit, met Rico. communiceer, plan, organiseer en rapporteer je slimmer.</p>
+      <p class="journey-label">Voor wie?</p>
+      <h2 id="audience-title">Rico is er voor iedereen</h2>
     </header>
     <div class="audience-grid">
       <article id="zelfstandigen" class="audience-card">
-        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 5 0 0 1 14 0v2"/></svg></span>
-        <div><h3>Zzp’ers</h3><p>Van offerte tot betaling. Houd je afspraken, facturen en administratie op één plek.</p></div>
+        <div class="audience-visual">
+          <img src="/voor-wie-zzp.jpg" alt="" width="800" height="533" loading="lazy" decoding="async">
+          <div class="audience-app">
+            <strong>Verkoopfacturen</strong>
+            <dl>
+              <div><dt>Websiteontwerp</dt><dd>Betaald</dd></div>
+              <div><dt>Maandonderhoud</dt><dd>Openstaand</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="audience-copy"><h3>ZZP'er</h3><p>Volg offertes op, verstuur facturen en zie meteen welke betalingen nog openstaan.</p></div>
       </article>
       <article id="mkb-teams" class="audience-card">
-        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21h18M6 21V4h12v17M9 8h2m2 0h2m-6 4h2m2 0h2m-5 9v-5h4v5"/></svg></span>
-        <div><h3>BV’s en mkb-teams</h3><p>Verbind verkoop, planning, uitvoering en finance. Geef collega’s toegang tot het werk dat zij nodig hebben.</p></div>
+        <div class="audience-visual">
+          <img src="/voor-wie-bv.jpg" alt="" width="800" height="533" loading="lazy" decoding="async">
+          <div class="audience-app">
+            <strong>Klantopdracht</strong>
+            <dl>
+              <div><dt>Offerte</dt><dd>Akkoord</dd></div>
+              <div><dt>Werkbon</dt><dd>Ter controle</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="audience-copy"><h3>BV</h3><p>Verbind verkoop, planning en finance. Je team werkt aan dezelfde opdracht en ziet waar goedkeuring nodig is.</p></div>
       </article>
       <article id="verenigingen" class="audience-card">
-        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm-9 12v-2a5.5 5 0 0 1 11 0v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 2 4v2"/></svg></span>
-        <div><h3>Verenigingen</h3><p>Deel afspraken en taken binnen het bestuur en houd inkomsten en uitgaven overzichtelijk.</p></div>
+        <div class="audience-visual">
+          <img src="/voor-wie-vereniging.jpg" alt="" width="800" height="533" loading="lazy" decoding="async">
+          <div class="audience-app">
+            <strong>Bestuursagenda</strong>
+            <dl>
+              <div><dt>Bestuursvergadering</dt><dd>Di · 19.30</dd></div>
+              <div><dt>Begroting bespreken</dt><dd>Te doen</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="audience-copy"><h3>Vereniging</h3><p>Plan bestuursafspraken, wijs opvolging toe en geef het bestuur inzicht in inkomsten en uitgaven.</p></div>
       </article>
       <article id="startups" class="audience-card">
-        <span class="audience-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M6 16l5-5 3 3 5-7m-5 0h5v5"/></svg></span>
-        <div><h3>Startups</h3><p>Maak werkafspraken duidelijk, houd je cashflow in het oog en geef nieuwe collega’s toegang als je team groeit.</p></div>
+        <div class="audience-visual">
+          <img src="/voor-wie-startup.jpg" alt="" width="800" height="533" loading="lazy" decoding="async">
+          <div class="audience-app">
+            <strong>Cockpit</strong>
+            <dl>
+              <div><dt>Kasstroom</dt><dd>€ 18.450</dd></div>
+              <div><dt>Teamrechten</dt><dd>Per rol</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="audience-copy"><h3>Snelgroeiende startup</h3><p>Volg je kasstroom in de Cockpit en geef nieuwe collega’s toegang tot de onderdelen die ze nodig hebben.</p></div>
       </article>
     </div>
   </div>
