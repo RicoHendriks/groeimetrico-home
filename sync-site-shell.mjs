@@ -6,6 +6,12 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const pairs = [
   ['/', '/en/'],
   ['/functies/', '/en/features/'],
+  ['/functies/offerte-tot-factuur/', '/en/features/quote-to-invoice/'],
+  ['/functies/planning-en-werkbonnen/', '/en/features/scheduling-and-work-orders/'],
+  ['/functies/klantcommunicatie/', '/en/features/customer-communication/'],
+  ['/functies/boekhouding-en-cockpit/', '/en/features/accounting-and-dashboard/'],
+  ['/functies/slim-werken-met-ai/', '/en/features/work-smarter-with-ai/'],
+  ['/functies/koppelingen/', '/en/features/integrations/'],
   ['/voor-wie/', '/en/who-its-for/'],
   ['/voor-wie/zelfstandigen/', '/en/who-its-for/freelancers/'],
   ['/voor-wie/mkb-teams/', '/en/who-its-for/limited-companies/'],
