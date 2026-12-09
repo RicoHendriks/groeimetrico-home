@@ -1,0 +1,43 @@
+name: Publish Groei met Rico
+
+on:
+  push:
+    branches: [gh-pages]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare public site
+        run: |
+          mkdir -p "$RUNNER_TEMP/rico-pages"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/rico-pages" --exclude=.github --exclude=check-noindex.mjs
+      - name: Verify noindex on every HTML page
+        run: node check-noindex.mjs "$RUNNER_TEMP/rico-pages"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/rico-pages
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
