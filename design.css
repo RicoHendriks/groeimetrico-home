@@ -966,18 +966,21 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .faq-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
-  align-items: start;
+  align-items: center;
   gap: clamp(24px, 4vw, 56px);
 }
 .faq-photo {
   display: block;
-  width: 100%;
+  width: min(100%, 400px);
   height: auto;
-  margin-top: clamp(38px, 5vw, 72px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 40%;
+  justify-self: center;
   border-radius: 20px;
   box-shadow: var(--surface-depth);
 }
 @media (max-width: 760px) {
   .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .faq-photo { margin-top: 0; border-radius: 16px; }
+  .faq-photo { width: min(100%, 280px); border-radius: 16px; }
 }
