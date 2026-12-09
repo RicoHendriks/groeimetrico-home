@@ -935,7 +935,7 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .site-footer-brand p { max-width: 24ch; font-size: .92rem; }
 .site-footer-links h2 {
   margin: 0 0 7px;
-  color: #fff;
+  color: var(--ink);
   font-size: .87rem;
   font-weight: 700;
   letter-spacing: 0;
@@ -948,7 +948,7 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .foot .site-footer-bottom {
   margin-top: clamp(20px, 3.4vw, 38px);
   padding-top: 12px;
-  border-top: 1px solid #ffffff3d;
+  border-top: 1px solid var(--line);
   gap: 5px 16px;
   font-size: .83rem;
 }
@@ -961,4 +961,23 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
   .site-footer-links:last-child ul { display: flex; flex-wrap: wrap; gap: 0 14px; }
   .foot .site-footer-bottom { flex-direction: column; align-items: flex-start; }
   .site-footer-links a, .site-footer-cookies > * { min-height: 40px; }
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+.faq-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: clamp(38px, 5vw, 72px);
+  border-radius: 20px;
+  box-shadow: var(--surface-depth);
+}
+@media (max-width: 760px) {
+  .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .faq-photo { margin-top: 0; border-radius: 16px; }
 }
