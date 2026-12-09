@@ -81,12 +81,24 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
   const surfaceObserver = new IntersectionObserver((entries) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
-      entry.target.classList.add('surface-arrived');
+      entry.target.classList.replace('surface-pending', 'surface-arrived');
       surfaceObserver.unobserve(entry.target);
     }
-  }, { threshold: 0.28 });
-  const surfaces = document.querySelectorAll('.home-route :is(.rico-cockpit, .why-rico-flow, .customer-story, .audience-card, .device-preview)');
-  for (const surface of surfaces) surfaceObserver.observe(surface);
+  }, { rootMargin: '0px 0px -16px' });
+
+  const surfaces = document.querySelectorAll('.home-route :is(' +
+    '.rico-cockpit, .rico-usps > li, .why-rico-flow, .why-rico-principle, ' +
+    '.customer-story-link, .audience-card, .device-preview, .device-offline, ' +
+    '.feature-carousel-track, .faq-list > details, .faq-photo)');
+
+  // Prime offscreen items so their starting state is in place before they enter view.
+  const offscreenSurfaces = Array.from(surfaces).filter(surface =>
+    surface.getBoundingClientRect().top >= window.innerHeight
+  );
+  for (const surface of offscreenSurfaces) {
+    surface.classList.add('surface-pending');
+    surfaceObserver.observe(surface);
+  }
 }
 
 const brandMotion = window.matchMedia('(prefers-reduced-motion: no-preference)');
