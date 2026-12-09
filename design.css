@@ -886,3 +886,31 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .start-intro { margin-block: 12px; padding: 12px 16px; border-inline-start: 3px solid var(--lime); border-radius: 8px; background: #edf3fc; }
 .start-intro > strong { display: block; color: var(--brand); font-size: .88rem; }
 .start-intro p { margin-top: 3px; }
+
+.home-route > .switch-cta { min-block-size: auto; padding-block: clamp(24px, 5vw, 64px); }
+.switch-cta-panel {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: clamp(16px, 2.4vw, 28px);
+  min-height: clamp(340px, 42vw, 510px);
+  padding: clamp(28px, 6vw, 84px);
+  border-radius: clamp(20px, 3vw, 32px);
+  background: linear-gradient(90deg, #10213bf5 0%, #10213bd4 36%, #10213b38 69%, #10213b08 100%),
+    #10213b url("/rico-overstap-actie.jpg") right 42% / cover no-repeat;
+  color: #fff;
+}
+.switch-cta-panel h2 { max-width: 13ch; margin: 0; text-wrap: balance; }
+.switch-cta-panel .button { background: #fff; color: #173c70; }
+.switch-cta-panel .button:hover { background: #e7effc; }
+.switch-cta-panel .button:focus-visible { outline-color: #fff; }
+@media (max-width: 700px) {
+  .switch-cta-panel {
+    align-content: end;
+    min-height: min(460px, 126vw);
+    padding: 22px;
+    background: linear-gradient(0deg, #10213b 0%, #10213bf0 26%, #10213b35 64%, #10213b0a 100%),
+      #10213b url("/rico-overstap-actie.jpg") 78% 39% / cover no-repeat;
+  }
+  .switch-cta-panel h2 { font-size: clamp(1.65rem, 7vw, 2.35rem); }
+}
