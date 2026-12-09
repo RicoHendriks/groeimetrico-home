@@ -2,7 +2,7 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow">
 <title>Export and switching | Rico</title><link rel="icon" href="../../rico-favicon.svg"><link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="../../legal.css">  <link rel="stylesheet" href="/design.css?v=site-shell">
+  <link rel="stylesheet" href="../../legal.css">  <link rel="stylesheet" href="/design.css?v=header-links">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
 </head>
 <body><a class="skip button" href="#content">Skip to content</a>
@@ -21,8 +21,10 @@
 </a>
 <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
 <nav id="site-menu" aria-label="Main navigation">
-  <details class="site-nav-group" name="site-navigation">
-    <summary>Features<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+  <div class="site-nav-entry">
+    <a class="site-nav-entry-link" href="/en/features/">Features</a>
+    <details class="site-nav-group" name="site-navigation">
+    <summary aria-label="Submenu for Features"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel site-nav-panel-wide">
       <div class="site-nav-column"><p class="site-nav-title">Day-to-day work</p>
       <ul class="site-nav-links">
@@ -58,8 +60,11 @@
       </div>
     </div>
   </details>
-  <details class="site-nav-group" name="site-navigation">
-    <summary>Who it’s for<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+  </div>
+  <div class="site-nav-entry">
+    <a class="site-nav-entry-link" href="/en/who-its-for/">Who it’s for</a>
+    <details class="site-nav-group" name="site-navigation">
+    <summary aria-label="Submenu for Who it’s for"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel">
       <ul class="site-nav-links">
         <li><a href="/en/who-its-for/freelancers/" aria-label="Freelancer">
@@ -81,8 +86,11 @@
       </ul>
     </div>
   </details>
-  <details class="site-nav-group" name="site-navigation">
-    <summary>Support<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+  </div>
+  <div class="site-nav-entry">
+    <a class="site-nav-entry-link" href="/en/support/">Support</a>
+    <details class="site-nav-group" name="site-navigation">
+    <summary aria-label="Submenu for Support"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel">
       <ul class="site-nav-links">
         <li><a href="/en/#faq" aria-label="Frequently asked questions">
@@ -104,6 +112,7 @@
       </ul>
     </div>
   </details>
+  </div>
   <a href="/en/pricing/">Pricing</a>
   <a href="/en/about/">About us</a>
 </nav>

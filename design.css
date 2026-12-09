@@ -1059,3 +1059,33 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 @media (max-width: 760px) {
   .solo-hero, .solo-examples { grid-template-columns: minmax(0, 1fr); }
 }
+
+.site-nav-entry {
+  display: grid;
+  grid-template-columns: minmax(max-content, 1fr) 34px;
+  position: relative;
+  align-items: start;
+}
+.site-nav-entry:has(.site-nav-group[open]) { z-index: 2; }
+.site-nav-entry > .site-nav-entry-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  grid-area: 1 / 1;
+  z-index: 1;
+}
+.site-nav-entry > .site-nav-group { position: static; grid-area: 1 / 1 / auto / -1; }
+.site-nav-entry > .site-nav-group > summary {
+  width: 34px;
+  margin-inline-start: auto;
+  padding: 0;
+  justify-content: center;
+  border-radius: 6px;
+}
+.site-nav-entry > .site-nav-group > summary:is(:hover, :focus-visible) { background: #edf3fc; }
+.site-nav-entry-link[aria-current="page"] { color: var(--brand); }
+.support-card:is(:hover, :focus-visible) { border-color: #6f9bdc; background: #e8f1ff; }
+@media (max-width: 1100px) {
+  .site-nav-entry { grid-template-columns: minmax(0, 1fr) 44px; }
+  .site-nav-entry > .site-nav-group > summary { width: 44px; }
+}

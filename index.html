@@ -30,7 +30,7 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=site-shell">
+<link rel="stylesheet" href="design.css?v=header-links">
 <script src="slim-werken.js?v=elk-scherm" defer></script>
 <link rel="stylesheet" href="/features-carousel.css?v=8">
 <script src="/features-carousel.js?v=4" defer></script>
@@ -53,8 +53,10 @@
 </a>
 <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
 <nav id="site-menu" aria-label="Hoofdnavigatie">
-  <details class="site-nav-group" name="site-navigation">
-    <summary>Functies<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+  <div class="site-nav-entry">
+    <a class="site-nav-entry-link" href="/functies/">Functies</a>
+    <details class="site-nav-group" name="site-navigation">
+    <summary aria-label="Submenu voor Functies"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel site-nav-panel-wide">
       <div class="site-nav-column"><p class="site-nav-title">Dagelijks werk</p>
       <ul class="site-nav-links">
@@ -90,8 +92,11 @@
       </div>
     </div>
   </details>
-  <details class="site-nav-group" name="site-navigation">
-    <summary>Voor wie<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+  </div>
+  <div class="site-nav-entry">
+    <a class="site-nav-entry-link" href="/voor-wie/">Voor wie</a>
+    <details class="site-nav-group" name="site-navigation">
+    <summary aria-label="Submenu voor Voor wie"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel">
       <ul class="site-nav-links">
         <li><a href="/voor-wie/zelfstandigen/" aria-label="ZZP'er">
@@ -113,8 +118,11 @@
       </ul>
     </div>
   </details>
-  <details class="site-nav-group" name="site-navigation">
-    <summary>Ondersteuning<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+  </div>
+  <div class="site-nav-entry">
+    <a class="site-nav-entry-link" href="/ondersteuning/">Ondersteuning</a>
+    <details class="site-nav-group" name="site-navigation">
+    <summary aria-label="Submenu voor Ondersteuning"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
     <div class="site-nav-panel">
       <ul class="site-nav-links">
         <li><a href="#faq" aria-label="Veelgestelde vragen">
@@ -136,6 +144,7 @@
       </ul>
     </div>
   </details>
+  </div>
   <a href="/prijzen/">Prijzen</a>
   <a href="/over-ons/">Over ons</a>
 </nav>

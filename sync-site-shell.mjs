@@ -12,6 +12,7 @@ const pairs = [
   ['/functies/boekhouding-en-cockpit/', '/en/features/accounting-and-dashboard/'],
   ['/functies/slim-werken-met-ai/', '/en/features/work-smarter-with-ai/'],
   ['/functies/koppelingen/', '/en/features/integrations/'],
+  ['/ondersteuning/', '/en/support/'],
   ['/voor-wie/', '/en/who-its-for/'],
   ['/voor-wie/zelfstandigen/', '/en/who-its-for/freelancers/'],
   ['/voor-wie/mkb-teams/', '/en/who-its-for/limited-companies/'],
@@ -77,7 +78,7 @@ for (const pair of pairs.slice(1)) {
     let head = required(html, /<head\b[^>]*>[\s\S]*?<\/head>/, url + ' head');
     const styles = [
       ['base.css', '/base.css'],
-      ['design.css', '/design.css?v=site-shell'],
+      ['design.css', '/design.css?v=header-links'],
     ];
     for (const [file, href] of styles) {
       const current = new RegExp('<link rel="stylesheet" href="[^"]*[/]?' + file.replace('.', '\\.') + '(?:\\?[^"]*)?"\\s*>');
