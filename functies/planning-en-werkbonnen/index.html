@@ -25,13 +25,39 @@
   <meta name="description" content="Plan klantbezoeken, bereid werkbonnen voor en registreer op locatie uren en materialen, ook offline.">
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="/design.css?v=header-links">
+  <link rel="stylesheet" href="/design.css?v=breadcrumbs">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
   <link rel="stylesheet" href="/features-carousel.css?v=8">
   <link rel="stylesheet" href="/feature-pages.css?v=1">
   <link rel="canonical" href="https://groeimetrico.nl/functies/planning-en-werkbonnen/">
   <link rel="alternate" hreflang="nl" href="https://groeimetrico.nl/functies/planning-en-werkbonnen/">
   <link rel="alternate" hreflang="en" href="https://groeimetrico.nl/en/features/scheduling-and-work-orders/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://groeimetrico.nl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Functies",
+      "item": "https://groeimetrico.nl/functies/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Planning en werkbonnen",
+      "item": "https://groeimetrico.nl/functies/planning-en-werkbonnen/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Naar inhoud</a>
@@ -156,7 +182,13 @@
 </div></header>
 <main class="section white feature-detail" id="inhoud">
   <div class="wrap">
-    <p class="audience-back"><a href="/functies/#planning-en-werkbonnen">← Alle functies</a></p>
+    <nav class="audience-back rico-breadcrumbs" aria-label="Broodkruimelpad">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><span aria-hidden="true">/</span><a href="/functies/#planning-en-werkbonnen">Functies</a></li>
+        <li><span aria-hidden="true">/</span><span aria-current="page">Planning en werkbonnen</span></li>
+      </ol>
+    </nav>
     <div class="solo-hero">
       <div class="solo-intro"><h1>Klantbezoeken plannen en werkbonnen invullen</h1><p>In Rico plannen binnendienst en monteurs klantbezoeken en bereiden ze werkbonnen voor. Op locatie registreert de monteur uren en materialen, ook zonder internet.</p></div>
       <div class="feature-graphic feature-graphic--work" aria-hidden="true"><span class="feature-tile feature-tile--calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v16H4zm0 5h16M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2"/></svg><small>Planning</small></span><span class="feature-tile feature-tile--pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Zm0-13a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg><small>Op locatie</small></span><span class="feature-tile feature-tile--sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6v16h12V5h-3M9 3h6v4H9zM9 14l2 2 4-4"/></svg><small>Werkbon</small></span></div>

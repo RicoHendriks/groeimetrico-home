@@ -25,13 +25,39 @@
   <meta name="description" content="See how your business is doing, what is outstanding and what you can do next.">
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="/design.css?v=header-links">
+  <link rel="stylesheet" href="/design.css?v=breadcrumbs">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
   <link rel="stylesheet" href="/features-carousel.css?v=8">
   <link rel="stylesheet" href="/feature-pages.css?v=1">
   <link rel="canonical" href="https://groeimetrico.nl/en/features/accounting-and-dashboard/">
   <link rel="alternate" hreflang="nl" href="https://groeimetrico.nl/functies/boekhouding-en-cockpit/">
   <link rel="alternate" hreflang="en" href="https://groeimetrico.nl/en/features/accounting-and-dashboard/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://groeimetrico.nl/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Features",
+      "item": "https://groeimetrico.nl/en/features/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Accounting and dashboard",
+      "item": "https://groeimetrico.nl/en/features/accounting-and-dashboard/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Skip to content</a>
@@ -156,7 +182,13 @@
 </div></header>
 <main class="section white feature-detail" id="inhoud">
   <div class="wrap">
-    <p class="audience-back"><a href="/en/features/#boekhouding-en-cockpit">← All features</a></p>
+    <nav class="audience-back rico-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/en/">Home</a></li>
+        <li><span aria-hidden="true">/</span><a href="/en/features/#boekhouding-en-cockpit">Features</a></li>
+        <li><span aria-hidden="true">/</span><span aria-current="page">Accounting and dashboard</span></li>
+      </ol>
+    </nav>
     <div class="solo-hero">
       <div class="solo-intro"><h1>Track revenue, cash flow and outstanding tasks</h1><p>Business owners and finance teams use the Rico dashboard to track revenue, cash flow and outstanding balances. It also shows which admin tasks need attention.</p></div>
       <div class="feature-graphic feature-graphic--finance" aria-hidden="true">

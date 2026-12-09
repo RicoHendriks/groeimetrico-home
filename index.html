@@ -36,6 +36,36 @@
 <link rel="stylesheet" href="/features-carousel.css?v=8">
 <script src="/features-carousel.js?v=4" defer></script>
 <script src="/homepage-start.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://groeimetrico.nl/#organisatie",
+      "name": "Groei met Rico",
+      "url": "https://groeimetrico.nl/",
+      "logo": "https://groeimetrico.nl/rico-favicon.png",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "NL-KVK",
+        "value": "68731787"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://groeimetrico.nl/#software",
+      "name": "Rico",
+      "url": "https://groeimetrico.nl/",
+      "applicationCategory": "BusinessApplication",
+      "description": "Software voor verkoop, klantbeheer, planning en boekhouding. Zelfstandigen en teams maken er offertes en facturen, plannen afspraken en houden overzicht over betalingen.",
+      "publisher": {
+        "@id": "https://groeimetrico.nl/#organisatie"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Naar inhoud</a>

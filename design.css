@@ -1089,3 +1089,9 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
   .site-nav-entry { grid-template-columns: minmax(0, 1fr) 44px; }
   .site-nav-entry > .site-nav-group > summary { width: 44px; }
 }
+
+.rico-breadcrumbs { margin-bottom: 15px; }
+.rico-breadcrumbs a { color: var(--brand); text-underline-offset: 3px; }
+.rico-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 0; padding: 0; list-style: none; }
+.rico-breadcrumbs li { display: inline-flex; gap: 8px; min-width: 0; }
+.rico-breadcrumbs [aria-hidden] { color: var(--muted, #536783); }

@@ -25,13 +25,39 @@
   <meta name="description" content="Use AI to draft emails, prepare invoices for processing and identify next steps.">
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="/design.css?v=header-links">
+  <link rel="stylesheet" href="/design.css?v=breadcrumbs">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
   <link rel="stylesheet" href="/features-carousel.css?v=8">
   <link rel="stylesheet" href="/feature-pages.css?v=1">
   <link rel="canonical" href="https://groeimetrico.nl/en/features/work-smarter-with-ai/">
   <link rel="alternate" hreflang="nl" href="https://groeimetrico.nl/functies/slim-werken-met-ai/">
   <link rel="alternate" hreflang="en" href="https://groeimetrico.nl/en/features/work-smarter-with-ai/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://groeimetrico.nl/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Features",
+      "item": "https://groeimetrico.nl/en/features/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Work smarter with AI",
+      "item": "https://groeimetrico.nl/en/features/work-smarter-with-ai/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Skip to content</a>
@@ -156,7 +182,13 @@
 </div></header>
 <main class="section white feature-detail" id="inhoud">
   <div class="wrap">
-    <p class="audience-back"><a href="/en/features/#slim-werken-met-ai">← All features</a></p>
+    <nav class="audience-back rico-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/en/">Home</a></li>
+        <li><span aria-hidden="true">/</span><a href="/en/features/#slim-werken-met-ai">Features</a></li>
+        <li><span aria-hidden="true">/</span><span aria-current="page">Work smarter with AI</span></li>
+      </ol>
+    </nav>
     <div class="solo-hero">
       <div class="solo-intro"><h1>Prepare email replies and invoice data with AI</h1><p>Freelancers and admin teams can use AI in Rico to draft email replies and suggest purchase invoice details. You review the draft and decide when to proceed.</p></div>
       <div class="feature-graphic feature-graphic--draft" aria-hidden="true">

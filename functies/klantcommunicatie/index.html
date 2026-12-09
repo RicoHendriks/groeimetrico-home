@@ -25,13 +25,39 @@
   <meta name="description" content="Houd klantcontact, interne berichten en opvolging bij het dossier.">
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="/design.css?v=header-links">
+  <link rel="stylesheet" href="/design.css?v=breadcrumbs">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
   <link rel="stylesheet" href="/features-carousel.css?v=8">
   <link rel="stylesheet" href="/feature-pages.css?v=1">
   <link rel="canonical" href="https://groeimetrico.nl/functies/klantcommunicatie/">
   <link rel="alternate" hreflang="nl" href="https://groeimetrico.nl/functies/klantcommunicatie/">
   <link rel="alternate" hreflang="en" href="https://groeimetrico.nl/en/features/customer-communication/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://groeimetrico.nl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Functies",
+      "item": "https://groeimetrico.nl/functies/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Klantcommunicatie",
+      "item": "https://groeimetrico.nl/functies/klantcommunicatie/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Naar inhoud</a>
@@ -156,7 +182,13 @@
 </div></header>
 <main class="section white feature-detail" id="inhoud">
   <div class="wrap">
-    <p class="audience-back"><a href="/functies/#klantcommunicatie">← Alle functies</a></p>
+    <nav class="audience-back rico-breadcrumbs" aria-label="Broodkruimelpad">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><span aria-hidden="true">/</span><a href="/functies/#klantcommunicatie">Functies</a></li>
+        <li><span aria-hidden="true">/</span><span aria-current="page">Klantcommunicatie</span></li>
+      </ol>
+    </nav>
     <div class="solo-hero">
       <div class="solo-intro"><h1>Klantberichten en opvolging bij één dossier</h1><p>Rico helpt ondernemers en klantteams om gesprekken, interne berichten en vervolgacties bij het klantdossier te bewaren. Zo zien collega’s welke reactie of actie nog openstaat.</p></div>
       <div class="feature-graphic feature-graphic--comms" aria-hidden="true"><span class="feature-tile feature-tile--whatsapp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.2-4.1A8 8 0 1 1 20 11.5ZM9 8l-1 1c.3 2.8 2.2 4.7 5 6l1-1 2 1"/></svg><small>WhatsApp</small></span><span class="feature-tile feature-tile--mailbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><small>Mailbox</small></span><span class="feature-tile feature-tile--chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5c0 3.2-3.6 6-8 6h-1l-5 3 1-4c-2-1.1-3-2.7-3-5C4 8 7.6 5 12 5s8 3 8 6.5ZM8 11h.1m3.9 0h.1m3.9 0h.1"/></svg><small>Intern</small></span><span class="feature-tile feature-tile--clock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 4v5l3 2"/></svg><small>Activiteiten</small></span></div>

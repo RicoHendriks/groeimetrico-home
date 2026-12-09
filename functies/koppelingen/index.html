@@ -25,13 +25,39 @@
   <meta name="description" content="Verbind de diensten die je gebruikt, zoals je bank, mailbox en agenda.">
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="/design.css?v=header-links">
+  <link rel="stylesheet" href="/design.css?v=breadcrumbs">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
   <link rel="stylesheet" href="/features-carousel.css?v=8">
   <link rel="stylesheet" href="/feature-pages.css?v=1">
   <link rel="canonical" href="https://groeimetrico.nl/functies/koppelingen/">
   <link rel="alternate" hreflang="nl" href="https://groeimetrico.nl/functies/koppelingen/">
   <link rel="alternate" hreflang="en" href="https://groeimetrico.nl/en/features/integrations/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://groeimetrico.nl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Functies",
+      "item": "https://groeimetrico.nl/functies/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Koppelingen",
+      "item": "https://groeimetrico.nl/functies/koppelingen/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Naar inhoud</a>
@@ -156,7 +182,13 @@
 </div></header>
 <main class="section white feature-detail" id="inhoud">
   <div class="wrap">
-    <p class="audience-back"><a href="/functies/#koppelingen">← Alle functies</a></p>
+    <nav class="audience-back rico-breadcrumbs" aria-label="Broodkruimelpad">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><span aria-hidden="true">/</span><a href="/functies/#koppelingen">Functies</a></li>
+        <li><span aria-hidden="true">/</span><span aria-current="page">Koppelingen</span></li>
+      </ol>
+    </nav>
     <div class="solo-hero">
       <div class="solo-intro"><h1>Je bank, mailbox en agenda koppelen</h1><p>Zelfstandigen en teams kunnen hun bank, mailbox en agenda aan Rico koppelen. Zo komen transacties, klantberichten en afspraken beschikbaar bij hun dagelijkse werk.</p></div>
       <div class="feature-graphic feature-graphic--links" aria-hidden="true"><span class="feature-tile feature-tile--bank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5 9 5H3Zm2 9h14M3 21h18M7 10v8m5-8v8m5-8v8"/></svg><small>Bank</small></span><span class="feature-tile feature-tile--spark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg><small>AI</small></span><span class="feature-tile feature-tile--mollie"><b class="feature-wordmark">mollie</b><small>Mollie</small></span><span class="feature-tile feature-tile--adyen"><b class="feature-wordmark">adyen</b><small>Adyen</small></span><span class="feature-tile feature-tile--shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l2 13H3zM8 9V6a4 4 0 1 1 8 0v3"/></svg><small>Shopify</small></span></div>

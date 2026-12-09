@@ -25,12 +25,38 @@
   <meta name="description" content="Laat verkoop, planning en finance samenwerken aan dezelfde klantopdracht. Iedereen ziet wat klaarstaat en wie er aan zet is.">
   <link rel="icon" href="/rico-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/base.css">
-  <link rel="stylesheet" href="/design.css?v=header-links">
+  <link rel="stylesheet" href="/design.css?v=breadcrumbs">
   <script src="/slim-werken.js?v=elk-scherm" defer></script>
   <link rel="stylesheet" href="/audience.css?v=1">
   <link rel="canonical" href="https://groeimetrico.nl/voor-wie/mkb-teams/">
   <link rel="alternate" hreflang="nl" href="https://groeimetrico.nl/voor-wie/mkb-teams/">
   <link rel="alternate" hreflang="en" href="https://groeimetrico.nl/en/who-its-for/limited-companies/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://groeimetrico.nl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Voor wie",
+      "item": "https://groeimetrico.nl/voor-wie/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "BV’s",
+      "item": "https://groeimetrico.nl/voor-wie/mkb-teams/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip button" href="#inhoud">Naar inhoud</a>
@@ -155,7 +181,13 @@
 </div></header>
 <main class="section white audience-detail" id="inhoud">
   <div class="wrap">
-    <p class="audience-back"><a href="/voor-wie/#mkb-teams">← Alle doelgroepen</a></p>
+    <nav class="audience-back rico-breadcrumbs" aria-label="Broodkruimelpad">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><span aria-hidden="true">/</span><a href="/voor-wie/#mkb-teams">Voor wie</a></li>
+        <li><span aria-hidden="true">/</span><span aria-current="page">BV’s</span></li>
+      </ol>
+    </nav>
     <section class="solo-section" aria-labelledby="solo-title">
     <div class="solo-hero">
       <div class="solo-intro">
