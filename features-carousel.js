@@ -7,8 +7,12 @@ for (const carousel of document.querySelectorAll('.feature-carousel')) {
   let suppressClick = false;
 
   function updateButtons() {
-    previous.disabled = track.scrollLeft <= 1;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+    const atStart = track.scrollLeft <= 1;
+    const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+    previous.disabled = atStart;
+    next.disabled = atEnd;
+    track.classList.toggle('can-scroll-left', !atStart);
+    track.classList.toggle('can-scroll-right', !atEnd);
   }
 
   function scrollTo(left) {

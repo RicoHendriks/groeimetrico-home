@@ -5,10 +5,14 @@
 .feature-carousel-header { text-align: center; margin-bottom: clamp(18px, 3vw, 36px); }
 .feature-carousel-header .journey-label { margin-inline: auto; }
 .feature-carousel-header h2 { margin-bottom: 0; }
+.feature-carousel-hint { display: none; margin: 0 4px 8px; color: #536783; font-size: .79rem; }
 .feature-carousel-track {
+  --feature-fade-left: 0px;
+  --feature-fade-right: 0px;
+  --feature-edge: 28px;
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: min(47%, 550px);
+  grid-auto-columns: 22.5%;
   gap: 16px;
   overflow-x: auto;
   margin: 0;
@@ -17,12 +21,17 @@
   scroll-snap-type: x mandatory;
   scroll-padding-inline: 4px;
   scrollbar-width: none;
+  mask-image: linear-gradient(to right, transparent, #000 var(--feature-fade-left), #000 calc(100% - var(--feature-fade-right)), transparent);
 }
+.feature-carousel-track.can-scroll-left { --feature-fade-left: var(--feature-edge); }
+.feature-carousel-track.can-scroll-right { --feature-fade-right: var(--feature-edge); }
+.feature-carousel-track:focus-within { mask-image: none; }
 .feature-carousel-track::-webkit-scrollbar { display: none; }
 @media (any-pointer: fine) {
   .feature-carousel-track { cursor: grab; }
   .feature-carousel-track.is-dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
 }
+@media (min-width: 701px) and (any-pointer: fine) { .feature-carousel-hint { display: block; } }
 .feature-card {
   min-width: 0;
   display: flex;
@@ -37,8 +46,8 @@
 .feature-graphic {
   display: grid;
   place-items: center;
-  min-height: clamp(185px, 25vw, 290px);
-  padding: clamp(14px, 3vw, 32px);
+  min-height: clamp(176px, 19vw, 230px);
+  padding: clamp(10px, 1.4vw, 21px);
   border-radius: 14px;
   background: radial-gradient(ellipse at 75% 4%, #f6faff, transparent 78%), #e0ecfc;
 }
@@ -113,7 +122,8 @@
   cursor: pointer;
 }
 .feature-controls button:disabled { opacity: .48; cursor: default; }
-@media (max-width: 700px) { .feature-carousel-track { grid-auto-columns: 90%; gap: 12px; } }
+@media (max-width: 1050px) { .feature-carousel-track { grid-auto-columns: 29%; } }
+@media (max-width: 700px) { .feature-carousel-track { --feature-edge: 14px; grid-auto-columns: 90%; gap: 12px; } }
 @media (prefers-reduced-motion: no-preference) {
   .feature-graphic-arrived .feature-screen { animation: feature-screen-rise 650ms cubic-bezier(.2,.65,.3,1) both; }
   @keyframes feature-screen-rise {
