@@ -3,7 +3,7 @@ import { request } from 'node:https';
 import { pathToFileURL } from 'node:url';
 
 const domain = 'groeimetrico.nl';
-const githubPagesAddress = '185.199.108.153';
+const githubPagesOrigin = 'ricohendriks.github.io';
 const destination = '/export-en-overstappen/';
 const oldPaths = new Set(['/overstappen', '/overstappen/', '/overstappen/index.html']);
 const forwardedRequestHeaders = [
@@ -35,8 +35,8 @@ export function createOverstapProxy() {
     }
 
     const upstream = request({
-      hostname: githubPagesAddress,
-      servername: domain,
+      hostname: githubPagesOrigin,
+      servername: githubPagesOrigin,
       method: incoming.method,
       path: incoming.url,
       headers,
