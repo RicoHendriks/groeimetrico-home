@@ -112,7 +112,7 @@ body { font-family: Geist, system-ui, sans-serif; }
   z-index: 1;
   pointer-events: none;
 }
-.dot-route > section > .route-dot::before {
+.dot-route > section > :is(.route-dot, .route-dot-mirror)::before {
   content: "";
   display: block;
   width: 13px;
@@ -124,19 +124,19 @@ body { font-family: Geist, system-ui, sans-serif; }
   z-index: 2;
   pointer-events: none;
 }
-.dot-route > .hero > .route-dot { inset-block-start: calc(clamp(30px, 6vh, 62px) + 10px); }
+.dot-route > .hero > :is(.route-dot, .route-dot-mirror) { inset-block-start: calc(clamp(30px, 6vh, 62px) + 10px); }
 .hero .eyebrow::before { display: none; }
 .brand-dot { display: block; width: 12px; height: 12px; border: 2px solid #172641; background: #ffd466; border-radius: 50%; }
 .signal:has(.brand-dot) { background: #edf2fa; }
 @media (min-width: 900px) and (max-height: 900px) {
-  .dot-route > .hero > .route-dot { inset-block-start: calc(clamp(18px, 3.8vh, 34px) + 10px); }
+  .dot-route > .hero > :is(.route-dot, .route-dot-mirror) { inset-block-start: calc(clamp(18px, 3.8vh, 34px) + 10px); }
 }
 @media (max-width: 899px) {
   .dot-route { --route-width: calc(100% - 32px); }
-  .dot-route > section > .route-dot::before { width: 11px; height: 11px; box-shadow: 0 0 0 3px var(--paper); }
+  .dot-route > section > :is(.route-dot, .route-dot-mirror)::before { width: 11px; height: 11px; box-shadow: 0 0 0 3px var(--paper); }
 }
 
-.dot-route > section > .route-dot {
+.dot-route > section > :is(.route-dot, .route-dot-mirror) {
   position: absolute;
   inset-inline-start: var(--route-x);
   inset-block-start: calc(clamp(55px, 8vw, 105px) + 14px);
@@ -175,9 +175,9 @@ body { font-family: Geist, system-ui, sans-serif; }
 .dot-route > .white { --section-surface: #fff; }
 .dot-route > .ai-section { --section-surface: #e6effb; }
 .dot-route > .dark { --section-surface: #eaf2fc; border-top: 0; }
-.dot-route > section > .route-dot::before { box-shadow: 0 0 0 4px var(--section-surface); }
-.dot-route > section > .route-dot:hover::before,
-.dot-route > section > .route-dot:focus-visible::before { box-shadow: 0 0 0 5px #ffd46666; }
+.dot-route > section > :is(.route-dot, .route-dot-mirror)::before { box-shadow: 0 0 0 4px var(--section-surface); }
+.dot-route > section > :is(.route-dot, .route-dot-mirror):hover::before,
+.dot-route > section > :is(.route-dot, .route-dot-mirror):focus-visible::before { box-shadow: 0 0 0 5px #ffd46666; }
 
 .communication-note { margin-top: 14px; }
 .communication-example { margin-top: clamp(24px, 5vw, 54px); padding: clamp(16px, 3vw, 30px); background: var(--paper); border: 1px solid var(--line); border-radius: 16px; }
@@ -761,7 +761,7 @@ body { font-family: Geist, system-ui, sans-serif; }
   padding-block: clamp(26px, 5svh, 64px);
 }
 .home-route > .hero { min-block-size: calc(100svh - 79px); }
-.home-route > section > .route-dot {
+.home-route > section > :is(.route-dot, .route-dot-mirror) {
   inset-block-start: calc(clamp(26px, 5svh, 64px) + 14px);
 }
 @media (min-width: 900px) and (max-height: 900px) {
@@ -1099,3 +1099,17 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .rico-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 0; padding: 0; list-style: none; }
 .rico-breadcrumbs li { display: inline-flex; gap: 8px; min-width: 0; }
 .rico-breadcrumbs [aria-hidden] { color: var(--muted, #536783); }
+
+.home-route > section > .wrap {
+  padding-inline-end: var(--route-gutter);
+}
+
+.home-route .reading-rail--mirror,
+.home-route > section > .route-dot-mirror {
+  inset-inline-start: auto;
+  inset-inline-end: var(--route-x);
+  pointer-events: none;
+}
+
+.home-route .reading-rail--mirror { transform: translateX(50%); }
+.home-route > section > .route-dot-mirror { transform: translate(50%, -25%); }
