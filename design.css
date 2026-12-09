@@ -984,3 +984,25 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
   .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .faq-photo { width: min(100%, 280px); border-radius: 16px; }
 }
+
+.rico-whatsapp {
+  position: fixed;
+  inset-inline-end: max(14px, env(safe-area-inset-right));
+  inset-block-end: max(14px, env(safe-area-inset-bottom));
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ffffff50;
+  border-radius: 50%;
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 5px 16px #173a662e;
+}
+.rico-whatsapp:hover { background: #193f7c; }
+.rico-whatsapp:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+.rico-whatsapp svg { width: 26px; height: 26px; }
+@media (max-width: 700px) {
+  .rico-whatsapp.is-behind-cockpit { visibility: hidden; }
+}
