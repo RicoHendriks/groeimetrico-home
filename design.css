@@ -534,9 +534,9 @@ body { font-family: Geist, system-ui, sans-serif; }
   background: #fff;
   box-shadow: var(--surface-depth);
 }
-.customer-story blockquote { margin: 0; }
-.customer-story blockquote p { color: #172641; font-size: clamp(.98rem, 1.4vw, 1.12rem); line-height: 1.55; }
-.customer-story blockquote p + p { margin-top: 12px; }
+.customer-story .customer-story-text { margin: 0; }
+.customer-story .customer-story-text p { color: #172641; font-size: clamp(.98rem, 1.4vw, 1.12rem); line-height: 1.55; }
+.customer-story .customer-story-text p + p { margin-top: 12px; }
 .customer-story figcaption { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 12px; }
 .customer-story figcaption strong, .customer-story figcaption div span { display: block; }
 .customer-story figcaption div span { color: #536783; font-size: .79rem; }
