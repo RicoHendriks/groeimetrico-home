@@ -375,10 +375,6 @@ body { font-family: Geist, system-ui, sans-serif; }
 .audience-app dd { color: #2156ac; font-weight: 680; }
 .audience-copy { padding: clamp(13px, 2.2vw, 23px) clamp(6px, 1.3vw, 14px) 9px; }
 .audience-card h3 { margin-bottom: 6px; font-size: clamp(1.12rem, 2.3vw, 1.5rem); letter-spacing: -.025em; }
-@media (prefers-reduced-motion: no-preference) {
-  .audience-card.surface-arrived .audience-app { animation: audience-app-rise 700ms ease-out both; }
-  @keyframes audience-app-rise { from { transform: translateY(9px); } to { transform: translateY(0); } }
-}
 @media (max-width: 700px) { .audience-grid { grid-template-columns: minmax(0, 1fr); } }
 .home-route.dot-route { --route-x: calc((100% - var(--route-width)) / 2 + var(--route-gutter) - 16px); }
 #rico-hero-voorstel {
@@ -549,12 +545,13 @@ body { font-family: Geist, system-ui, sans-serif; }
 .home-route { --surface-depth: 0 4px 12px #16345c0c, 0 15px 34px #16345c14; }
 .home-route :is(.rico-cockpit, .why-rico-flow, .why-rico-principle, .slim-console, .finance-preview) { box-shadow: var(--surface-depth); }
 @media (prefers-reduced-motion: no-preference) {
-  .home-route .surface-arrived { animation: surface-light 1150ms ease-in-out both; }
-  .customer-stories-grid li:nth-child(2) .surface-arrived { animation-delay: 115ms; }
-  .customer-stories-grid li:nth-child(3) .surface-arrived { animation-delay: 230ms; }
-  @keyframes surface-light {
-    0%, 100% { box-shadow: var(--surface-depth); }
-    34%, 57% { box-shadow: 0 0 0 2px #4688dbb3, 0 0 26px #5a9df059, 0 16px 42px #204a803d; }
+  .home-route .surface-arrived { animation: surface-rise 760ms cubic-bezier(.2, .65, .3, 1) both; }
+  .customer-stories-grid li:nth-child(2) .surface-arrived { animation-delay: 75ms; }
+  .customer-stories-grid li:nth-child(3) .surface-arrived { animation-delay: 150ms; }
+  @keyframes surface-rise {
+    from { translate: 0 12px; box-shadow: var(--surface-depth); }
+    45% { box-shadow: 0 0 0 1px #4688db38, 0 0 18px #5a9df028, 0 14px 32px #204a8025; }
+    to { translate: 0 0; box-shadow: var(--surface-depth); }
   }
 }
 @media (max-width: 700px) { .customer-stories-grid { grid-template-columns: minmax(0, 1fr); } }
