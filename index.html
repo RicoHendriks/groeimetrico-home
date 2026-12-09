@@ -13,7 +13,7 @@
 <link rel="icon" href="rico-favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="ai.css?v=factuurproces">
-<link rel="stylesheet" href="design.css?v=overstap">
+<link rel="stylesheet" href="design.css?v=footer">
 <script src="slim-werken.js?v=elk-scherm" defer></script>
 <link rel="stylesheet" href="/features-carousel.css?v=6">
 <script src="/features-carousel.js?v=4" defer></script>
@@ -423,7 +423,10 @@
 .rico-whatsapp svg{width:26px;height:26px}
 @media(max-width:700px){.rico-whatsapp.is-behind-cockpit{visibility:hidden}}
 </style>
-<footer class="foot"><div class="wrap"><div class="foot-brand"><a class="brand" href="./" aria-label="Rico. | groeimetrico.nl, naar home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 64" class="brand-art" width="126" height="45" aria-hidden="true" focusable="false"><path fill="#2156AC" d="M14 4h36a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10H14A10 10 0 0 1 4 50V14A10 10 0 0 1 14 4Z"/>
+<footer class="foot site-footer">
+  <div class="wrap site-footer-grid">
+    <div class="site-footer-brand">
+      <a class="brand" href="/" aria-label="Rico, naar home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 64" class="brand-art" width="126" height="45" aria-hidden="true" focusable="false"><path fill="#2156AC" d="M14 4h36a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10H14A10 10 0 0 1 4 50V14A10 10 0 0 1 14 4Z"/>
 <path fill="#FFD466" d="M11 26h13a15 15 0 1 1-3 13l-10-4Z"/>
 <path d="M28 36c2 6 9 7 13 1" fill="none" stroke="#172641" stroke-width="3.5" stroke-linecap="round"/>
 <path d="m46 20 3-5m1 10 5-2" fill="none" stroke="#FFF5DE" stroke-width="3" stroke-linecap="round"/><g fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
@@ -433,13 +436,45 @@
   <circle cx="148.5" cy="37" r="9.5"/>
 </g>
 <circle cx="106" cy="20" r="3.2" fill="currentColor"/>
-<circle class="brand-punctuation" cx="169" cy="43.5" r="4.5" fill="#FFD466" stroke="currentColor" stroke-width="1.3"/><path class="brand-wink" d="M30 30q3-3 6 0" fill="none" stroke="#172641" stroke-width="2.4" stroke-linecap="round"/></svg>
-</a><p>Boekhoudprogramma en ERP-software voor ondernemers.</p></div><nav aria-label="Bedrijfsinformatie" style="display:flex;flex-wrap:wrap;gap:8px 16px"><a href="./contact/">Contact</a><a href="./privacy/">Privacy</a><a href="./privacy/#cookiebeleid">Cookiebeleid</a><button type="button" class="rico-consent-settings" id="rico-consent-settings" aria-controls="rico-consent" hidden>Cookie-instellingen</button><a href="./voorwaarden/">Voorwaarden</a><a href="./verwerkersovereenkomst/">Verwerkersovereenkomst</a><a href="./beveiliging/">Beveiliging</a><a href="./export-en-overstappen/">Export en overstappen</a></nav><a href="https://app.groeimetrico.nl/account">Inloggen</a></div><div class="wrap foot-legal"><p>© 2026 Groei met Rico. Alle rechten voorbehouden.</p><p>KVK-nummer 68731787</p></div></footer>
-<style>
-.foot .foot-brand{display:grid;justify-items:start;gap:4px}
-.foot .foot-brand p,.foot .foot-legal p{font-size:.875rem}
-.foot .foot-legal{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
-</style>
+<circle class="brand-punctuation" cx="169" cy="43.5" r="4.5" fill="#FFD466" stroke="currentColor" stroke-width="1.3"/><path class="brand-wink" d="M30 30q3-3 6 0" fill="none" stroke="#172641" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+      <p>Boekhouding, CRM en ERP voor ondernemers.</p>
+    </div>
+    <nav class="site-footer-links" aria-label="Product">
+      <h2>Product</h2>
+      <ul>
+          <li><a href="#handige-functies">Functies</a></li>
+          <li><a href="#platform">Voor wie</a></li>
+          <li><a href="/prijzen/">Prijzen</a></li>
+          <li><a href="https://app.groeimetrico.nl/account">Inloggen</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer-links" aria-label="Ondersteuning">
+      <h2>Ondersteuning</h2>
+      <ul>
+          <li><a href="#faq">Veelgestelde vragen</a></li>
+          <li><a href="/export-en-overstappen/">Export en overstappen</a></li>
+          <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer-links" aria-label="Bedrijf">
+      <h2>Bedrijf</h2>
+      <ul>
+          <li><a href="/over-ons/">Over ons</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/voorwaarden/">Voorwaarden</a></li>
+          <li><a href="/verwerkersovereenkomst/">Verwerkersovereenkomst</a></li>
+          <li><a href="/beveiliging/">Beveiliging</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap site-footer-bottom">
+    <p>© 2026 Groei met Rico. · KvK 68731787</p>
+    <div class="site-footer-cookies">
+      <a href="/privacy/#cookiebeleid">Cookiebeleid</a>
+      <button type="button" class="rico-consent-settings" id="rico-consent-settings" aria-controls="rico-consent" hidden>Cookie-instellingen</button>
+    </div>
+  </div>
+</footer>
 <aside class="rico-consent" id="rico-consent" aria-labelledby="rico-consent-title" hidden>
   <h2 id="rico-consent-title">Analytische cookies</h2>
   <p>Met je toestemming meet Rico via Google Analytics paginaweergaven en klikken op de demo, proefaanvraag en WhatsApp-knop. Je kunt je keuze later wijzigen via Cookie-instellingen in de footer.</p>
@@ -449,95 +484,5 @@
     <button type="button" value="granted">Toestaan</button>
   </div>
 </aside>
-<style>
-.rico-consent{position:fixed;inset:auto auto max(16px,env(safe-area-inset-bottom)) 16px;z-index:6;width:min(420px,calc(100% - 88px));max-height:calc(100dvh - 32px);overflow:auto;padding:16px;background:#fff;color:#172641;border:1px solid #d6e0ef;border-radius:12px;box-shadow:0 6px 24px #17264130}
-.rico-consent h2{margin:0 0 6px;font-size:1.15rem;letter-spacing:normal}
-.rico-consent p,.rico-consent a{font-size:.875rem}
-.rico-consent-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.rico-consent-actions button{flex:1;min-height:44px;padding:4px 10px;border:1px solid #b5c5df;border-radius:8px;background:#eef3fc;color:#172641;font:inherit;cursor:pointer}
-.rico-consent-actions button:hover{background:#e0eafa}
-.rico-consent-settings{border:0;background:transparent;color:inherit;padding:0;text-decoration:underline;font:inherit;cursor:pointer}
-@media(max-width:520px){.rico-consent{inset:auto 12px calc(72px + env(safe-area-inset-bottom)) 12px;width:auto;max-height:calc(100dvh - 84px - env(safe-area-inset-bottom))}}
-</style>
-<script>
-(() => {
-  const panel = document.getElementById('rico-consent');
-  const settings = document.getElementById('rico-consent-settings');
-  const key = 'rico.analytics-consent.v2';
-  const id = 'G-C3CMHP56FX';
-  const disableKey = 'ga-disable-' + id;
-  let choice;
-  let openedFromSettings = false;
-  let analyticsStarted = false;
-
-  function gtag() { window.dataLayer.push(arguments); }
-
-  function allowAnalytics() {
-    if (analyticsStarted || location.origin !== 'https://groeimetrico.nl') return;
-    analyticsStarted = true;
-    window[disableKey] = false;
-    window.dataLayer = window.dataLayer || [];
-    gtag('consent', 'default', {
-      analytics_storage: 'granted',
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied'
-    });
-    gtag('js', new Date());
-    const referrer = document.referrer ? new URL(document.referrer) : null;
-    gtag('config', id, {
-      page_location: location.origin + location.pathname,
-      page_referrer: referrer ? referrer.origin + referrer.pathname : '',
-      send_page_view: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
-    });
-    gtag('event', 'page_view');
-    const tag = document.createElement('script');
-    tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-    document.head.append(tag);
-  }
-
-  document.querySelectorAll('[data-ga-event]').forEach(link => {
-    function measureClick(event) {
-      if (!analyticsStarted || window[disableKey] || (event.type === 'auxclick' && event.button !== 1)) return;
-      gtag('event', link.dataset.gaEvent, {send_to: id});
-    }
-    link.addEventListener('click', measureClick);
-    link.addEventListener('auxclick', measureClick);
-  });
-
-  function stopAnalytics() {
-    window[disableKey] = true;
-    for (const name of ['_ga', '_ga_' + id.slice(2)]) {
-      const expiration = name + '=; Max-Age=0; Path=/; Secure; SameSite=Lax';
-      document.cookie = expiration;
-      document.cookie = expiration + '; Domain=groeimetrico.nl';
-    }
-    location.reload();
-  }
-
-  try { choice = localStorage.getItem(key); } catch {}
-  panel.hidden = choice === 'denied' || choice === 'granted';
-  settings.hidden = false;
-  settings.setAttribute('aria-expanded', String(!panel.hidden));
-  if (choice === 'granted') allowAnalytics();
-  settings.addEventListener('click', () => {
-    openedFromSettings = true;
-    panel.hidden = false;
-    settings.setAttribute('aria-expanded', 'true');
-    panel.querySelector('button').focus();
-  });
-  panel.querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
-    try { localStorage.setItem(key, button.value); } catch {}
-    panel.hidden = true;
-    settings.setAttribute('aria-expanded', 'false');
-    if (openedFromSettings) settings.focus();
-    openedFromSettings = false;
-    if (button.value === 'granted') allowAnalytics();
-    else if (analyticsStarted) stopAnalytics();
-  }));
-})();
-</script>
+<script src="/homepage-cookies.js" defer></script>
 </body></html>
