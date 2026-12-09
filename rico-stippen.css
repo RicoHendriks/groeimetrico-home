@@ -133,3 +133,27 @@
     translate: 0 10px;
   }
 }
+
+main:has(> .rico-dot-path--landing) {
+  position: relative;
+}
+
+.rico-dot-path--landing {
+  width: min(76%, 310px);
+  height: 100px;
+  margin: 24px auto 0;
+}
+
+@media (min-width: 1410px) {
+  .rico-dot-path--landing:not(:empty) {
+    position: absolute;
+    inset: 18% 8px auto auto;
+    width: min(150px, calc((100% - 1280px) / 2 - 16px));
+    height: min(440px, 71%);
+    margin: 0;
+  }
+
+  .rico-dot-path--landing[data-side="left"]:not(:empty) {
+    inset: 23% auto auto 8px;
+  }
+}
