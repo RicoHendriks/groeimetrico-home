@@ -1,0 +1,135 @@
+.rico-dot-path {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.rico-dot-path:empty,
+.rico-dot-path--left,
+.rico-dot-path--right {
+  display: none;
+}
+
+.rico-dot-path--strip {
+  width: min(76%, 310px);
+  height: 100px;
+  margin: 8px auto 0;
+}
+
+#onderweg .rico-dot-path--strip {
+  margin-inline-start: max(48px, calc(50% - 172px));
+}
+
+.rico-dot-path canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.rico-dot-point {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  translate: -50% -50%;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  appearance: none;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+}
+
+.rico-dot-point:active {
+  cursor: grabbing;
+}
+
+.rico-dot-point:focus-visible {
+  outline-offset: -5px;
+}
+
+.rico-dot-point::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid #4774aa;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow: 0 0 0 2px var(--section-surface, #f5f8fe);
+  pointer-events: none;
+}
+
+.rico-dot-point:first-of-type::after,
+.rico-dot-point[aria-pressed="true"]::after,
+.rico-dot-point[data-connected]::after {
+  background: #ffda6d;
+}
+
+.rico-dot-point:is(:hover, :focus-visible)::after,
+.rico-dot-point[aria-pressed="true"]::after {
+  box-shadow: 0 0 0 4px #ffda6d55;
+}
+
+.rico-dot-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (min-width: 1410px) {
+  .home-route #rico-hero-voorstel:has(.rico-dot-path:not(:empty)) {
+    overflow: visible;
+  }
+
+  .rico-dot-path--strip {
+    display: none;
+  }
+
+  .rico-dot-path:is(.rico-dot-path--left, .rico-dot-path--right):not(:empty) {
+    display: block;
+    position: absolute;
+    z-index: 2;
+    width: min(150px, calc((100% - var(--route-width)) / 2 - 16px));
+  }
+
+  .rico-dot-path--left {
+    inset: 8% auto auto 8px;
+    height: 57%;
+  }
+
+  .rico-dot-path--right {
+    inset: 23% 8px auto auto;
+    height: 91%;
+  }
+
+  #ai .rico-dot-path--right {
+    inset-block-start: 11%;
+    height: 101%;
+  }
+
+  #onderweg .rico-dot-path--left {
+    inset-block-start: 14%;
+    height: 80%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rico-dot-path {
+    transition: opacity .55s cubic-bezier(.2, .65, .35, 1),
+      translate .55s cubic-bezier(.2, .65, .35, 1);
+  }
+
+  .rico-dot-path.waiting:not(:focus-within) {
+    opacity: 0;
+    translate: 0 10px;
+  }
+}
