@@ -345,7 +345,14 @@ body { font-family: Geist, system-ui, sans-serif; }
 .audience-heading { margin: 0 auto clamp(23px, 4vw, 42px); text-align: center; }
 .audience-heading .journey-label { margin-inline: auto; text-transform: uppercase; letter-spacing: .1em; }
 .audience-heading h2 { font-size: clamp(1.45rem, 4.2vw, 3.7rem); margin-bottom: 0; }
-.audience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2.3vw, 26px); max-width: 1080px; margin-inline: auto; }
+.audience-grid { --audience-gap: clamp(14px, 2.3vw, 26px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--audience-gap); max-width: 1080px; margin-inline: auto; }
+@media (min-width: 701px) {
+  .home-route .audience-grid > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - var(--audience-gap)) / 2);
+  }
+}
 .audience-card {
   min-width: 0;
   padding: clamp(8px, 1.3vw, 13px);
