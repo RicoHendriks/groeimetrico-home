@@ -4,6 +4,7 @@
   const key = 'rico.analytics-consent.v2';
   const id = 'G-C3CMHP56FX';
   const disableKey = 'ga-disable-' + id;
+  const tracksHomepage = document.documentElement.lang === 'nl' && location.pathname === '/';
   let choice;
   let openedFromSettings = false;
   let analyticsStarted = false;
@@ -11,7 +12,7 @@
   function gtag() { window.dataLayer.push(arguments); }
 
   function allowAnalytics() {
-    if (document.documentElement.lang !== 'nl' || analyticsStarted || location.origin !== 'https://groeimetrico.nl') return;
+    if (!tracksHomepage || analyticsStarted || location.origin !== 'https://groeimetrico.nl') return;
     analyticsStarted = true;
     window[disableKey] = false;
     window.dataLayer = window.dataLayer || [];
@@ -57,7 +58,7 @@
   }
 
   try { choice = localStorage.getItem(key); } catch {}
-  panel.hidden = document.documentElement.lang !== 'nl' || choice === 'denied' || choice === 'granted';
+  panel.hidden = !tracksHomepage || choice === 'denied' || choice === 'granted';
   settings.hidden = false;
   settings.setAttribute('aria-expanded', String(!panel.hidden));
   if (choice === 'granted') allowAnalytics();

@@ -2,10 +2,10 @@
 
 :root{font:1rem/1.6 Geist,system-ui,sans-serif;color:#172641;background:#f5f8fe}
 *{box-sizing:border-box}
-a{color:#2156ac;text-underline-offset:.24em}
+main a{color:#2156ac;text-underline-offset:.24em}
 a:focus-visible{outline:3px solid #2156ac;outline-offset:4px}
 .shell{width:min(54rem,calc(100% - 2rem));margin-inline:auto}
-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}
+header:not(.site-header){display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}
 header img{display:block;object-fit:contain}
 article{background:white;border:1px solid #d6e0ef;border-radius:1rem;padding:clamp(1.25rem,5vw,3rem)}
 h1,h2{line-height:1.2;margin:0}
@@ -14,8 +14,10 @@ h2{font-size:1.2rem}
 p{color:#40516c;margin:.55rem 0 0;overflow-wrap:anywhere}
 section{margin-block-start:1.45rem}
 .notice{padding:.75rem 1rem;border-radius:.55rem;background:#edf3fc;margin-block:1rem}
-footer{padding-block:1.3rem 2.2rem}
-footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+footer:not(.site-footer){padding-block:1.3rem 2.2rem}
+footer:not(.site-footer) nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
 .skip{position:absolute;inset:.5rem auto auto .5rem;padding:.55rem;background:white;transform:translateY(-180%)}
 .skip:focus{transform:none}
 @media print{header,footer,.skip{display:none}.shell{width:auto}article{border:0;padding:0}}
+
+main.shell{margin-block:clamp(20px,4vw,48px)}
