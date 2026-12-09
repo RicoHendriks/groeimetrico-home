@@ -1021,3 +1021,40 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 .card-overview .tile + .tile { margin-top: 12px; }
 .card-overview .tile h2 { font-size: clamp(1.3rem, 3vw, 2rem); margin-bottom: 10px; }
 .card-overview .tile .link { margin-top: 10px; }
+
+.solo-section { margin-block: 0 24px; scroll-margin-top: 40px; }
+.solo-hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(20px, 5vw, 65px);
+  padding: clamp(18px, 4vw, 48px);
+  border-radius: 24px;
+  background: #edf4fd;
+  border: 1px solid var(--line);
+}
+.solo-intro h2 { font-size: clamp(2rem, 4vw, 3.5rem); margin-block: 12px; }
+.solo-intro .button { margin-top: 18px; }
+.solo-photo { display: block; width: 100%; height: auto; border-radius: 16px; }
+.solo-examples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.solo-example {
+  display: block;
+  padding: clamp(12px, 2vw, 21px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: inherit;
+  text-decoration: none;
+  background: #fff;
+  box-shadow: 0 5px 16px #16345c14;
+}
+.solo-example:is(:hover, :focus-visible) { background: #edf4fd; border-color: #6f9bdc; }
+.solo-example h3 { margin-block: 13px 5px; font-size: 1.1rem; }
+.solo-example p { font-size: .92rem; }
+.solo-example-visual { padding: clamp(10px, 1.6vw, 18px); border-radius: 11px; background: #edf4fd; }
+.solo-example-visual > strong { color: #173c70; }
+.solo-example-visual dl { margin: 8px 0 0; font-size: .83rem; }
+.solo-example-visual dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; padding-block: 5px; border-top: 1px solid #c9daef; }
+.solo-example-visual dd { margin: 0; color: #2156ac; font-weight: 680; }
+@media (max-width: 760px) {
+  .solo-hero, .solo-examples { grid-template-columns: minmax(0, 1fr); }
+}
