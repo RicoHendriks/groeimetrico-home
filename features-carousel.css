@@ -1,6 +1,5 @@
 .home-route #handige-functies {
   min-block-size: auto;
-  background: #fff;
 }
 .feature-carousel-header { text-align: center; margin-bottom: clamp(18px, 3vw, 36px); }
 .feature-carousel-header .journey-label { margin-inline: auto; }
