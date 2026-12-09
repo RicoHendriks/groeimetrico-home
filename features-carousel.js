@@ -1,31 +1,55 @@
 for (const carousel of document.querySelectorAll('.feature-carousel')) {
   const track = carousel.querySelector('.feature-carousel-track');
-  const previous = carousel.querySelector('[data-feature-step="-1"]');
-  const next = carousel.querySelector('[data-feature-step="1"]');
+  const originals = [...track.children];
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let drag = null;
   let suppressClick = false;
+  let settleTimer;
+  let start;
+  let cycle;
 
-  function updateButtons() {
-    const atStart = track.scrollLeft <= 1;
-    const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
-    previous.disabled = atStart;
-    next.disabled = atEnd;
-    track.classList.toggle('can-scroll-left', !atStart);
-    track.classList.toggle('can-scroll-right', !atEnd);
-  }
-
-  function scrollTo(left) {
-    track.scrollTo({ left, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
-  }
-
-  for (const button of [previous, next]) {
-    button.addEventListener('click', () => {
-      const [first, second] = track.children;
-      const step = second.getBoundingClientRect().left - first.getBoundingClientRect().left;
-      scrollTo(track.scrollLeft + Number(button.dataset.featureStep) * step);
+  function copyCards() {
+    return originals.map((card) => {
+      const copy = card.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      copy.querySelector('a').tabIndex = -1;
+      return copy;
     });
   }
+
+  const after = copyCards();
+  track.prepend(...copyCards());
+  track.append(...after);
+  track.classList.add('can-scroll-left', 'can-scroll-right');
+  track.tabIndex = 0;
+  track.setAttribute('aria-labelledby', carousel.getAttribute('aria-labelledby'));
+
+  function jump(left) {
+    track.classList.add('is-repositioning');
+    track.scrollLeft = left;
+    track.classList.remove('is-repositioning');
+  }
+
+  function measure() {
+    const padding = Number.parseFloat(getComputedStyle(track).scrollPaddingInlineStart);
+    const trackLeft = track.getBoundingClientRect().left;
+    start = originals[0].getBoundingClientRect().left - trackLeft + track.scrollLeft - padding;
+    cycle = after[0].getBoundingClientRect().left - originals[0].getBoundingClientRect().left;
+    jump(start);
+  }
+
+  function normalize() {
+    if (drag?.active || !cycle) return;
+    if (track.scrollLeft < start - 1) jump(track.scrollLeft + cycle);
+    if (track.scrollLeft >= start + cycle - 1) jump(track.scrollLeft - cycle);
+  }
+
+  track.addEventListener('keydown', (event) => {
+    if (event.target !== track || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    const step = cycle / originals.length;
+    track.scrollBy({ left: event.key === 'ArrowLeft' ? -step : step, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+  });
 
   track.addEventListener('pointerdown', (event) => {
     if (event.pointerType !== 'mouse' || event.button !== 0) return;
@@ -46,10 +70,16 @@ for (const carousel of document.querySelectorAll('.feature-carousel')) {
     track.scrollLeft = drag.left - distance;
   });
 
+  function scheduleNormalize() {
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(normalize, 160);
+  }
+
   function endDrag(event) {
     if (!drag || drag.id !== event.pointerId) return;
     drag = null;
     track.classList.remove('is-dragging');
+    scheduleNormalize();
   }
 
   track.addEventListener('pointerup', endDrag);
@@ -65,19 +95,7 @@ for (const carousel of document.querySelectorAll('.feature-carousel')) {
     event.preventDefault();
     event.stopPropagation();
   }, true);
-
-  track.addEventListener('scroll', updateButtons, { passive: true });
-  new ResizeObserver(updateButtons).observe(track);
-  updateButtons();
-
-  if ('IntersectionObserver' in window && !reducedMotion.matches) {
-    const graphics = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.intersectionRatio < .65) continue;
-        entry.target.classList.add('feature-graphic-arrived');
-        graphics.unobserve(entry.target);
-      }
-    }, { threshold: .65 });
-    for (const graphic of track.querySelectorAll('.feature-graphic')) graphics.observe(graphic);
-  }
+  track.addEventListener('scroll', scheduleNormalize, { passive: true });
+  new ResizeObserver(measure).observe(track);
+  measure();
 }
