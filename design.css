@@ -1113,3 +1113,9 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
 
 .home-route .reading-rail--mirror { transform: translateX(50%); }
 .home-route > section > .route-dot-mirror { transform: translate(50%, -25%); }
+
+.home-route .reading-rail--mirror,
+.home-route > section > a.route-dot-mirror {
+  pointer-events: auto;
+  cursor: pointer;
+}
