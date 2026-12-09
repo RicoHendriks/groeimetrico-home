@@ -23,11 +23,13 @@ jobs:
       - name: Prepare public site
         run: |
           mkdir -p "$RUNNER_TEMP/rico-pages"
-          git archive HEAD | tar -x -C "$RUNNER_TEMP/rico-pages" --exclude=.github --exclude=check-noindex.mjs --exclude=check-public-journeys.mjs
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/rico-pages" --exclude=.github --exclude=check-noindex.mjs --exclude=check-public-journeys.mjs --exclude=check-basis-pricing.mjs --exclude=rico-basis-pricing.json
       - name: Verify noindex on every HTML page
         run: node check-noindex.mjs "$RUNNER_TEMP/rico-pages"
       - name: Verify public routes and sharing metadata
         run: node check-public-journeys.mjs "$RUNNER_TEMP/rico-pages"
+      - name: Verify Rico Basis pricing in both languages
+        run: node check-basis-pricing.mjs "$RUNNER_TEMP/rico-pages"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/rico-pages
