@@ -1,10 +1,19 @@
 (() => {
   const panel = document.getElementById('rico-consent');
   const settings = document.getElementById('rico-consent-settings');
-  const key = 'rico.analytics-consent.v2';
+  const key = 'rico.analytics-consent.v3';
   const id = 'G-C3CMHP56FX';
   const disableKey = 'ga-disable-' + id;
-  const tracksHomepage = document.documentElement.lang === 'nl' && location.pathname === '/';
+  const publicOrigin = 'https://groeimetrico.nl';
+  const trackedRoutes = new Set([
+    '/', '/en/', '/prijzen/', '/en/pricing/', '/ondersteuning/', '/en/support/',
+    '/export-en-overstappen/', '/export-en-overstappen/en/',
+  ]);
+  const allowedEvents = new Set([
+    'rico_demo_click', 'rico_trial_request_click', 'rico_whatsapp_click',
+    'rico_switching_click', 'rico_contact_click',
+  ]);
+  const tracksPage = location.origin === publicOrigin && trackedRoutes.has(location.pathname);
   let choice;
   let openedFromSettings = false;
   let analyticsStarted = false;
@@ -12,7 +21,7 @@
   function gtag() { window.dataLayer.push(arguments); }
 
   function allowAnalytics() {
-    if (!tracksHomepage || analyticsStarted || location.origin !== 'https://groeimetrico.nl') return;
+    if (!tracksPage || analyticsStarted) return;
     analyticsStarted = true;
     window[disableKey] = false;
     window.dataLayer = window.dataLayer || [];
@@ -26,7 +35,7 @@
     const referrer = document.referrer ? new URL(document.referrer) : null;
     gtag('config', id, {
       page_location: location.origin + location.pathname,
-      page_referrer: referrer ? referrer.origin + referrer.pathname : '',
+      page_referrer: referrer ? referrer.origin : '',
       send_page_view: false,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
@@ -41,7 +50,7 @@
   document.querySelectorAll('[data-ga-event]').forEach(link => {
     function measureClick(event) {
       if (!analyticsStarted || window[disableKey] || (event.type === 'auxclick' && event.button !== 1)) return;
-      gtag('event', link.dataset.gaEvent, {send_to: id});
+      if (allowedEvents.has(link.dataset.gaEvent)) gtag('event', link.dataset.gaEvent, {send_to: id});
     }
     link.addEventListener('click', measureClick);
     link.addEventListener('auxclick', measureClick);
@@ -57,8 +66,14 @@
     location.reload();
   }
 
-  try { choice = localStorage.getItem(key); } catch {}
-  panel.hidden = !tracksHomepage || choice === 'denied' || choice === 'granted';
+  try {
+    choice = localStorage.getItem(key);
+    if (!choice && localStorage.getItem('rico.analytics-consent.v2') === 'denied') choice = 'denied';
+  } catch {}
+  window.addEventListener('storage', event => {
+    if (event.key === key && event.newValue !== 'granted' && analyticsStarted) stopAnalytics();
+  });
+  panel.hidden = !tracksPage || choice === 'denied' || choice === 'granted';
   settings.hidden = false;
   settings.setAttribute('aria-expanded', String(!panel.hidden));
   if (choice === 'granted') allowAnalytics();
