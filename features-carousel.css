@@ -124,13 +124,38 @@
   border-radius: 0 15px 15px 0;
 }
 .feature-graphic--comms { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px clamp(13px, 2.4vw, 34px); }
-.feature-graphic--work, .feature-graphic--draft { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
-.feature-graphic--work::before, .feature-graphic--draft::before {
+.feature-graphic--work { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.feature-graphic--work::before {
   content: "";
   position: absolute;
   inset: 45% 17% auto;
   border-top: 1px dashed #7b9cc9;
 }
+.feature-graphic--draft { grid-template-columns: minmax(0, 1fr); gap: clamp(5px, 1vw, 12px); }
+.feature-ai-flow, .feature-ai-examples {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  align-items: start;
+}
+.feature-ai-examples { padding-top: clamp(5px, .75vw, 10px); border-top: 1px solid #bdd0eb; }
+.feature-ai-flow .feature-tile { position: relative; }
+.feature-ai-flow .feature-tile:not(:last-child)::after {
+  content: "›";
+  position: absolute;
+  right: -5px;
+  top: 4px;
+  color: #527aac;
+  font: 700 1rem/1 system-ui, sans-serif;
+}
+.feature-graphic--draft .feature-tile > svg {
+  width: clamp(25px, 2.45vw, 36px);
+  height: clamp(25px, 2.45vw, 36px);
+  padding: 5px;
+}
+.feature-ai-examples small { max-width: 13ch; text-wrap: balance; overflow-wrap: anywhere; }
+
 .feature-chart {
   display: grid;
   gap: 10px;
@@ -143,6 +168,21 @@
 }
 .feature-chart span { display: flex; align-items: center; gap: 8px; }
 .feature-chart span svg { width: 19px; height: 19px; }
+.feature-graphic--finance { grid-template-columns: minmax(0, clamp(112px, 13vw, 190px)); gap: 5px; }
+.feature-graphic--finance .feature-chart { width: 100%; gap: 4px; padding: 6px 9px; font-size: clamp(.52rem, .79vw, .73rem); }
+.feature-graphic--finance .feature-chart > svg { width: 100%; height: clamp(20px, 3.2vw, 45px); }
+.feature-cockpit-updates { display: grid; gap: 4px; font-size: clamp(.52rem, .76vw, .69rem); font-weight: 650; line-height: 1.2; }
+.feature-cockpit-updates span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 7px;
+  border: 1px solid #c7d8f0;
+  border-radius: 7px;
+  background: #fff;
+}
+.feature-cockpit-updates svg { width: 13px; height: 13px; flex: none; }
+
 .feature-copy { padding: 12px 4px 5px; }
 .feature-copy h3 { min-block-size: 2.4em; margin: 0 0 5px; color: #173251; font-size: clamp(.94rem, 1.25vw, 1.12rem); line-height: 1.2; letter-spacing: -.015em; }
 .feature-copy p { margin: 0; color: #40516c; font-size: .85rem; line-height: 1.43; }
