@@ -1,0 +1,31 @@
+.audience-overview .audience-heading { max-width: 680px; }
+.audience-overview .audience-heading p { margin-inline: auto; }
+.audience-overview .audience-card { display: flex; flex-direction: column; }
+.audience-overview .audience-copy {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  align-items: start;
+  gap: 6px 12px;
+}
+.audience-overview .audience-copy h2 {
+  margin: 0;
+  font-size: clamp(1.13rem, 2.2vw, 1.5rem);
+  line-height: 1.22;
+  letter-spacing: -.025em;
+}
+.audience-overview .audience-copy p { grid-column: 1; }
+.audience-route-arrow { grid-area: 1 / 2 / span 2; align-self: center; color: var(--brand); font-size: 1.35rem; padding: 6px; }
+.audience-detail { padding-block: clamp(24px, 5vw, 68px); }
+.audience-back { margin-bottom: 15px; }
+.audience-back a { color: var(--brand); text-underline-offset: 3px; }
+.audience-detail .solo-intro h1 {
+  margin-block: 12px;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.07;
+}
+.audience-detail .solo-example h3 { margin-top: 15px; }
+.audience-scenario { padding: clamp(18px, 4vw, 38px); border: 1px solid var(--line); border-radius: 20px; background: #edf4fd; }
+.audience-scenario h2 { margin-bottom: 10px; font-size: clamp(1.4rem, 3vw, 2.4rem); }
+.audience-scenario .button { margin-top: 16px; }
