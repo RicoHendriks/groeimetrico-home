@@ -78,7 +78,7 @@ for (const pair of pairs.slice(1)) {
     let head = required(html, /<head\b[^>]*>[\s\S]*?<\/head>/, url + ' head');
     const styles = [
       ['base.css', '/base.css'],
-      ['design.css', '/design.css?v=header-links'],
+      ['design.css', '/design.css?v=centered-consent'],
     ];
     for (const [file, href] of styles) {
       const current = new RegExp('<link rel="stylesheet" href="[^"]*[/]?' + file.replace('.', '\\.') + '(?:\\?[^"]*)?"\\s*>');

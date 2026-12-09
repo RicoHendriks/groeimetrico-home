@@ -89,7 +89,10 @@ if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-moti
   const surfaces = document.querySelectorAll('.home-route :is(' +
     '.rico-cockpit, .rico-usps > li, .why-rico-flow, .why-rico-principle, ' +
     '.customer-story-link, .audience-card, .device-preview, .device-offline, ' +
-    '.feature-carousel-track, .faq-list > details, .faq-photo)');
+    '.feature-carousel-track, .faq-list > details, .faq-photo), ' +
+    'main:is(.feature-pages, .audience-overview) .audience-card, ' +
+    'main:is(.feature-detail, .audience-detail) :is(' +
+    '.feature-graphic, .solo-photo, .solo-example, .audience-scenario, .faq-list > details)');
 
   // Prime offscreen items so their starting state is in place before they enter view.
   const offscreenSurfaces = Array.from(surfaces).filter(surface =>

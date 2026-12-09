@@ -551,8 +551,8 @@ body { font-family: Geist, system-ui, sans-serif; }
 .home-route { --surface-depth: 0 4px 12px #16345c0c, 0 15px 34px #16345c14; }
 .home-route :is(.rico-cockpit, .why-rico-flow, .why-rico-principle, .slim-console, .finance-preview) { box-shadow: var(--surface-depth); }
 @media (prefers-reduced-motion: no-preference) {
-  .home-route .surface-pending:not(:focus-within) { opacity: .76; translate: 0 10px; }
-  .home-route .surface-arrived:not(:focus-within) { animation: surface-rise .55s cubic-bezier(.2, .65, .35, 1); }
+  main .surface-pending:not(:focus-within) { opacity: .76; translate: 0 10px; }
+  main .surface-arrived:not(:focus-within) { animation: surface-rise .55s cubic-bezier(.2, .65, .35, 1); }
   @keyframes surface-rise {
     from { opacity: .76; translate: 0 10px; }
     to { opacity: 1; translate: 0 0; }
@@ -920,14 +920,13 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
   .switch-cta-panel h2 { font-size: clamp(1.65rem, 7vw, 2.35rem); }
 }
 
-.rico-consent{position:fixed;inset:auto auto max(16px,env(safe-area-inset-bottom)) 16px;z-index:6;width:min(420px,calc(100% - 88px));max-height:calc(100dvh - 32px);overflow:auto;padding:16px;background:#fff;color:#172641;border:1px solid #d6e0ef;border-radius:12px;box-shadow:0 6px 24px #17264130}
+.rico-consent{position:fixed;inset:0;z-index:20;margin:auto;width:min(420px,calc(100% - 32px));height:fit-content;max-height:calc(100dvh - 32px);overflow:auto;padding:16px;background:#fff;color:#172641;border:1px solid #d6e0ef;border-radius:12px;box-shadow:0 6px 24px #17264130}
 .rico-consent h2{margin:0 0 6px;font-size:1.15rem;letter-spacing:normal}
 .rico-consent p,.rico-consent a{font-size:.875rem}
 .rico-consent-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .rico-consent-actions button{flex:1;min-height:44px;padding:4px 10px;border:1px solid #b5c5df;border-radius:8px;background:#eef3fc;color:#172641;font:inherit;cursor:pointer}
 .rico-consent-actions button:hover{background:#e0eafa}
 .rico-consent-settings{border:0;background:transparent;color:inherit;padding:0;text-decoration:underline;font:inherit;cursor:pointer}
-@media(max-width:520px){.rico-consent{inset:auto 12px calc(72px + env(safe-area-inset-bottom)) 12px;width:auto;max-height:calc(100dvh - 84px - env(safe-area-inset-bottom))}}
 
 .site-footer { padding-block: clamp(32px, 5vw, 58px) 20px; }
 .foot .site-footer-grid {
