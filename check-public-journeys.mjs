@@ -45,7 +45,16 @@ function shareMetadata(head) {
     .map(([,name,value]) => [name,value]));
 }
 
+const legacySwitch = pages.get('/overstappen/');
+const switchRoute = '/export-en-overstappen/';
+assert.ok(legacySwitch, 'Missing legacy switching route');
+assert.ok(destination(switchRoute, '/overstappen/'));
+assert.ok(legacySwitch.head.includes('<meta http-equiv="refresh" content="0; url=' + switchRoute + '">'));
+assert.ok(legacySwitch.head.includes('<link rel="canonical" href="' + origin + switchRoute + '">'));
+assert.ok(legacySwitch.html.includes('<a href="' + switchRoute + '">'));
+
 for (const [route, page] of pages) {
+  if (route === '/overstappen/') continue;
   const pair = alternates(page.head);
   assert.equal(pair[page.lang], origin + route, route + ': self hreflang');
   assert.ok(page.head.includes('<link rel="canonical" href="' + origin + route + '">'), route + ': canonical');
