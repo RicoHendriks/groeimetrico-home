@@ -1,0 +1,35 @@
+.rico-plan-availability {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+.rico-plan-comparison {
+  margin: clamp(1.75rem, 5vw, 3rem) 0;
+}
+
+.rico-plan-comparison table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.rico-plan-comparison caption {
+  padding-bottom: 0.8rem;
+  text-align: left;
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  font-weight: 650;
+}
+
+.rico-plan-comparison th,
+.rico-plan-comparison td {
+  border-bottom: 1px solid currentColor;
+  border-bottom-color: color-mix(in srgb, currentColor 18%, transparent);
+  padding: clamp(0.45rem, 2vw, 0.9rem);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.rico-plan-comparison thead {
+  background: color-mix(in srgb, #4385ef 9%, transparent);
+}
