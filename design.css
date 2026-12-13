@@ -1119,3 +1119,15 @@ html:has(.dot-route) > body > .skip { z-index: 11; }
   pointer-events: auto;
   cursor: pointer;
 }
+
+/* Hide the straight reading guides while preserving the interactive constellation. */
+.dot-route::before { content: none; }
+.reading-rail,
+.dot-route > section > :is(.route-dot, .route-dot-mirror),
+.landing-reading-route > .landing-reading-stop { display: none; }
+
+#rico-hero-voorstel .rico-lead { font-size: clamp(.9rem, 1.35vw, 1.05rem); }
+
+@media (max-width: 700px) {
+  .rico-desktop-cockpit { display: block; margin-block-end: 12px; }
+}
